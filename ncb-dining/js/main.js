@@ -546,40 +546,87 @@ function initRestaurantCatalog() {
 
 function initRestaurantFilters() {
   const filterBtns = document.querySelectorAll('.filter-btn');
-  const restaurantCards = document.querySelectorAll('.restaurant-card');
+  const grid = document.querySelector('.restaurants-grid');
+  const restaurantCards = Array.from(document.querySelectorAll('.restaurant-card'));
   const searchInput = document.querySelector('.search-input');
 
   if (!filterBtns.length || !restaurantCards.length) return;
 
+  const limit = parseInt(grid?.getAttribute('data-limit') || '0', 10);
   let currentCategory = 'all';
   let searchQuery = '';
 
-  function applyFilter() {
-    restaurantCards.forEach(card => {
+  function selectBalancedSample(cards, maxCount) {
+    const order = ['vietnam', 'japan', 'canton', 'western', 'seafood'];
+    const buckets = Object.fromEntries(order.map(cat => [cat, []]));
+    cards.forEach(card => {
+      const cat = card.getAttribute('data-category');
+      if (buckets[cat]) buckets[cat].push(card);
+    });
+
+    const picked = new Set();
+    let added = true;
+    while (picked.size < maxCount && added) {
+      added = false;
+      for (const cat of order) {
+        if (picked.size >= maxCount) break;
+        const nextCard = buckets[cat].shift();
+        if (nextCard) {
+          picked.add(nextCard);
+          added = true;
+        }
+      }
+    }
+    return picked;
+  }
+
+  function applyFilter(immediate = false) {
+    const matching = restaurantCards.filter(card => {
       const category = card.getAttribute('data-category') || '';
       const name = (card.querySelector('.restaurant-name')?.textContent || '').toLowerCase();
       const location = (card.querySelector('.restaurant-location')?.textContent || '').toLowerCase();
 
       const matchesCategory = (currentCategory === 'all' || category.includes(currentCategory));
       const matchesSearch = (!searchQuery || name.includes(searchQuery) || location.includes(searchQuery));
+      return matchesCategory && matchesSearch;
+    });
 
-      if (matchesCategory && matchesSearch) {
-        clearTimeout(card._filterTimer);
+    let visibleSet;
+    if (limit > 0 && matching.length > limit) {
+      visibleSet = (currentCategory === 'all' && !searchQuery)
+        ? selectBalancedSample(matching, limit)
+        : new Set(matching.slice(0, limit));
+    } else {
+      visibleSet = new Set(matching);
+    }
+
+    restaurantCards.forEach(card => {
+      clearTimeout(card._filterTimer);
+      if (visibleSet.has(card)) {
         card.style.display = 'flex';
-        card.classList.add('revealed');
-        card.classList.remove('scroll-out');
-        card.style.opacity = '0';
-        card.style.transform = 'scale(0.95)';
-        card._filterTimer = setTimeout(() => {
-          card.style.transition = 'opacity 0.3s ease, transform 0.3s ease';
-          card.style.opacity = '1';
-          card.style.transform = 'scale(1)';
-        }, 30);
+        if (immediate) {
+          card.style.transition = '';
+          card.style.opacity = '';
+          card.style.transform = '';
+        } else {
+          card.classList.add('revealed');
+          card.classList.remove('scroll-out');
+          card.style.opacity = '0';
+          card.style.transform = 'scale(0.95)';
+          card._filterTimer = setTimeout(() => {
+            card.style.transition = 'opacity 0.3s ease, transform 0.3s ease';
+            card.style.opacity = '1';
+            card.style.transform = 'scale(1)';
+          }, 30);
+        }
       } else {
-        clearTimeout(card._filterTimer);
         card.style.display = 'none';
       }
     });
+  }
+
+  if (limit > 0) {
+    applyFilter(true);
   }
 
   filterBtns.forEach(btn => {
@@ -587,14 +634,14 @@ function initRestaurantFilters() {
       filterBtns.forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
       currentCategory = btn.getAttribute('data-filter') || 'all';
-      applyFilter();
+      applyFilter(false);
     });
   });
 
   if (searchInput) {
     searchInput.addEventListener('input', (e) => {
       searchQuery = e.target.value.trim().toLowerCase();
-      applyFilter();
+      applyFilter(false);
     });
   }
 }

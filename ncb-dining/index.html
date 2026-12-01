@@ -382,17 +382,24 @@
       <!-- Thanh bộ lọc ẩm thực -->
       <div class="filter-bar reveal delay-1">
         <div class="cuisine-categories">
-          <button class="filter-btn active" data-filter="all">Tất cả (52)</button>
-          <button class="filter-btn" data-filter="vietnam">Việt Nam (12)</button>
-          <button class="filter-btn" data-filter="japan">Nhật Bản (10)</button>
-          <button class="filter-btn" data-filter="canton">Quảng Đông (10)</button>
-          <button class="filter-btn" data-filter="western">Âu / Steakhouse (11)</button>
-          <button class="filter-btn" data-filter="seafood">Hải sản (9)</button>
+          <button class="filter-btn active" data-filter="all">Tất cả</button>
+          <button class="filter-btn" data-filter="vietnam">Việt Nam</button>
+          <button class="filter-btn" data-filter="japan">Nhật Bản</button>
+          <button class="filter-btn" data-filter="canton">Quảng Đông</button>
+          <button class="filter-btn" data-filter="western">Âu / Steakhouse</button>
+          <button class="filter-btn" data-filter="seafood">Hải sản</button>
         </div>
       </div>
 
-      <!-- Danh sách 52 nhà hàng đối tác -->
-      <div class="restaurants-grid" data-catalog="full"></div>
+      <!-- Danh sách rút gọn nhà hàng đối tác (2 hàng x 4 thẻ = 8 thẻ) -->
+      <div class="restaurants-grid" data-catalog="full" data-limit="8"></div>
+
+      <div class="restaurants-cta reveal">
+        <a href="nha-hang.html" class="btn-primary btn-outline-gold">
+          <span>Xem thêm</span>
+          <span class="arrow">→</span>
+        </a>
+      </div>
     </div>
   </section>
 

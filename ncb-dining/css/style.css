@@ -1387,6 +1387,26 @@ ul, ol {
   transform: translateX(4px);
 }
 
+.restaurants-cta {
+  text-align: center;
+  margin-top: 48px;
+  position: relative;
+  z-index: 2;
+}
+
+.btn-outline-gold {
+  background: transparent;
+  border: 1px solid var(--dining-gold);
+  color: var(--dining-gold);
+  box-shadow: none;
+}
+
+.btn-outline-gold:hover {
+  background: var(--dining-gold);
+  color: var(--dining-navy);
+  box-shadow: var(--shadow-gold);
+}
+
 /* --------------------------------------------------------------------------
    8.5. SECTION: CÂU HỎI THƯỜNG GẶP (FAQ) (#faq)
    -------------------------------------------------------------------------- */
