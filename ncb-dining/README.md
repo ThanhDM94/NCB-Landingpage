@@ -1,79 +1,69 @@
-# NCB Dining Landing Page — Dự Án Demo Website Tinh Hoa Ẩm Thực
+# NCB Dining Landing Page — Tinh Hoa Ẩm Thực, Trọn Vị Đặc Quyền
 
-Mã nguồn Website hoàn chỉnh được phát triển chuẩn chỉ dựa trên wireframe Figma:
-**NCB Dining · Trang chủ · VI · 1441** (`node-id=70-15`).
+Mã nguồn Website Landing Page & hệ sinh thái trang con cho chương trình **NCB Dining** (Ngân hàng TMCP Quốc Dân NCB & LinkCare Group), phát triển thuần **HTML5, CSS3, JavaScript ES6+** tối ưu hiệu năng và sẵn sàng triển khai trực tiếp lên **GitHub & Vercel**.
 
 ---
 
-## 📁 Cấu Trúc Thư Mục Source Code (`ncb-dining/`)
+## 📁 Cấu Trúc Thư Mục (`ncb-dining/`)
 
 ```text
 ncb-dining/
-├── index.html              # Trang chủ Landing Page chuẩn Wireframe Figma (70:15)
-├── gioi-thieu.html         # Trang Giới thiệu (Sứ mệnh & Đối tác LinkCare)
-├── quyen-loi.html          # Trang Quyền lợi & Đặc quyền các hạng thẻ
-├── nha-hang.html           # Trang Danh sách 50+ Nhà hàng đối tác (kèm bộ lọc & tìm kiếm)
+├── index.html              # Trang chủ Landing Page (Hero Carousel, 3 Bước, Bento, 52 Đối tác, FAQ, Hạng thẻ)
+├── gioi-thieu.html         # Trang Giới thiệu (Tầm nhìn, Sứ mệnh & Đối tác LinkCare)
+├── quyen-loi.html          # Trang Quyền lợi & Bảng so sánh đặc quyền các hạng thẻ
+├── nha-hang.html           # Trang Danh bạ 52 nhà hàng đối tác (kèm bộ lọc & tìm kiếm)
 ├── dieu-khoan.html         # Trang Điều khoản & Điều kiện áp dụng
 ├── lien-he.html            # Trang Liên hệ & Đặt lịch tư vấn bàn ăn
 ├── huong-dan-booking.html  # Trang Hướng dẫn chi tiết 3 bước đặt bàn & FAQ
-├── vercel.json             # File cấu hình deploy tự động lên Vercel
+├── vercel.json             # Cấu hình cleanUrls, cache & security headers cho Vercel
+├── .gitignore              # Loại trừ file tạm OS, IDE và thư mục build/deploy
 ├── css/
-│   └── style.css           # Toàn bộ CSS, Design Tokens, Grid, Animation & Responsive
+│   └── style.css           # Design Tokens, Responsive Grid (1440px), Animation & Scroll Effects
 ├── js/
-│   └── main.js             # Logic tương tác, Carousel Slider, Intersection Observer, Filter & Modal
+│   └── main.js             # Dữ liệu 52 nhà hàng, Carousel, Text/Scroll Effects, Filter, FAQ & Modal
 └── assets/
-    ├── images/             # Toàn bộ ảnh trích xuất từ Figma (Hero, Cards, Restaurants, Partners)
-    └── icons/              # Toàn bộ vector icon SVG chuẩn theo từng nút bấm Figma
+    ├── images/             # Ảnh đã tối ưu dung lượng (Retina 2x, ~1.75 MB toàn bộ dự án)
+    └── icons/              # Bộ vector icon SVG sắc nét
 ```
 
 ---
 
-## ✨ Các Tính Năng & Kỹ Thuật Đã Tích Hợp
+## ✨ Tính Năng Nổi Bật
 
-1. **Tách biệt rõ ràng HTML5, CSS3, JavaScript ES6+**:
-   - Dễ dàng bảo trì, mở rộng và lưu trữ.
-   - Thêm chú thích (comment) chi tiết ở từng phần mã nguồn.
+1. **Header & Navigation Responsive**:
+   - Thanh tiện ích (Hotline, ngôn ngữ) với lớp kính mờ full-width ở đầu trang và tự động chuyển nền đặc khi cuộn.
+   - Thanh menu chính full-width chia đều 6 mục trên desktop và Navigation Drawer mượt mà trên thiết bị di động.
 
-2. **Hệ thống Hiệu ứng & Animation sống động**:
-   - **Scroll-in / Scroll-out**: Tự động kích hoạt hiệu ứng xuất hiện (fade-in, slide-up, slide-left, scale-in) khi cuộn chuột qua từng section bằng `IntersectionObserver`.
-   - **Text Shimmer Effect**: Hiệu ứng ánh kim lấp lánh trên các tiêu đề đặc quyền vàng hoàng gia.
-   - **Parallax Art Deco Floating**: Hiệu ứng nền hoa văn Art Deco trôi nhẹ nhàng 3D mô phỏng đúng thiết kế Figma.
-   - **Hero Carousel Banner**: Tự động chuyển đổi 3 banner với thanh tiến trình (progress line) và nút điều hướng mượt mà.
-   - **Card Tiers Drag/Scroll**: Băng chuyền cuộn ngang các hạng thẻ hội viên (Classic, Gold, Platinum, Sun Signature).
+2. **Hero Banner Carousel 95vh (Content 4-Grid)**:
+   - Chuyển đổi đồng bộ cả hình nền (crossfade + Ken Burns) và nội dung chữ trên cả 3 banner cùng thanh tiến trình tự động.
 
-3. **Bộ Lọc & Tìm Kiếm Nhà Hàng Tức Thì**:
-   - Phân loại món ăn theo các danh mục: *Việt Nam, Nhật Bản, Quảng Đông, Âu/Steakhouse, Hải sản*.
-   - Ô tìm kiếm thời gian thực theo tên nhà hàng và vị trí.
-   - Hộp thoại Modal Popup xem thông tin chi tiết và đặt bàn nhanh.
+3. **Danh Mục 52 Nhà Hàng Đối Tác (4 Card / Hàng)**:
+   - Phân bổ đầy đủ **52 nhà hàng** theo 5 nhóm ẩm thực (*Việt Nam (12), Nhật Bản (10), Quảng Đông (10), Âu / Steakhouse (11), Hải sản (9)*) với tỷ lệ ảnh 16:9 và Modal xem chi tiết đặt bàn.
 
-4. **Đầy đủ 6 Trang Con Theo Header Menu**:
-   - `gioi-thieu.html`
-   - `quyen-loi.html`
-   - `nha-hang.html`
-   - `dieu-khoan.html`
-   - `lien-he.html`
-   - `huong-dan-booking.html`
+4. **Section FAQ & Hạng Thẻ NCB**:
+   - Danh sách 6 câu hỏi thường gặp dạng dropdown accordion căn giữa trang.
+   - Băng chuyền cuộn ngang các hạng thẻ (*Classic, Gold, Platinum, Sun Signature*) hỗ trợ kéo chuột và ẩn thanh scroll.
 
-5. **Đáp ứng hoàn hảo đa thiết bị (Responsive Mobile / Tablet / Desktop)**:
-   - Tối ưu lưới 1440px theo wireframe Figma.
-   - Mobile Navigation Drawer mượt mà trên điện thoại.
+5. **Text-effect, Animation & Scroll-effect**:
+   - Thanh tiến trình đọc trang, parallax theo cuộn chuột, tách chữ hiển thị từng từ, hiệu ứng ánh kim shimmer, đếm số liệu và hỗ trợ `prefers-reduced-motion`.
 
 ---
 
-## 🚀 Hướng Dẫn Public Lên Vercel
+## 🚀 Hướng Dẫn Đưa Lên GitHub & Triển Khai Vercel
 
-### Cách 1: Sử dụng Vercel CLI (Khuyên dùng)
-1. Mở terminal tại thư mục `ncb-dining`:
+### Cách 1: Import từ GitHub vào Vercel (Khuyên dùng)
+1. Commit và đẩy mã nguồn lên GitHub:
    ```bash
-   cd "d:/Dự án/NCB Landingpage/ncb-dining"
+   git add .
+   git commit -m "Update NCB Dining landing page and optimize for production"
+   git push origin main
    ```
-2. Chạy lệnh:
-   ```bash
-   vercel
-   ```
-3. Chọn các tùy chọn mặc định để deploy tức thì lên môi trường Preview hoặc Production (`vercel --prod`).
+2. Truy cập [vercel.com](https://vercel.com) → **Add New Project** → chọn repository GitHub.
+3. Tại mục **Root Directory**, chọn **`ncb-dining`** (giữ Framework Preset là `Other`).
+4. Bấm **Deploy** — Vercel sẽ tự động áp dụng `ncb-dining/vercel.json` (`cleanUrls`, cache bất biến cho `/assets/*`, security headers).
 
-### Cách 2: Đẩy lên GitHub và Import vào Vercel Dashboard
-1. Tạo một repository mới trên GitHub và push thư mục `ncb-dining` lên.
-2. Truy cập [vercel.com](https://vercel.com) -> New Project -> Chọn repo và bấm **Deploy**.
-3. Website sẽ hoạt động ngay lập tức với SSL miễn phí và tốc độ cao qua Vercel Global Edge Network.
+### Cách 2: Deploy trực tiếp qua Vercel CLI
+```bash
+cd ncb-dining
+vercel --prod
+```
