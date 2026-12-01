@@ -1,0 +1,1828 @@
+/* ==========================================================================
+   NCB DINING - LANDING PAGE & ECOSYSTEM STYLESHEET
+   Phát triển dựa trên Figma Wireframe: NCB Dining · Trang chủ · VI · 1441
+   Cấu trúc phân tách: HTML5, CSS3, JavaScript ES6+
+   Hỗ trợ đầy đủ Responsive, Scroll Effects, Parallax, Text Animation & Vercel
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. CSS VARIABLES & DESIGN TOKENS
+   -------------------------------------------------------------------------- */
+:root {
+  /* Bảng màu nhận diện thương hiệu NCB & NCB Dining */
+  --dining-navy: #0e2239;          /* Xanh Navy quyền lực chủ đạo */
+  --dining-navy-dark: #071321;     /* Nền tối sâu cho Hero & Footer */
+  --dining-navy-light: #163252;    /* Navy sáng cho hover/card */
+  --dining-brand-blue: #003b73;    /* Xanh dương NCB */
+  --dining-blue-glass: rgba(0, 59, 115, 0.64); /* Kính mờ xanh cho thẻ hội viên */
+  
+  --dining-crimson: #c8102e;       /* Đỏ thương hiệu NCB */
+  --dining-crimson-hover: #aa0c24; /* Đỏ hover đậm */
+  --dining-crimson-glass: rgba(200, 16, 46, 0.64); /* Kính mờ đỏ CTA */
+
+  --dining-gold: #b89352;          /* Vàng Champagne hoàng gia */
+  --dining-gold-light: #d8b778;    /* Vàng sáng điểm nhấn */
+  --dining-gold-glow: rgba(184, 147, 82, 0.35); /* Hào quang vàng */
+
+  --dining-alabaster: #faf9f6;     /* Trắng kem ấm thanh lịch */
+  --dining-sand: #f2efe9;          /* Cát sáng */
+  --dining-cream-bg: #f8efdf;      /* Nền vàng nhạt cho section quy trình & đặc quyền */
+  
+  --dining-white: #ffffff;
+  --dining-ink: #1c1e21;           /* Màu chữ tiêu đề chính */
+  --dining-slate: #5a626a;         /* Màu chữ phụ, mô tả */
+  --dining-muted: #8d959d;         /* Màu chữ nhạt / placeholder */
+  --dining-border: #e5e0d8;        /* Đường kẻ viền tiêu chuẩn */
+  --dining-border-light: rgba(255, 255, 255, 0.15); /* Viền mờ trên nền tối */
+
+  /* Kiểu chữ (Typography) */
+  --font-serif: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Bóng đổ (Box Shadow) */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 8px 24px rgba(14, 34, 57, 0.08);
+  --shadow-lg: 0 16px 40px rgba(14, 34, 57, 0.14);
+  --shadow-card: 0 12px 32px rgba(14, 34, 57, 0.06);
+  --shadow-gold: 0 8px 24px rgba(184, 147, 82, 0.25);
+  --shadow-crimson: 0 8px 24px rgba(200, 16, 46, 0.3);
+
+  /* Bo góc (Border Radius) */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-full: 9999px;
+
+  /* Thời gian hiệu ứng chuyển động (Transitions) */
+  --transition-fast: 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-normal: 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-slow: 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Container kích thước tối đa chuẩn wireframe 1440px */
+  --max-width: 1440px;
+  --content-width: 1240px;
+}
+
+/* --------------------------------------------------------------------------
+   2. RESET & BASE STYLES
+   -------------------------------------------------------------------------- */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--dining-alabaster);
+  color: var(--dining-ink);
+  line-height: 1.6;
+  overflow-x: hidden;
+  position: relative;
+}
+
+img, svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: var(--transition-fast);
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+  outline: none;
+  transition: var(--transition-fast);
+}
+
+ul, ol {
+  list-style: none;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--content-width);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+/* --------------------------------------------------------------------------
+   3. ANIMATION & KEYFRAMES (SCROLL-IN, TEXT EFFECT, PARALLAX)
+   -------------------------------------------------------------------------- */
+/* Scroll-in & Scroll-out base classes */
+.reveal {
+  opacity: 0;
+  transform: translateY(36px);
+  transition: opacity var(--transition-slow), transform var(--transition-slow);
+  will-change: opacity, transform;
+}
+
+.reveal.revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Trạng thái scroll-out khi cuộn quá */
+.reveal.scroll-out {
+  opacity: 0.3;
+  transform: translateY(-20px);
+}
+
+.reveal-left {
+  opacity: 0;
+  transform: translateX(-40px);
+  transition: opacity var(--transition-slow), transform var(--transition-slow);
+}
+
+.reveal-left.revealed {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.reveal-right {
+  opacity: 0;
+  transform: translateX(40px);
+  transition: opacity var(--transition-slow), transform var(--transition-slow);
+}
+
+.reveal-right.revealed {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.reveal-scale {
+  opacity: 0;
+  transform: scale(0.92);
+  transition: opacity var(--transition-slow), transform var(--transition-slow);
+}
+
+.reveal-scale.revealed {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Stagger delay */
+.delay-1 { transition-delay: 0.1s; }
+.delay-2 { transition-delay: 0.2s; }
+.delay-3 { transition-delay: 0.3s; }
+.delay-4 { transition-delay: 0.4s; }
+.delay-5 { transition-delay: 0.5s; }
+
+/* Text Effects */
+.text-shimmer {
+  background: linear-gradient(90deg, #d4b572 0%, #ffffff 50%, #d4b572 100%);
+  background-size: 200% auto;
+  color: transparent;
+  -webkit-background-clip: text;
+  background-clip: text;
+  animation: shine 4s linear infinite;
+}
+
+@keyframes shine {
+  to {
+    background-position: 200% center;
+  }
+}
+
+.text-gold {
+  color: var(--dining-gold);
+}
+
+.text-crimson {
+  color: var(--dining-crimson);
+}
+
+/* Parallax Art Deco Drift */
+@keyframes decoDriftFar {
+  0% { transform: translate3d(0, 0, 0) scale(1); }
+  50% { transform: translate3d(-30px, -20px, 0) scale(1.03); }
+  100% { transform: translate3d(0, 0, 0) scale(1); }
+}
+
+@keyframes decoDriftNear {
+  0% { transform: translate3d(0, 0, 0) scale(1.02); }
+  50% { transform: translate3d(25px, 15px, 0) scale(1); }
+  100% { transform: translate3d(0, 0, 0) scale(1.02); }
+}
+
+.art-deco-bg {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.art-deco-far {
+  position: absolute;
+  top: -15%;
+  left: -15%;
+  width: 130%;
+  height: 130%;
+  opacity: 0.16;
+  background-size: cover;
+  background-position: center;
+  animation: decoDriftFar 25s ease-in-out infinite;
+}
+
+.art-deco-near {
+  position: absolute;
+  top: -10%;
+  left: -10%;
+  width: 120%;
+  height: 120%;
+  opacity: 0.10;
+  background-size: cover;
+  background-position: center;
+  animation: decoDriftNear 20s ease-in-out infinite reverse;
+}
+
+/* Pulse animation for highlights */
+@keyframes pulseGlow {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(200, 16, 46, 0.4); }
+  50% { box-shadow: 0 0 0 10px rgba(200, 16, 46, 0); }
+}
+
+.pulse-badge {
+  animation: pulseGlow 2.5s infinite;
+}
+
+/* --------------------------------------------------------------------------
+   4. NAVIGATION / HEADER
+   -------------------------------------------------------------------------- */
+.header-wrapper {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  transition: background-color var(--transition-normal), backdrop-filter var(--transition-normal), box-shadow var(--transition-normal), transform var(--transition-normal);
+}
+
+.header-wrapper.scrolled {
+  background: rgba(14, 34, 57, 0.96);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+  border-bottom: 1px solid rgba(184, 147, 82, 0.2);
+}
+
+/* Top utility bar */
+.top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 72px;
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.header-logo img {
+  height: 40px;
+  width: auto;
+  object-fit: contain;
+}
+
+.top-bar-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.hotline-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--dining-white);
+  font-weight: 600;
+  font-size: 15px;
+  letter-spacing: 0.5px;
+  transition: var(--transition-fast);
+}
+
+.hotline-link:hover {
+  color: var(--dining-gold-light);
+}
+
+.utility-divider {
+  width: 1px;
+  height: 20px;
+  background-color: rgba(229, 224, 216, 0.5);
+}
+
+.lang-switch {
+  background: var(--dining-white);
+  color: var(--dining-crimson);
+  font-weight: 700;
+  font-size: 13px;
+  padding: 4px 14px;
+  border-radius: var(--radius-full);
+  letter-spacing: 0.5px;
+  transition: var(--transition-fast);
+}
+
+.lang-switch:hover {
+  background: var(--dining-gold);
+  color: var(--dining-navy);
+}
+
+.header-divider {
+  height: 1px;
+  background-color: rgba(255, 255, 255, 0.15);
+  width: 100%;
+}
+
+/* Main Navigation Menu */
+.main-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 72px;
+  position: relative;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  gap: 8px;
+}
+
+.nav-item {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 12px;
+  color: var(--dining-white);
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: var(--radius-xs);
+  transition: var(--transition-fast);
+  position: relative;
+  white-space: nowrap;
+}
+
+.nav-item:hover, .nav-item.active {
+  color: var(--dining-gold);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.nav-item.active::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 12px;
+  right: 12px;
+  height: 2px;
+  background-color: var(--dining-gold);
+  border-radius: 2px;
+}
+
+.nav-item-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nav-item-left img, .nav-item-left svg {
+  width: 18px;
+  height: 18px;
+  opacity: 0.9;
+}
+
+.nav-item .dropdown-chevron {
+  width: 10px;
+  height: 10px;
+  opacity: 0.7;
+  transition: var(--transition-fast);
+}
+
+.nav-item:hover .dropdown-chevron {
+  transform: translateY(2px);
+  opacity: 1;
+}
+
+/* Mobile Hamburger Menu */
+.mobile-menu-toggle {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  cursor: pointer;
+  padding: 6px;
+}
+
+.mobile-menu-toggle span {
+  display: block;
+  width: 24px;
+  height: 2px;
+  background-color: var(--dining-white);
+  transition: var(--transition-fast);
+}
+
+.mobile-drawer {
+  position: fixed;
+  top: 0;
+  right: -100%;
+  width: 80%;
+  max-width: 320px;
+  height: 100vh;
+  background-color: var(--dining-navy);
+  box-shadow: -4px 0 20px rgba(0, 0, 0, 0.3);
+  padding: 80px 24px 32px;
+  z-index: 99;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  transition: right var(--transition-normal);
+  overflow-y: auto;
+}
+
+.mobile-drawer.open {
+  right: 0;
+}
+
+.mobile-drawer-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 98;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--transition-normal);
+}
+
+.mobile-drawer-overlay.open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.mobile-nav-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--dining-white);
+  font-size: 16px;
+  font-weight: 600;
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  transition: var(--transition-fast);
+}
+
+.mobile-nav-link:hover, .mobile-nav-link.active {
+  background: rgba(184, 147, 82, 0.15);
+  color: var(--dining-gold);
+}
+
+/* --------------------------------------------------------------------------
+   5. HERO BANNER & CAROUSEL SECTION
+   -------------------------------------------------------------------------- */
+.hero-section {
+  position: relative;
+  min-height: 940px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding-bottom: 56px;
+  padding-top: 180px;
+  overflow: hidden;
+  background-color: var(--dining-navy-dark);
+}
+
+.hero-bg-container {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.hero-bg-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 8s ease;
+}
+
+.hero-section:hover .hero-bg-img {
+  transform: scale(1.04);
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(6, 15, 23, 0.94) 0%, rgba(6, 15, 23, 0.75) 45%, rgba(6, 15, 23, 0.15) 100%);
+  z-index: 2;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 3;
+  width: 100%;
+  max-width: var(--content-width);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.hero-text-block {
+  max-width: 580px;
+  margin-bottom: 72px;
+}
+
+.hero-badge {
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--dining-gold);
+  margin-bottom: 16px;
+}
+
+.hero-title {
+  font-family: var(--font-serif);
+  font-size: 54px;
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--dining-white);
+  margin-bottom: 24px;
+}
+
+.hero-desc {
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.88);
+  line-height: 1.6;
+  margin-bottom: 36px;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background-color: var(--dining-crimson);
+  color: var(--dining-white);
+  font-size: 16px;
+  font-weight: 600;
+  padding: 14px 28px;
+  border-radius: var(--radius-xs);
+  box-shadow: var(--shadow-crimson);
+  transition: var(--transition-normal);
+}
+
+.btn-primary:hover {
+  background-color: var(--dining-crimson-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(200, 16, 46, 0.45);
+}
+
+.btn-primary .arrow {
+  transition: transform var(--transition-fast);
+}
+
+.btn-primary:hover .arrow {
+  transform: translateX(4px);
+}
+
+/* Banner Carousel Controls */
+.carousel-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  padding-top: 24px;
+}
+
+.slide-selectors {
+  display: flex;
+  gap: 32px;
+}
+
+.slide-tab {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  cursor: pointer;
+  width: 170px;
+}
+
+.slide-tab-title {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.7px;
+  color: rgba(255, 255, 255, 0.65);
+  transition: color var(--transition-fast);
+}
+
+.slide-tab.active .slide-tab-title {
+  color: var(--dining-gold);
+}
+
+.slide-tab-line {
+  width: 100%;
+  height: 2px;
+  background-color: rgba(255, 255, 255, 0.25);
+  position: relative;
+  overflow: hidden;
+}
+
+.slide-tab-line-fill {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 0%;
+  background-color: var(--dining-gold);
+  transition: width 0.1s linear;
+}
+
+.slide-tab.active .slide-tab-line-fill {
+  width: 100%;
+}
+
+.carousel-nav-btns {
+  display: flex;
+  gap: 16px;
+}
+
+.carousel-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-full);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(14, 34, 57, 0.6);
+  backdrop-filter: blur(4px);
+  cursor: pointer;
+  transition: var(--transition-fast);
+}
+
+.carousel-btn:hover {
+  background: var(--dining-gold);
+  border-color: var(--dining-gold);
+  transform: scale(1.08);
+}
+
+.carousel-btn img {
+  width: 20px;
+  height: 20px;
+}
+
+/* --------------------------------------------------------------------------
+   6. SECTION: 3 BƯỚC HƯỚNG DẪN BOOKING (#huong-dan-booking)
+   -------------------------------------------------------------------------- */
+.booking-steps-section {
+  background-color: var(--dining-cream-bg);
+  padding: 96px 0;
+  position: relative;
+}
+
+.section-header {
+  text-align: center;
+  max-width: 820px;
+  margin: 0 auto 56px;
+}
+
+.section-tag {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: var(--dining-slate);
+  margin-bottom: 12px;
+}
+
+.section-title {
+  font-family: var(--font-serif);
+  font-size: 38px;
+  font-weight: 700;
+  color: var(--dining-navy);
+  line-height: 1.25;
+  margin-bottom: 16px;
+}
+
+.section-desc {
+  font-size: 16px;
+  color: var(--dining-slate);
+  line-height: 1.6;
+}
+
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.step-card {
+  background: var(--dining-white);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--dining-border);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform var(--transition-normal), box-shadow var(--transition-normal);
+}
+
+.step-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-lg);
+}
+
+.step-img-box {
+  height: 220px;
+  position: relative;
+  overflow: hidden;
+}
+
+.step-img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-slow);
+}
+
+.step-card:hover .step-img-box img {
+  transform: scale(1.08);
+}
+
+.step-badge {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  background: rgba(14, 34, 57, 0.95);
+  border: 1px solid var(--dining-gold);
+  border-radius: var(--radius-full);
+  padding: 6px 14px;
+  color: var(--dining-gold);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.step-body {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+}
+
+.step-subtag {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--dining-crimson);
+  letter-spacing: 0.5px;
+}
+
+.step-heading {
+  font-family: var(--font-serif);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--dining-navy);
+  line-height: 1.3;
+}
+
+.step-desc {
+  font-size: 14px;
+  color: var(--dining-slate);
+  line-height: 1.6;
+}
+
+/* --------------------------------------------------------------------------
+   7. SECTION: ĐẶC QUYỀN & BENTO GRID (#quyen-loi)
+   -------------------------------------------------------------------------- */
+.privileges-section {
+  background-color: var(--dining-cream-bg);
+  padding: 96px 0;
+  position: relative;
+  border-top: 1px solid rgba(229, 224, 216, 0.7);
+}
+
+.bento-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.bento-hero-card {
+  background: var(--dining-white);
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--dining-border);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform var(--transition-normal), box-shadow var(--transition-normal);
+}
+
+.bento-hero-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-lg);
+}
+
+.bento-hero-img-box {
+  height: 270px;
+  position: relative;
+  overflow: hidden;
+}
+
+.bento-hero-img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-slow);
+}
+
+.bento-hero-card:hover .bento-hero-img-box img {
+  transform: scale(1.06);
+}
+
+.bento-badge {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: rgba(14, 34, 57, 0.95);
+  border: 1px solid var(--dining-gold);
+  border-radius: var(--radius-full);
+  padding: 6px 14px;
+  color: var(--dining-gold);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.bento-body {
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.bento-tag-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.bento-tag-row img, .bento-tag-row svg {
+  width: 22px;
+  height: 22px;
+}
+
+.bento-tag-text {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  color: var(--dining-crimson);
+  text-transform: uppercase;
+}
+
+.bento-title {
+  font-family: var(--font-serif);
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--dining-navy);
+  line-height: 1.25;
+}
+
+.bento-highlight {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--dining-crimson);
+}
+
+.bento-desc {
+  font-size: 15px;
+  color: var(--dining-slate);
+  line-height: 1.55;
+}
+
+.bento-checklist {
+  margin-top: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #2d3748;
+}
+
+.bento-checklist-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.bento-checklist-item span {
+  color: #10b981;
+  font-weight: bold;
+}
+
+/* Bento Right Column (Stacked Cards) */
+.bento-stacked-col {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.bento-mini-card {
+  background: var(--dining-white);
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--dining-border);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 210px 1fr;
+  height: 270px;
+  transition: transform var(--transition-normal), box-shadow var(--transition-normal);
+}
+
+.bento-mini-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-lg);
+}
+
+.bento-mini-thumb {
+  position: relative;
+  height: 100%;
+  overflow: hidden;
+}
+
+.bento-mini-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-slow);
+}
+
+.bento-mini-card:hover .bento-mini-thumb img {
+  transform: scale(1.08);
+}
+
+.bento-mini-body {
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  justify-content: center;
+}
+
+.bento-mini-title {
+  font-family: var(--font-serif);
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--dining-navy);
+  line-height: 1.25;
+}
+
+.bento-mini-desc {
+  font-size: 14px;
+  color: var(--dining-slate);
+  line-height: 1.5;
+}
+
+/* --------------------------------------------------------------------------
+   8. SECTION: DANH SÁCH NHÀ HÀNG (#nha-hang)
+   -------------------------------------------------------------------------- */
+.restaurants-section {
+  background-color: var(--dining-navy);
+  padding: 100px 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.restaurants-header {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 40px;
+  position: relative;
+  z-index: 2;
+}
+
+.restaurants-header .section-tag {
+  color: var(--dining-gold);
+}
+
+.restaurants-header .section-title {
+  color: var(--dining-white);
+  font-size: 46px;
+}
+
+/* Filters and Search */
+.filter-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 40px;
+  position: relative;
+  z-index: 2;
+  flex-wrap: wrap;
+}
+
+.cuisine-categories {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  padding: 10px 22px;
+  border-radius: var(--radius-full);
+  font-size: 15px;
+  font-weight: 600;
+  background: var(--dining-white);
+  color: var(--dining-navy);
+  cursor: pointer;
+  transition: var(--transition-fast);
+  white-space: nowrap;
+}
+
+.filter-btn:hover {
+  background: var(--dining-gold-light);
+  color: var(--dining-navy);
+  transform: translateY(-2px);
+}
+
+.filter-btn.active {
+  background: var(--dining-crimson);
+  color: var(--dining-white);
+  box-shadow: 0 4px 14px rgba(200, 16, 46, 0.4);
+}
+
+.search-box {
+  position: relative;
+  min-width: 280px;
+}
+
+.search-input {
+  width: 100%;
+  padding: 10px 18px 10px 42px;
+  border-radius: var(--radius-full);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--dining-white);
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+  transition: var(--transition-fast);
+}
+
+.search-input::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.search-input:focus {
+  background: rgba(255, 255, 255, 0.2);
+  border-color: var(--dining-gold);
+  box-shadow: 0 0 0 3px var(--dining-gold-glow);
+}
+
+.search-icon {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 16px;
+  height: 16px;
+  opacity: 0.7;
+}
+
+/* Restaurants Grid */
+.restaurants-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  position: relative;
+  z-index: 2;
+}
+
+.restaurant-card {
+  background: var(--dining-white);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--dining-border);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform var(--transition-normal), box-shadow var(--transition-normal);
+}
+
+.restaurant-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+}
+
+.restaurant-thumb {
+  height: 240px;
+  position: relative;
+  overflow: hidden;
+}
+
+.restaurant-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-slow);
+}
+
+.restaurant-card:hover .restaurant-thumb img {
+  transform: scale(1.08);
+}
+
+.discount-tag {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: var(--dining-gold);
+  color: var(--dining-navy);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+  padding: 8px 16px;
+  border-radius: var(--radius-full);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.restaurant-body {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;
+}
+
+.restaurant-location {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  color: var(--dining-gold);
+  text-transform: uppercase;
+}
+
+.restaurant-name {
+  font-family: var(--font-serif);
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--dining-ink);
+  line-height: 1.3;
+}
+
+.restaurant-desc {
+  font-size: 15px;
+  color: var(--dining-slate);
+  line-height: 1.5;
+  flex: 1;
+}
+
+.restaurant-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--dining-ink);
+  margin-top: 8px;
+  transition: color var(--transition-fast);
+}
+
+.restaurant-card:hover .restaurant-link {
+  color: var(--dining-crimson);
+}
+
+.restaurant-link .arrow {
+  transition: transform var(--transition-fast);
+}
+
+.restaurant-card:hover .restaurant-link .arrow {
+  transform: translateX(4px);
+}
+
+/* --------------------------------------------------------------------------
+   9. SECTION: DÀNH RIÊNG CHO BẠN & CAROUSEL THẺ HỘI VIÊN (#gioi-thieu)
+   -------------------------------------------------------------------------- */
+.card-tiers-section {
+  position: relative;
+  padding: 100px 0;
+  background-color: var(--dining-navy-dark);
+  overflow: hidden;
+}
+
+.card-tiers-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.card-tiers-bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.card-tiers-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(5, 13, 23, 0.94) 0%, rgba(8, 20, 36, 0.8) 60%, rgba(8, 20, 36, 0.92) 100%);
+  z-index: 2;
+}
+
+.card-tiers-content {
+  position: relative;
+  z-index: 3;
+}
+
+.card-tiers-header {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto 56px;
+}
+
+.card-tiers-header .section-title {
+  color: var(--dining-white);
+  font-size: 36px;
+  line-height: 1.3;
+}
+
+.card-tiers-header .section-desc {
+  color: var(--dining-sand);
+  font-size: 16px;
+}
+
+/* Horizontal Scroll / Carousel for Cards */
+.tiers-track-wrapper {
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding-bottom: 24px;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: var(--dining-gold) rgba(255, 255, 255, 0.1);
+}
+
+.tiers-track-wrapper::-webkit-scrollbar {
+  height: 6px;
+}
+
+.tiers-track-wrapper::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: var(--radius-full);
+}
+
+.tiers-track-wrapper::-webkit-scrollbar-thumb {
+  background-color: var(--dining-gold);
+  border-radius: var(--radius-full);
+}
+
+.tiers-track {
+  display: flex;
+  gap: 28px;
+  width: max-content;
+  padding: 10px 4px;
+}
+
+.tier-card {
+  background: var(--dining-blue-glass);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 2px solid var(--dining-brand-blue);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  padding: 32px 36px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 20px;
+  transition: transform var(--transition-normal), border-color var(--transition-normal), box-shadow var(--transition-normal);
+}
+
+.tier-card:hover {
+  transform: translateY(-8px);
+  border-color: var(--dining-gold);
+  box-shadow: 0 16px 36px rgba(184, 147, 82, 0.3);
+}
+
+.tier-images-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  height: 180px;
+}
+
+.tier-images-row img {
+  height: 180px;
+  width: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.4));
+  transition: transform var(--transition-normal);
+}
+
+.tier-card:hover .tier-images-row img {
+  transform: scale(1.05) rotate(-1deg);
+}
+
+.tier-name {
+  font-family: var(--font-serif);
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--dining-white);
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+/* --------------------------------------------------------------------------
+   10. FOOTER & LINKCARE PARTNER BAR
+   -------------------------------------------------------------------------- */
+.footer {
+  background-color: var(--dining-navy);
+  color: var(--dining-white);
+  position: relative;
+  overflow: hidden;
+  padding-top: 80px;
+}
+
+/* Final Invitation Call-out Banner */
+.invitation-banner {
+  background: var(--dining-crimson-glass);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  padding: 44px 56px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  margin-bottom: 72px;
+  position: relative;
+  z-index: 2;
+}
+
+.invitation-left {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.invitation-thumb {
+  width: 110px;
+  height: 110px;
+  border-radius: var(--radius-md);
+  border: 2px solid var(--dining-white);
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.invitation-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.invitation-text {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.invitation-tag {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.invitation-heading {
+  font-family: var(--font-serif);
+  font-size: 26px;
+  font-weight: 700;
+  font-style: italic;
+  line-height: 1.3;
+}
+
+.invitation-action {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.btn-book-now {
+  background: var(--dining-white);
+  color: var(--dining-ink);
+  font-size: 16px;
+  font-weight: 700;
+  padding: 16px 32px;
+  border-radius: var(--radius-md);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: var(--shadow-md);
+  transition: var(--transition-normal);
+  white-space: nowrap;
+}
+
+.btn-book-now:hover {
+  background: var(--dining-gold);
+  color: var(--dining-navy);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-gold);
+}
+
+.invitation-note {
+  font-size: 12px;
+  font-weight: 600;
+  font-style: italic;
+  letter-spacing: 0.5px;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* Footer Main Columns */
+.footer-main {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 56px;
+  padding-bottom: 64px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+  position: relative;
+  z-index: 2;
+}
+
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.footer-logo img {
+  height: 46px;
+  width: auto;
+  object-fit: contain;
+}
+
+.footer-brand-desc {
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.6;
+  max-width: 420px;
+}
+
+.footer-col-title {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: var(--dining-gold);
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+.footer-nav-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer-nav-link {
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.9);
+  transition: color var(--transition-fast);
+}
+
+.footer-nav-link:hover {
+  color: var(--dining-gold);
+  padding-left: 4px;
+}
+
+.footer-contact-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.footer-contact-list a:hover {
+  color: var(--dining-gold);
+}
+
+.footer-contact-list .small {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* LinkCare Partner Bar */
+.linkcare-bar {
+  background-color: #002b49;
+  padding: 24px 0;
+  color: var(--dining-white);
+  font-size: 13px;
+  line-height: 1.6;
+  position: relative;
+  z-index: 2;
+}
+
+.linkcare-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.linkcare-text a {
+  color: #0af;
+  text-decoration: underline;
+  font-weight: 600;
+}
+
+.linkcare-logos {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-shrink: 0;
+}
+
+.linkcare-logos img {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+}
+
+/* --------------------------------------------------------------------------
+   11. SUBPAGE COMMON HERO & BREADCRUMBS
+   -------------------------------------------------------------------------- */
+.subpage-hero {
+  background-color: var(--dining-navy);
+  padding: 160px 0 70px;
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+}
+
+.subpage-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--dining-gold);
+  margin-bottom: 16px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.breadcrumb a {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.breadcrumb a:hover {
+  color: var(--dining-white);
+}
+
+.subpage-title {
+  font-family: var(--font-serif);
+  font-size: 44px;
+  font-weight: 700;
+  color: var(--dining-white);
+  line-height: 1.25;
+  margin-bottom: 16px;
+}
+
+.subpage-desc {
+  font-size: 16px;
+  color: var(--dining-sand);
+  line-height: 1.6;
+}
+
+/* Content block styling for subpages */
+.content-section {
+  padding: 80px 0;
+}
+
+.card-white {
+  background: var(--dining-white);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--dining-border);
+  box-shadow: var(--shadow-sm);
+  padding: 40px;
+  margin-bottom: 32px;
+}
+
+/* --------------------------------------------------------------------------
+   12. MODAL DIALOG (RESTAURANT DETAILS & BOOKING)
+   -------------------------------------------------------------------------- */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(14, 34, 57, 0.85);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--transition-normal);
+  padding: 24px;
+}
+
+.modal-overlay.open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.modal-dialog {
+  background: var(--dining-white);
+  border-radius: var(--radius-xl);
+  max-width: 680px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: var(--shadow-lg);
+  position: relative;
+  transform: translateY(20px) scale(0.96);
+  transition: transform var(--transition-normal);
+}
+
+.modal-overlay.open .modal-dialog {
+  transform: translateY(0) scale(1);
+}
+
+.modal-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-full);
+  background: rgba(14, 34, 57, 0.8);
+  color: var(--dining-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  cursor: pointer;
+  z-index: 10;
+  transition: var(--transition-fast);
+}
+
+.modal-close:hover {
+  background: var(--dining-crimson);
+}
+
+.modal-image {
+  height: 280px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.modal-content {
+  padding: 32px;
+}
+
+.modal-tag {
+  color: var(--dining-gold);
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.modal-title {
+  font-family: var(--font-serif);
+  font-size: 28px;
+  color: var(--dining-navy);
+  margin-bottom: 16px;
+}
+
+.modal-desc {
+  font-size: 15px;
+  color: var(--dining-slate);
+  margin-bottom: 24px;
+}
+
+.modal-cta-box {
+  background: var(--dining-alabaster);
+  border: 1px solid var(--dining-border);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* --------------------------------------------------------------------------
+   13. RESPONSIVE DESIGN (BREAKPOINTS)
+   -------------------------------------------------------------------------- */
+@media (max-width: 1200px) {
+  .top-bar, .main-nav {
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+  .restaurants-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .steps-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+  }
+}
+
+@media (max-width: 992px) {
+  .main-nav .nav-links {
+    display: none;
+  }
+  .mobile-menu-toggle {
+    display: flex;
+  }
+  .bento-grid {
+    grid-template-columns: 1fr;
+  }
+  .bento-mini-card {
+    height: auto;
+    grid-template-columns: 1fr;
+  }
+  .bento-mini-thumb {
+    height: 200px;
+  }
+  .steps-grid {
+    grid-template-columns: 1fr;
+  }
+  .footer-main {
+    grid-template-columns: 1fr 1fr;
+  }
+  .hero-title {
+    font-size: 42px;
+  }
+  .invitation-banner {
+    flex-direction: column;
+    text-align: center;
+  }
+  .invitation-left {
+    flex-direction: column;
+  }
+  .invitation-action {
+    align-items: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .top-bar {
+    padding: 12px 20px;
+  }
+  .hotline-link span {
+    display: none;
+  }
+  .hero-section {
+    min-height: 800px;
+    padding-top: 140px;
+  }
+  .hero-title {
+    font-size: 34px;
+  }
+  .restaurants-grid {
+    grid-template-columns: 1fr;
+  }
+  .footer-main {
+    grid-template-columns: 1fr;
+  }
+  .linkcare-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+  .slide-selectors {
+    display: none;
+  }
+}

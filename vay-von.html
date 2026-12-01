@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vay Vốn Cá Nhân & Vay Mua Nhà Sun Group — NCB</title>
+  <meta name="description" content="Các gói vay vốn mua nhà Sun Group, vay mua ô tô, vay tiêu dùng lãi suất chỉ từ 5.99%/năm. Hạn mức vay tới 85% giá trị tài sản, phê duyệt siêu tốc tại NCB.">
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22 font-weight=%22bold%22 fill=%22%23003B73%22>N</text></svg>">
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       1. HEADER SECTION
+       ========================================================================== -->
+  <header class="header-wrapper" role="banner">
+    <div class="header-topbar">
+      <div class="container">
+        <nav class="segment-tabs" aria-label="Phân khúc khách hàng">
+          <a href="index.html" class="segment-tab active">Cá nhân</a>
+          <a href="doanh-nghiep.html" class="segment-tab">Doanh nghiệp</a>
+          <a href="priority.html" class="segment-tab">Khách hàng Ưu tiên</a>
+        </nav>
+        <nav class="utility-links" aria-label="Tiện ích liên kết">
+          <a href="ve-ncb.html">Về NCB</a>
+          <a href="tin-tuc.html">Tin tức</a>
+          <a href="mang-luoi.html">Mạng lưới</a>
+          <a href="#ngon-ngu" style="font-weight: 600;">VN | EN</a>
+        </nav>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="main-nav">
+        <a href="index.html" class="nav-logo" aria-label="Trang chủ NCB">
+          <span>NCB</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Menu điều hướng chính">
+          <a href="tai-khoan.html" class="nav-link">Tài khoản</a>
+          <a href="the.html" class="nav-link">Thẻ</a>
+          <a href="tiet-kiem.html" class="nav-link">Tiết kiệm</a>
+          <a href="vay-von.html" class="nav-link active">Vay vốn</a>
+          <a href="ngan-hang-so.html" class="nav-link">Ngân hàng số</a>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="dang-nhap.html" class="btn login-btn">
+            Đăng nhập
+          </a>
+          <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Mở menu di động" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer" role="navigation" aria-label="Menu di động">
+      <a href="tai-khoan.html" class="nav-link">Tài khoản</a>
+      <a href="the.html" class="nav-link">Thẻ tín dụng</a>
+      <a href="tiet-kiem.html" class="nav-link">Tiết kiệm</a>
+      <a href="vay-von.html" class="nav-link active">Vay vốn</a>
+      <a href="ngan-hang-so.html" class="nav-link">Ngân hàng số</a>
+      <a href="priority.html" class="nav-link" style="color: var(--color-gold-400);">NCB Priority</a>
+      <div style="margin-top: 16px; display: flex; flex-direction: column; gap: 12px;">
+        <a href="dang-nhap.html" class="btn btn-primary" style="width: 100%;">Đăng nhập Internet Banking</a>
+        <a href="#dang-ky-vay" class="btn btn-secondary" style="width: 100%;">Đăng ký vay online</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==========================================================================
+         PAGE HERO BANNER & BREADCRUMBS
+         ========================================================================== -->
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero-grid">
+          <div class="page-hero-content">
+            <nav class="breadcrumb-nav" aria-label="Đường dẫn trang">
+              <ol class="breadcrumb-list">
+                <li class="breadcrumb-item"><a href="index.html">Trang chủ</a></li>
+                <li class="breadcrumb-separator">/</li>
+                <li class="breadcrumb-item"><a href="index.html">Khách hàng Cá nhân</a></li>
+                <li class="breadcrumb-separator">/</li>
+                <li class="breadcrumb-item active" aria-current="page">Vay vốn cá nhân</li>
+              </ol>
+            </nav>
+
+            <div class="badge badge-accent animate-float">
+              <span class="live-pulse-dot"></span> LÃI SUẤT ƯU ĐÃI TỪ 5.99%/NĂM
+            </div>
+
+            <h1 class="page-hero-title">
+              Giải pháp Vay Vốn NCB — <span class="shimmer-text">Vững bước an cư & Kinh doanh</span>
+            </h1>
+
+            <p class="page-hero-desc">
+              Hạn mức tài trợ lên tới 85% giá trị tài sản bảo đảm, thời hạn vay linh hoạt đến 35 năm, ân hạn nợ gốc tới 36 tháng. Gói tài trợ độc quyền dành riêng cho khách hàng mua bất động sản Sun Group.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#dang-ky-vay" class="btn btn-primary">Đăng ký vay vốn ngay</a>
+              <a href="#tinh-toan-vay" class="btn btn-secondary">Tính phương án trả góp</a>
+            </div>
+          </div>
+
+          <div class="page-hero-image-wrap">
+            <img src="assets/images/loan_home.jpg" alt="Vay mua nhà bất động sản Sun Group cùng NCB" class="page-hero-img">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Subpage Navigation Tabs -->
+    <nav class="subpage-nav-bar" aria-label="Điều hướng nhanh trang vay vốn">
+      <div class="container">
+        <div class="subpage-tabs">
+          <a href="#cac-goi-vay" class="subpage-tab-link active">Gói vay nổi bật</a>
+          <a href="#vay-sun-group" class="subpage-tab-link">Gói Vay Sun Group</a>
+          <a href="#tinh-toan-vay" class="subpage-tab-link">Bảng tính trả nợ</a>
+          <a href="#quy-trinh-vay" class="subpage-tab-link">Quy trình thủ tục</a>
+          <a href="#dang-ky-vay" class="subpage-tab-link">Đăng ký tư vấn</a>
+          <a href="#cau-hoi-thuong-gap" class="subpage-tab-link">Hỏi đáp FAQ</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ==========================================================================
+         SECTION 1: CÁC GÓI VAY NỔI BẬT
+         ========================================================================== -->
+    <section class="section" id="cac-goi-vay">
+      <div class="container">
+        <div class="scroll-reveal" style="text-align: center; max-width: 720px; margin: 0 auto 48px auto;">
+          <div class="badge badge-gold" style="margin-bottom: 12px;">LINH HOẠT TÀI CHÍNH</div>
+          <h2 class="section-title">Các gói tín dụng cá nhân tối ưu tại NCB</h2>
+          <p style="color: var(--color-gray-600); font-size: 1rem;">Đáp ứng nhanh mọi nhu cầu an cư, sở hữu xe hơi hay bổ sung vốn sản xuất kinh doanh.</p>
+        </div>
+
+        <div class="supporting-cards-grid scroll-reveal stagger-1">
+          <!-- Gói 1: Vay mua nhà Sun Group -->
+          <article class="product-card">
+            <div class="product-card-visual">
+              <img src="assets/images/loan_home.jpg" alt="Gói Vay mua nhà Bất động sản Sun Group" class="product-card-img" loading="lazy">
+              <div class="product-card-photo-overlay">
+                <span class="product-card-badge-tag" style="background: var(--color-gold-400); color: #000;">Dự án Sun Group</span>
+              </div>
+            </div>
+            <div class="product-card-body">
+              <h3 class="product-card-name">Vay Mua Bất Động Sản Sun Group</h3>
+              <p class="product-card-desc">Tài trợ mua căn hộ cao cấp, biệt thự nghỉ dưỡng, shophouse thương mại tại các dự án kiệt tác của Sun Group trên toàn quốc.</p>
+              <ul class="priority-card-perks" style="border: none; padding-top: 0; margin-top: auto;">
+                <li class="priority-card-perk-item"><span class="priority-gold-dot"></span> Tài trợ đến 85% giá trị HĐMB</li>
+                <li class="priority-card-perk-item"><span class="priority-gold-dot"></span> Ân hạn nợ gốc tối đa 36 tháng</li>
+              </ul>
+              <a href="#dang-ky-vay" class="btn btn-navy" style="width: 100%; margin-top: 16px;">Đăng ký vay nhà</a>
+            </div>
+          </article>
+
+          <!-- Gói 2: Vay mua ô tô -->
+          <article class="product-card">
+            <div class="product-card-visual">
+              <img src="assets/images/card_tuhao.jpg" alt="Gói Vay Mua Ô Tô NCB Auto" class="product-card-img" loading="lazy">
+              <div class="product-card-photo-overlay">
+                <span class="product-card-badge-tag">Phê duyệt 4h</span>
+              </div>
+            </div>
+            <div class="product-card-body">
+              <h3 class="product-card-name">Vay Mua Ô Tô (NCB Auto)</h3>
+              <p class="product-card-desc">Hỗ trợ tài chính mua ô tô mới hoặc đã qua sử dụng cho mục đích đi lại cá nhân hoặc kinh doanh dịch vụ vận tải hành khách.</p>
+              <ul class="priority-card-perks" style="border: none; padding-top: 0; margin-top: auto;">
+                <li class="priority-card-perk-item"><span class="priority-gold-dot"></span> Cho vay tới 80% giá trị xe</li>
+                <li class="priority-card-perk-item"><span class="priority-gold-dot"></span> Thời gian vay dài đến 8 năm</li>
+              </ul>
+              <a href="#dang-ky-vay" class="btn btn-navy" style="width: 100%; margin-top: 16px;">Đăng ký vay xe</a>
+            </div>
+          </article>
+
+          <!-- Gói 3: Vay sản xuất kinh doanh -->
+          <article class="product-card">
+            <div class="product-card-visual">
+              <img src="assets/images/business_corporate.jpg" alt="Vay sản xuất kinh doanh tiểu thương" class="product-card-img" loading="lazy">
+              <div class="product-card-photo-overlay">
+                <span class="product-card-badge-tag">Hộ kinh doanh</span>
+              </div>
+            </div>
+            <div class="product-card-body">
+              <h3 class="product-card-name">Vay Vốn Sản Xuất Kinh Doanh</h3>
+              <p class="product-card-desc">Bổ sung nguồn vốn lưu động tức thì cho hộ kinh doanh, doanh nghiệp gia đình. Phương thức trả nợ gốc lãi linh hoạt theo chu kỳ dòng tiền.</p>
+              <ul class="priority-card-perks" style="border: none; padding-top: 0; margin-top: auto;">
+                <li class="priority-card-perk-item"><span class="priority-gold-dot"></span> Hạn mức cấp sẵn tới 10 tỷ đồng</li>
+                <li class="priority-card-perk-item"><span class="priority-gold-dot"></span> Lãi suất siêu cạnh tranh</li>
+              </ul>
+              <a href="#dang-ky-vay" class="btn btn-navy" style="width: 100%; margin-top: 16px;">Vay kinh doanh</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 2: ĐẶC QUYỀN VAY DỰ ÁN SUN GROUP
+         ========================================================================== -->
+    <section class="section" id="vay-sun-group" style="background-color: var(--color-gray-50);">
+      <div class="container">
+        <div class="bento-card-izimobile scroll-reveal" style="background: linear-gradient(135deg, #001226 0%, #002B59 100%); padding: 48px;">
+          <div style="display: flex; flex-direction: column; gap: 20px;">
+            <div class="badge badge-gold">ĐỐI TÁC CHIẾN LƯỢC TOÀN DIỆN</div>
+            <h2 style="font-size: 2.25rem; font-weight: 800; color: #fff; line-height: 1.25;">
+              Chính sách tài chính độc quyền tại các dự án Sun Group
+            </h2>
+            <p style="color: #CBD5E1; font-size: 1rem; line-height: 1.6; max-width: 680px;">
+              Là ngân hàng chiến lược cùng Sun Group, NCB cam kết mang lại giải pháp tài chính ưu việt nhất cho khách hàng sở hữu bất động sản tại các kiệt tác nghỉ dưỡng & đô thị biển:
+            </p>
+
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-top: 12px;">
+              <div style="background: rgba(255,255,255,0.08); padding: 18px; border-radius: var(--radius-md); border: 1px solid rgba(215,180,95,0.3);">
+                <div style="font-size: 1.5rem; font-weight: 800; color: var(--color-gold-400);">5.99%</div>
+                <div style="font-size: 0.8125rem; color: #E2E8F0; margin-top: 4px;">Lãi suất ưu đãi cố định năm đầu</div>
+              </div>
+              <div style="background: rgba(255,255,255,0.08); padding: 18px; border-radius: var(--radius-md); border: 1px solid rgba(215,180,95,0.3);">
+                <div style="font-size: 1.5rem; font-weight: 800; color: var(--color-gold-400);">85%</div>
+                <div style="font-size: 0.8125rem; color: #E2E8F0; margin-top: 4px;">Tỷ lệ cho vay tối đa giá trị HĐMB</div>
+              </div>
+              <div style="background: rgba(255,255,255,0.08); padding: 18px; border-radius: var(--radius-md); border: 1px solid rgba(215,180,95,0.3);">
+                <div style="font-size: 1.5rem; font-weight: 800; color: var(--color-gold-400);">36 tháng</div>
+                <div style="font-size: 0.8125rem; color: #E2E8F0; margin-top: 4px;">Ân hạn không trả nợ gốc tối đa</div>
+              </div>
+              <div style="background: rgba(255,255,255,0.08); padding: 18px; border-radius: var(--radius-md); border: 1px solid rgba(215,180,95,0.3);">
+                <div style="font-size: 1.5rem; font-weight: 800; color: var(--color-gold-400);">35 năm</div>
+                <div style="font-size: 0.8125rem; color: #E2E8F0; margin-top: 4px;">Thời hạn vay dài hạn giảm áp lực</div>
+              </div>
+            </div>
+
+            <div style="margin-top: 16px;">
+              <a href="#dang-ky-vay" class="btn btn-gold">Nhận bảng tính trả góp dự án Sun Group</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 3: BẢNG TÍNH TRẢ GÓP TƯƠNG TÁC
+         ========================================================================== -->
+    <section class="section calculator-section" id="tinh-toan-vay">
+      <div class="container">
+        <div class="scroll-reveal" style="text-align: center; max-width: 720px; margin: 0 auto 36px auto;">
+          <h2 class="section-title">Dự tính phương án trả nợ khoản vay</h2>
+          <p style="color: var(--color-gray-600); font-size: 1rem;">Ước tính số tiền thanh toán định kỳ hàng tháng để chủ động tài chính gia đình.</p>
+        </div>
+
+        <div class="calculator-panel scroll-reveal stagger-1">
+          <div class="calculator-inputs">
+            <div class="calc-mode-toggle" role="group" aria-label="Chế độ tính toán">
+              <button class="calc-mode-btn" data-mode="savings">Tính lãi tiết kiệm</button>
+              <button class="calc-mode-btn active" data-mode="loan">Ước tính khoản vay</button>
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-label-row">
+                <span class="slider-label">Số tiền cần vay:</span>
+                <span class="slider-value-display" id="depositValueDisplay">1.000.000.000 VNĐ</span>
+              </div>
+              <input type="range" class="range-slider" id="depositAmountSlider" min="50000000" max="5000000000" step="50000000" value="1000000000" aria-label="Kéo chọn số tiền vay">
+              <div class="range-limits-row">
+                <span>50 triệu</span>
+                <span>5 tỷ</span>
+              </div>
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-label-row">
+                <span class="slider-label">Thời hạn vay:</span>
+                <span class="slider-value-display" id="termValueDisplay">120 tháng</span>
+              </div>
+              <input type="range" class="range-slider" id="depositTermSlider" min="12" max="240" step="12" value="120" aria-label="Kéo chọn thời hạn vay">
+              <div class="range-limits-row">
+                <span>12 tháng (1 năm)</span>
+                <span>240 tháng (20 năm)</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="calculator-result-card">
+            <div class="result-heading">Số tiền thanh toán dự kiến / tháng</div>
+            <div class="result-number" id="interestResultDisplay">15.750.000 VNĐ</div>
+            <div class="result-rate" id="interestRateDisplay">Lãi suất ưu đãi: 8,9%/năm</div>
+            <div class="result-disclaimer">Ước tính theo phương thức trả nợ gốc đều, lãi giảm dần.</div>
+            <a href="#dang-ky-vay" class="btn btn-primary" style="width: 100%;">
+              Đăng ký tư vấn gói vay này
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 4: QUY TRÌNH THỦ TỤC VAY VỐN (4 BƯỚC)
+         ========================================================================== -->
+    <section class="section" id="quy-trinh-vay">
+      <div class="container">
+        <div class="scroll-reveal" style="text-align: center; max-width: 720px; margin: 0 auto 40px auto;">
+          <div class="badge" style="background: var(--color-brand-light); color: var(--color-brand-primary); margin-bottom: 12px;">NHANH CHÓNG & MINH BẠCH</div>
+          <h2 class="section-title">4 bước nhận giải ngân khoản vay tại NCB</h2>
+          <p style="color: var(--color-gray-600); font-size: 1rem;">Quy trình thẩm định đơn giản, hồ sơ tinh gọn, hỗ trợ tư vấn tận nơi.</p>
+        </div>
+
+        <div class="steps-grid scroll-reveal stagger-1">
+          <div class="step-card">
+            <div class="step-number">01</div>
+            <h3 class="step-title">Đăng ký nhu cầu</h3>
+            <p class="step-desc">Điền thông tin đăng ký vay trực tuyến hoặc liên hệ hotline để nhận tư vấn gói vay phù hợp.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-number">02</div>
+            <h3 class="step-title">Chuẩn bị hồ sơ</h3>
+            <p class="step-desc">Cung cấp hồ sơ pháp lý (CCCD), hồ sơ chứng minh thu nhập và tài sản bảo đảm.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-number">03</div>
+            <h3 class="step-title">Thẩm định & Phê duyệt</h3>
+            <p class="step-desc">NCB tiến hành thẩm định và ban hành thông báo cấp tín dụng trong vòng 24 - 48 giờ.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-number">04</div>
+            <h3 class="step-title">Ký HĐ & Giải ngân</h3>
+            <p class="step-desc">Hoàn tất thủ tục công chứng, thế chấp tài sản và nhận giải ngân tiền vay nhanh chóng.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 5: FORM ĐĂNG KÝ VAY ONLINE
+         ========================================================================== -->
+    <section class="section" id="dang-ky-vay" style="background-color: var(--color-gray-50);">
+      <div class="container">
+        <div class="form-card scroll-reveal" style="max-width: 800px; margin: 0 auto;">
+          <div style="text-align: center; margin-bottom: 28px;">
+            <div class="badge badge-accent" style="margin-bottom: 10px;">TIẾP NHẬN HỒ SƠ VAY</div>
+            <h2 style="font-size: 1.875rem; font-weight: 800; color: var(--color-gray-900);">Đăng ký vay vốn trực tuyến NCB</h2>
+            <p style="color: var(--color-gray-600); font-size: 0.9375rem; margin-top: 6px;">Chuyên viên quan hệ khách hàng tín dụng NCB sẽ liên hệ hỗ trợ bạn trong vòng 30 phút.</p>
+          </div>
+
+          <form class="consultation-form">
+            <div class="form-grid form-grid-2">
+              <div class="form-group">
+                <label class="form-label" for="loanFullName">Họ và tên Quý khách *</label>
+                <input type="text" class="form-input" id="loanFullName" placeholder="Nguyễn Văn A" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="loanPhone">Số điện thoại liên hệ *</label>
+                <input type="tel" class="form-input" id="loanPhone" placeholder="0912 345 678" required>
+              </div>
+            </div>
+
+            <div class="form-grid form-grid-2" style="margin-top: 16px;">
+              <div class="form-group">
+                <label class="form-label" for="loanProduct">Mục đích vay vốn *</label>
+                <select class="branch-select" id="loanProduct">
+                  <option value="sun-home">Vay mua nhà dự án Sun Group</option>
+                  <option value="res-home">Vay mua nhà đất / chung cư khác</option>
+                  <option value="auto">Vay mua ô tô (NCB Auto)</option>
+                  <option value="consumer">Vay tiêu dùng sinh hoạt</option>
+                  <option value="business">Vay sản xuất kinh doanh</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="loanAmount">Số tiền dự kiến vay</label>
+                <select class="branch-select" id="loanAmount">
+                  <option value="under-500">Dưới 500 triệu VNĐ</option>
+                  <option value="500-1b">Từ 500 triệu - 1 tỷ VNĐ</option>
+                  <option value="1b-3b">Từ 1 tỷ - 3 tỷ VNĐ</option>
+                  <option value="above-3b">Trên 3 tỷ VNĐ</option>
+                </select>
+              </div>
+            </div>
+
+            <div style="margin-top: 24px;">
+              <button type="submit" class="btn btn-primary" style="width: 100%; padding: 14px;">Gửi yêu cầu đăng ký vay</button>
+              <div class="form-feedback" style="display: none; margin-top: 12px; font-weight: 600; text-align: center;"></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 6: CÂU HỎI THƯỜNG GẶP FAQ
+         ========================================================================== -->
+    <section class="section" id="cau-hoi-thuong-gap">
+      <div class="container" style="max-width: 860px;">
+        <div class="scroll-reveal" style="text-align: center; margin-bottom: 32px;">
+          <h2 class="section-title">Câu hỏi thường gặp về Vay vốn NCB</h2>
+        </div>
+
+        <div class="faq-list scroll-reveal stagger-1">
+          <div class="faq-item active">
+            <button class="faq-question">
+              <span>Tài sản bảo đảm nào được chấp nhận khi vay vốn tại NCB?</span>
+              <span class="faq-icon">▾</span>
+            </button>
+            <div class="faq-answer">
+              NCB chấp nhận đa dạng tài sản bảo đảm bao gồm: Hợp đồng mua bán căn hộ/biệt thự dự án Sun Group; Bất động sản có sổ đỏ/sổ hồng; Ô tô mới 100%; Sổ tiết kiệm hoặc giấy tờ có giá do NCB và các ngân hàng uy tín phát hành.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Thời gian thẩm định và giải ngân khoản vay là bao lâu?</span>
+              <span class="faq-icon">▾</span>
+            </button>
+            <div class="faq-answer">
+              Đối với vay mua xe ô tô và vay tiêu dùng, NCB phê duyệt hồ sơ trong vòng 4 - 8 giờ làm việc. Đối với vay mua nhà bất động sản, thời gian phê duyệt từ 24 - 48 giờ làm việc sau khi nhận đủ hồ sơ hợp lệ.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Tôi có được trả nợ trước hạn không?</span>
+              <span class="faq-icon">▾</span>
+            </button>
+            <div class="faq-answer">
+              Quý khách có thể tất toán hoặc trả nợ gốc trước hạn bất kỳ lúc nào. NCB áp dụng mức phí trả nợ trước hạn ưu đãi, và đặc biệt miễn phí hoàn toàn sau thời gian vay từ năm thứ 4 trở đi.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================================================
+       FOOTER SECTION
+       ========================================================================== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-nav-grid">
+        <div>
+          <div class="footer-col-title">Về NCB</div>
+          <ul class="footer-links-list">
+            <li class="footer-link">Ngân hàng TMCP Quốc Dân</li>
+            <li class="footer-link" style="color: var(--color-gray-400);">Hotline 24/7</li>
+            <li class="hotline-highlight">1800 6166</li>
+            <li><a href="ve-ncb.html" class="footer-link">Về chúng tôi</a></li>
+            <li><a href="mang-luoi.html" class="footer-link">Mạng lưới & ATM</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Khách hàng Cá nhân</div>
+          <ul class="footer-links-list">
+            <li><a href="tai-khoan.html" class="footer-link">Tài khoản & tiền gửi</a></li>
+            <li><a href="the.html" class="footer-link">Thẻ tín dụng</a></li>
+            <li><a href="vay-von.html" class="footer-link">Vay cá nhân</a></li>
+            <li><a href="ngan-hang-so.html" class="footer-link">Ngân hàng số</a></li>
+            <li><a href="tai-khoan.html#bieu-phi" class="footer-link">Biểu phí & biểu mẫu</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Khách hàng Doanh nghiệp</div>
+          <ul class="footer-links-list">
+            <li><a href="doanh-nghiep.html#tai-khoan" class="footer-link">Giải pháp tài khoản</a></li>
+            <li><a href="doanh-nghiep.html#tin-dung" class="footer-link">Tín dụng doanh nghiệp</a></li>
+            <li><a href="doanh-nghiep.html#thanh-toan-qt" class="footer-link">Thanh toán quốc tế</a></li>
+            <li><a href="doanh-nghiep.html#izibankbiz" class="footer-link">Dịch vụ ngân hàng số</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Tải ứng dụng & Kết nối</div>
+          <ul class="footer-links-list">
+            <li class="footer-link" style="font-weight: 600;">NCB iziMobile</li>
+            <li><a href="ngan-hang-so.html" class="footer-link">App Store ↗</a></li>
+            <li><a href="ngan-hang-so.html" class="footer-link">Google Play ↗</a></li>
+            <li><a href="tin-tuc.html" class="footer-link">Tin tức & Sự kiện</a></li>
+            <li><a href="ve-ncb.html#lien-he" class="footer-link">Hỗ trợ trực tuyến</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom-bar">
+        <div>© NCB — Ngân hàng TMCP Quốc Dân. Bảo lưu mọi quyền.</div>
+        <div class="footer-legal-links">
+          <a href="ve-ncb.html#dieu-khoan">Điều khoản sử dụng</a>
+          <span>·</span>
+          <a href="ve-ncb.html#bao-mat">Bảo mật</a>
+          <span>·</span>
+          <a href="mang-luoi.html">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="floating-support-btn" aria-label="Hỗ trợ trực tuyến 24/7" title="Hỗ trợ trực tuyến 24/7" onclick="window.location.href='ve-ncb.html#lien-he'">
+    💬
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

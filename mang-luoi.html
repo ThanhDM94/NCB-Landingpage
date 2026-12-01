@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mạng Lưới Chi Nhánh & ATM — Ngân hàng TMCP Quốc Dân NCB</title>
+  <meta name="description" content="Tra cứu danh sách chi nhánh, phòng giao dịch và cây ATM NCB trên toàn quốc. Thông tin địa chỉ, giờ mở cửa và số điện thoại liên hệ chính xác nhất.">
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22 font-weight=%22bold%22 fill=%22%23003B73%22>M</text></svg>">
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       1. HEADER SECTION
+       ========================================================================== -->
+  <header class="header-wrapper" role="banner">
+    <!-- Topbar -->
+    <div class="header-topbar">
+      <div class="container">
+        <nav class="segment-tabs" aria-label="Phân khúc khách hàng">
+          <a href="index.html" class="segment-tab">Cá nhân</a>
+          <a href="doanh-nghiep.html" class="segment-tab">Doanh nghiệp</a>
+          <a href="priority.html" class="segment-tab">Khách hàng Ưu tiên</a>
+        </nav>
+        <nav class="utility-links" aria-label="Tiện ích liên kết">
+          <a href="ve-ncb.html">Về NCB</a>
+          <a href="tin-tuc.html">Tin tức</a>
+          <a href="mang-luoi.html" class="active" style="font-weight: 700; color: #003B73;">Mạng lưới</a>
+          <a href="#ngon-ngu" style="font-weight: 600;">VN | EN</a>
+        </nav>
+      </div>
+    </div>
+
+    <!-- Main Navigation Bar -->
+    <div class="container">
+      <div class="main-nav">
+        <a href="index.html" class="nav-logo" aria-label="Trang chủ NCB">
+          <span>NCB</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Menu điều hướng chính">
+          <a href="tai-khoan.html" class="nav-link">Tài khoản</a>
+          <a href="the.html" class="nav-link">Thẻ</a>
+          <a href="tiet-kiem.html" class="nav-link">Tiết kiệm</a>
+          <a href="vay-von.html" class="nav-link">Vay vốn</a>
+          <a href="ngan-hang-so.html" class="nav-link">Ngân hàng số</a>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="dang-nhap.html" class="btn login-btn">
+            Đăng nhập
+          </a>
+          <a href="ve-ncb.html#lien-he" class="btn nav-cta-btn">
+            Hotline 1800 6166
+          </a>
+        </div>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button class="menu-toggle-btn" aria-label="Mở menu điều hướng" aria-expanded="false" aria-controls="mobileDrawer">
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <aside id="mobileDrawer" class="mobile-drawer" aria-hidden="true" role="dialog" aria-label="Menu di động">
+    <div class="drawer-header">
+      <div class="nav-logo">
+        <span>NCB MẠNG LƯỚI</span>
+      </div>
+      <button class="close-drawer-btn" aria-label="Đóng menu">✕</button>
+    </div>
+    <div class="drawer-segments">
+      <a href="index.html" class="segment-tab">Cá nhân</a>
+      <a href="doanh-nghiep.html" class="segment-tab">Doanh nghiệp</a>
+      <a href="priority.html" class="segment-tab">Khách hàng Ưu tiên</a>
+    </div>
+    <ul class="drawer-nav-list">
+      <li><a href="tai-khoan.html" class="drawer-nav-link">Tài khoản</a></li>
+      <li><a href="the.html" class="drawer-nav-link">Thẻ</a></li>
+      <li><a href="tiet-kiem.html" class="drawer-nav-link">Tiết kiệm</a></li>
+      <li><a href="vay-von.html" class="drawer-nav-link">Vay vốn</a></li>
+      <li><a href="ngan-hang-so.html" class="drawer-nav-link">Ngân hàng số</a></li>
+      <li><a href="ve-ncb.html" class="drawer-nav-link">Về NCB</a></li>
+      <li><a href="tin-tuc.html" class="drawer-nav-link">Tin tức</a></li>
+      <li><a href="mang-luoi.html" class="drawer-nav-link active">Mạng lưới & ATM</a></li>
+    </ul>
+    <div class="drawer-actions">
+      <a href="dang-nhap.html" class="btn login-btn" style="width: 100%;">Đăng nhập</a>
+      <a href="ve-ncb.html#lien-he" class="btn nav-cta-btn" style="width: 100%;">Hotline 1800 6166</a>
+    </div>
+  </aside>
+  <div id="drawerOverlay" class="drawer-overlay" aria-hidden="true"></div>
+
+  <main id="mainContent">
+
+    <!-- ==========================================================================
+         PAGE HERO
+         ========================================================================== -->
+    <section class="page-hero" style="background: linear-gradient(135deg, rgba(0, 59, 115, 0.92) 0%, rgba(0, 30, 61, 0.95) 100%), url('assets/images/branch_location.jpg') center/cover no-repeat;">
+      <div class="container">
+        <nav class="breadcrumb-nav" aria-label="Đường dẫn trang">
+          <a href="index.html">Trang chủ</a>
+          <span class="breadcrumb-separator">/</span>
+          <span class="breadcrumb-current">Mạng lưới Chi nhánh & ATM</span>
+        </nav>
+
+        <div style="max-width: 800px; margin-top: 1rem;">
+          <span style="display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 9999px; background: rgba(255, 255, 255, 0.15); border: 1px solid rgba(255, 255, 255, 0.3); color: #FFF; font-size: 0.875rem; font-weight: 700; margin-bottom: 1.25rem;">
+            📍 HƠN 90 ĐIỂM GIAO DỊCH TOÀN QUỐC
+          </span>
+          <h1 class="page-hero-title">Mạng Lưới Chi Nhánh, Phòng Giao Dịch & ATM</h1>
+          <p class="page-hero-subtitle">
+            Dễ dàng tra cứu điểm giao dịch NCB gần nhất với đầy đủ thông tin địa chỉ, số hotline, chỉ dẫn bản đồ và danh mục dịch vụ phục vụ quý khách.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION: FINDER BOX & BRANCH LIST
+         ========================================================================== -->
+    <section class="section-padding">
+      <div class="container">
+        <!-- Interactive Search & Filter Card -->
+        <div class="branch-finder-box" style="margin-top: -3.5rem; position: relative; z-index: 10; background: #FFF; border-radius: 16px; padding: 32px; box-shadow: 0 10px 30px rgba(0, 30, 61, 0.1); border-top: 4px solid #003B73;">
+          <div style="font-weight: 800; font-size: 1.25rem; color: #003B73; margin-bottom: 1.25rem;">
+            🔍 Tra cứu điểm giao dịch NCB
+          </div>
+
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+            <div>
+              <label for="branchCitySelect" style="display: block; font-weight: 700; font-size: 0.875rem; color: #2D3748; margin-bottom: 8px;">
+                Tỉnh / Thành phố
+              </label>
+              <select id="branchCitySelect" style="width: 100%; padding: 12px 16px; border: 1px solid #CBD5E0; border-radius: 8px; font-size: 0.9375rem; background: #FFF;">
+                <option value="all">Tất cả Tỉnh / Thành phố</option>
+                <option value="hanoi">Hà Nội</option>
+                <option value="hcm">TP. Hồ Chí Minh</option>
+                <option value="danang">Đà Nẵng</option>
+                <option value="quangninh">Quảng Ninh</option>
+                <option value="phuquoc">Kiên Giang (Phú Quốc)</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="branchTypeSelect" style="display: block; font-weight: 700; font-size: 0.875rem; color: #2D3748; margin-bottom: 8px;">
+                Loại hình điểm giao dịch
+              </label>
+              <select id="branchTypeSelect" style="width: 100%; padding: 12px 16px; border: 1px solid #CBD5E0; border-radius: 8px; font-size: 0.9375rem; background: #FFF;">
+                <option value="all">Tất cả (Chi nhánh / PGD / ATM)</option>
+                <option value="branch">Chi nhánh / Phòng giao dịch</option>
+                <option value="atm">Cây ATM 24/7</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- Branch Results Count & Grid -->
+        <div style="margin-top: 2.5rem;">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem;">
+            <h3 style="font-size: 1.375rem; font-weight: 800; color: #003B73;">
+              Danh sách điểm giao dịch
+            </h3>
+            <span style="font-size: 0.875rem; color: #718096;">
+              Giờ giao dịch chuẩn: <strong>8:00 - 17:00 (Thứ 2 - Thứ 6)</strong>
+            </span>
+          </div>
+
+          <div id="branchCardsContainer" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 24px;">
+
+            <!-- Branch 1: Hanoi Headquarters -->
+            <div class="branch-card" data-city="hanoi" data-type="branch" style="background: #FFF; border: 1px solid #E2E8F0; border-radius: 14px; padding: 24px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); transition: transform 0.2s, box-shadow 0.2s;">
+              <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.75rem;">
+                <span style="display: inline-block; padding: 4px 10px; border-radius: 6px; font-size: 0.75rem; font-weight: 700; background: rgba(0, 59, 115, 0.1); color: #003B73;">HỘI SỞ CHÍNH</span>
+                <span style="font-size: 0.75rem; color: #16A34A; font-weight: 600;">● Đang mở cửa</span>
+              </div>
+              <h4 style="font-size: 1.125rem; font-weight: 800; color: #003B73; margin-bottom: 0.75rem;">Hội sở chính NCB Bà Triệu</h4>
+              <p style="color: #4A5568; font-size: 0.875rem; line-height: 1.6; margin-bottom: 0.75rem;">
+                📍 28C - 28D Bà Triệu, P. Hàng Bài, Q. Hoàn Kiếm, Hà Nội
+              </p>
+              <p style="color: #4A5568; font-size: 0.875rem; margin-bottom: 0.5rem;">
+                📞 Điện thoại: <strong>(024) 38 216 216</strong>
+              </p>
+              <p style="color: #4A5568; font-size: 0.875rem; margin-bottom: 1rem;">
+                ⏰ Giờ mở cửa: 08:00 - 17:00 (Thứ 2 - Thứ 6)
+              </p>
+              <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                <span style="font-size: 0.75rem; padding: 4px 8px; background: #F1F5F9; border-radius: 4px; color: #475569;">Quầy VIP Priority</span>
+                <span style="font-size: 0.75rem; padding: 4px 8px; background: #F1F5F9; border-radius: 4px; color: #475569;">ATM Rút & Nộp tiền</span>
+                <span style="font-size: 0.75rem; padding: 4px 8px; background: #F1F5F9; border-radius: 4px; color: #475569;">Đổi Ngoại Tệ</span>
+              </div>
+            </div>
+
+            <!-- Branch 2: Hanoi Cau Giay -->
+            <div class="branch-card" data-city="hanoi" data-type="branch" style="background: #FFF; border: 1px solid #E2E8F0; border-radius: 14px; padding: 24px; box-shadow: 0 2px 8px rgba(0,0,0,0.04);">
+              <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.75rem;">
+                <span style="display: inline-block; padding: 4px 10px; border-radius: 6px; font-size: 0.75rem; font-weight: 700; background: rgba(0, 59, 115, 0.1); color: #003B73;">CHI NHÁNH</span>
+                <span style="font-size: 0.75rem; color: #16A34A; font-weight: 600;">● Đang mở cửa</span>
+              </div>
+              <h4 style="font-size: 1.125rem; font-weight: 800; color: #003B73; margin-bottom: 0.75rem;">Chi nhánh Cầu Giấy</h4>
+              <p style="color: #4A5568; font-size: 0.875rem; line-height: 1.6; margin-bottom: 0.75rem;">
+                📍 Tầng 1 Tòa nhà FPT Cầu Giấy, Phố Duy Tân, Q. Cầu Giấy, Hà Nội
+              </p>
+              <p style="color: #4A5568; font-size: 0.875rem; margin-bottom: 0.5rem;">
+                📞 Điện thoại: <strong>(024) 37 956 789</strong>
+              </p>
+              <p style="color: #4A5568; font-size: 0.875rem; margin-bottom: 1rem;">
+                ⏰ Giờ mở cửa: 08:00 - 17:00 (Thứ 2 - Thứ 6)
+              </p>
+              <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                <span style="font-size: 0.75rem; padding: 4px 8px; background: #F1F5F9; border-radius: 4px; color: #475569;">Giao dịch Cá nhân & DN</span>
+                <span style="font-size: 0.75rem; padding: 4px 8px; background: #F1F5F9; border-radius: 4px; color: #475569;">ATM 24/7</span>
+              </div>
+            </div>
+
+            <!-- Branch 3: ATM Trang Tien Hanoi -->
+            <div class="branch-card" data-city="hanoi" data-type="atm" style="background: #FFF; border: 1px solid #E2E8F0; border-radius: 14px; padding: 24px; box-shadow: 0 2px 8px rgba(0,0,0,0.04);">
+              <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.75rem;">
+                <span style="display: inline-block; padding: 4px 10px; border-radius: 6px; font-size: 0.75rem; font-weight: 700; background: rgba(227, 24, 55, 0.1); color: #E31837;">CÂY ATM</span>
+                <span style="font-size: 0.75rem; color: #16A34A; font-weight: 600;">● Hoạt động 24/7</span>
+              </div>
+              <h4 style="font-size: 1.125rem; font-weight: 800; color: #003B73; margin-bottom: 0.75rem;">ATM Tràng Tiền Plaza</h4>
+              <p style="color: #4A5568; font-size: 0.875rem; line-height: 1.6; margin-bottom: 0.75rem;">
+                📍 Số 24 Hai Bà Trưng, P. Tràng Tiền, Q. Hoàn Kiếm, Hà Nội
+              </p>
+              <p style="color: #4A5568; font-size: 0.875rem; margin-bottom: 0.5rem;">
+                📞 Hỗ trợ kỹ thuật: <strong>1800 6166</strong>
+              </p>
+              <p style="color: #4A5568; font-size: 0.875rem; margin-bottom: 1rem;">
+                ⏰ Phục vụ: 24/7 tất cả các ngày trong tuần
+              </p>
+              <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                <span style="font-size: 0.75rem; padding: 4px 8px; background: #F1F5F9; border-radius: 4px; color: #475569;">Rút tiền mặt</span>
+                <span style="font-size: 0.75rem; padding: 4px 8px; background: #F1F5F9; border-radius: 4px; color: #475569;">Đổi mã PIN</span>
+                <span style="font-size: 0.75rem; padding: 4px 8px; background: #F1F5F9; border-radius: 4px; color: #475569;">Chuyển khoản liên ngân hàng</span>
+              </div>
+            </div>
+
+            <!-- Branch 4: TP.HCM Chi nhanh Sai Gon -->
+            <div class="branch-card" data-city="hcm" data-type="branch" style="background: #FFF; border: 1px solid #E2E8F0; border-radius: 14px; padding: 24px; box-shadow: 0 2px 8px rgba(0,0,0,0.04);">
+              <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.75rem;">
+                <span style="display: inline-block; padding: 4px 10px; border-radius: 6px; font-size: 0.75rem; font-weight: 700; background: rgba(0, 59, 115, 0.1); color: #003B73;">CHI NHÁNH LỚN</span>
+                <span style="font-size: 0.75rem; color: #16A34A; font-weight: 600;">● Đang mở cửa</span>
+              </div>
+              <h4 style="font-size: 1.125rem; font-weight: 800; color: #003B73; margin-bottom: 0.75rem;">Chi nhánh Sài Gòn (Quận 1)</h4>
+              <p style="color: #4A5568; font-size: 0.875rem; line-height: 1.6; margin-bottom: 0.75rem;">
+                📍 Số 138 - 140 Nguyễn Công Trứ, P. Nguyễn Thái Bình, Quận 1, TP. Hồ Chí Minh
+              </p>
+              <p style="color: #4A5568; font-size: 0.875rem; margin-bottom: 0.5rem;">
+                📞 Điện thoại: <strong>(028) 38 211 888</strong>
+              </p>
+              <p style="color: #4A5568; font-size: 0.875rem; margin-bottom: 1rem;">
+                ⏰ Giờ mở cửa: 08:00 - 17:00 (Thứ 2 - Thứ 6)
+              </p>
+              <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                <span style="font-size: 0.75rem; padding: 4px 8px; background: #F1F5F9; border-radius: 4px; color: #475569;">Dịch vụ Priority</span>
+                <span style="font-size: 0.75rem; padding: 4px 8px; background: #F1F5F9; border-radius: 4px; color: #475569;">Tài trợ Doanh nghiệp</span>
+                <span style="font-size: 0.75rem; padding: 4px 8px; background: #F1F5F9; border-radius: 4px; color: #475569;">ATM Rút/Nộp tiền</span>
+              </div>
+            </div>
+
+            <!-- Branch 5: TP.HCM Tan Binh -->
+            <div class="branch-card" data-city="hcm" data-type="branch" style="background: #FFF; border: 1px solid #E2E8F0; border-radius: 14px; padding: 24px; box-shadow: 0 2px 8px rgba(0,0,0,0.04);">
+              <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.75rem;">
+                <span style="display: inline-block; padding: 4px 10px; border-radius: 6px; font-size: 0.75rem; font-weight: 700; background: rgba(0, 59, 115, 0.1); color: #003B73;">PHÒNG GIAO DỊCH</span>
+                <span style="font-size: 0.75rem; color: #16A34A; font-weight: 600;">● Đang mở cửa</span>
+              </div>
+              <h4 style="font-size: 1.125rem; font-weight: 800; color: #003B73; margin-bottom: 0.75rem;">Phòng giao dịch Cộng Hòa (Tân Bình)</h4>
+              <p style="color: #4A5568; font-size: 0.875rem; line-height: 1.6; margin-bottom: 0.75rem;">
+                📍 Số 18A Đường Cộng Hòa, Phường 12, Quận Tân Bình, TP. Hồ Chí Minh
+              </p>
+              <p style="color: #4A5568; font-size: 0.875rem; margin-bottom: 0.5rem;">
+                📞 Điện thoại: <strong>(028) 38 112 345</strong>
+              </p>
+              <p style="color: #4A5568; font-size: 0.875rem; margin-bottom: 1rem;">
+                ⏰ Giờ mở cửa: 08:00 - 17:00 (Thứ 2 - Thứ 6)
+              </p>
+              <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                <span style="font-size: 0.75rem; padding: 4px 8px; background: #F1F5F9; border-radius: 4px; color: #475569;">Gửi tiết kiệm</span>
+                <span style="font-size: 0.75rem; padding: 4px 8px; background: #F1F5F9; border-radius: 4px; color: #475569;">Mở thẻ tín dụng</span>
+              </div>
+            </div>
+
+            <!-- Branch 6: Da Nang Chi nhanh Hai Chau -->
+            <div class="branch-card" data-city="danang" data-type="branch" style="background: #FFF; border: 1px solid #E2E8F0; border-radius: 14px; padding: 24px; box-shadow: 0 2px 8px rgba(0,0,0,0.04);">
+              <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.75rem;">
+                <span style="display: inline-block; padding: 4px 10px; border-radius: 6px; font-size: 0.75rem; font-weight: 700; background: rgba(0, 59, 115, 0.1); color: #003B73;">CHI NHÁNH</span>
+                <span style="font-size: 0.75rem; color: #16A34A; font-weight: 600;">● Đang mở cửa</span>
+              </div>
+              <h4 style="font-size: 1.125rem; font-weight: 800; color: #003B73; margin-bottom: 0.75rem;">Chi nhánh Đà Nẵng (Hải Châu)</h4>
+              <p style="color: #4A5568; font-size: 0.875rem; line-height: 1.6; margin-bottom: 0.75rem;">
+                📍 Số 168 Nguyễn Văn Linh, P. Nam Dương, Q. Hải Châu, TP. Đà Nẵng
+              </p>
+              <p style="color: #4A5568; font-size: 0.875rem; margin-bottom: 0.5rem;">
+                📞 Điện thoại: <strong>(0236) 358 4888</strong>
+              </p>
+              <p style="color: #4A5568; font-size: 0.875rem; margin-bottom: 1rem;">
+                ⏰ Giờ mở cửa: 08:00 - 17:00 (Thứ 2 - Thứ 6)
+              </p>
+              <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                <span style="font-size: 0.75rem; padding: 4px 8px; background: #F1F5F9; border-radius: 4px; color: #475569;">Sun Group Partner Hub</span>
+                <span style="font-size: 0.75rem; padding: 4px 8px; background: #F1F5F9; border-radius: 4px; color: #475569;">Priority Lounge</span>
+              </div>
+            </div>
+
+            <!-- Branch 7: Quang Ninh Chi nhanh Ha Long -->
+            <div class="branch-card" data-city="quangninh" data-type="branch" style="background: #FFF; border: 1px solid #E2E8F0; border-radius: 14px; padding: 24px; box-shadow: 0 2px 8px rgba(0,0,0,0.04);">
+              <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.75rem;">
+                <span style="display: inline-block; padding: 4px 10px; border-radius: 6px; font-size: 0.75rem; font-weight: 700; background: rgba(0, 59, 115, 0.1); color: #003B73;">CHI NHÁNH</span>
+                <span style="font-size: 0.75rem; color: #16A34A; font-weight: 600;">● Đang mở cửa</span>
+              </div>
+              <h4 style="font-size: 1.125rem; font-weight: 800; color: #003B73; margin-bottom: 0.75rem;">Chi nhánh Quảng Ninh (Hạ Long)</h4>
+              <p style="color: #4A5568; font-size: 0.875rem; line-height: 1.6; margin-bottom: 0.75rem;">
+                📍 Số 258 Lê Thánh Tông, P. Bạch Đằng, TP. Hạ Long, Tỉnh Quảng Ninh
+              </p>
+              <p style="color: #4A5568; font-size: 0.875rem; margin-bottom: 0.5rem;">
+                📞 Điện thoại: <strong>(0203) 362 6888</strong>
+              </p>
+              <p style="color: #4A5568; font-size: 0.875rem; margin-bottom: 1rem;">
+                ⏰ Giờ mở cửa: 08:00 - 17:00 (Thứ 2 - Thứ 6)
+              </p>
+              <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                <span style="font-size: 0.75rem; padding: 4px 8px; background: #F1F5F9; border-radius: 4px; color: #475569;">Vay mua BĐS Sun Group</span>
+                <span style="font-size: 0.75rem; padding: 4px 8px; background: #F1F5F9; border-radius: 4px; color: #475569;">ATM 24/7</span>
+              </div>
+            </div>
+
+            <!-- Branch 8: Kien Giang Phu Quoc -->
+            <div class="branch-card" data-city="phuquoc" data-type="branch" style="background: #FFF; border: 1px solid #E2E8F0; border-radius: 14px; padding: 24px; box-shadow: 0 2px 8px rgba(0,0,0,0.04);">
+              <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.75rem;">
+                <span style="display: inline-block; padding: 4px 10px; border-radius: 6px; font-size: 0.75rem; font-weight: 700; background: rgba(215, 180, 95, 0.2); color: #B89640;">PGD ĐẶC QUYỀN SUN</span>
+                <span style="font-size: 0.75rem; color: #16A34A; font-weight: 600;">● Đang mở cửa</span>
+              </div>
+              <h4 style="font-size: 1.125rem; font-weight: 800; color: #003B73; margin-bottom: 0.75rem;">PGD Phú Quốc (Thị trấn Hoàng Hôn)</h4>
+              <p style="color: #4A5568; font-size: 0.875rem; line-height: 1.6; margin-bottom: 0.75rem;">
+                📍 Shophouse Sunset Town, Phường An Thới, TP. Phú Quốc, Tỉnh Kiên Giang
+              </p>
+              <p style="color: #4A5568; font-size: 0.875rem; margin-bottom: 0.5rem;">
+                📞 Điện thoại: <strong>(0297) 399 8686</strong>
+              </p>
+              <p style="color: #4A5568; font-size: 0.875rem; margin-bottom: 1rem;">
+                ⏰ Giờ mở cửa: 08:30 - 17:30 (Thứ 2 - Thứ 7)
+              </p>
+              <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                <span style="font-size: 0.75rem; padding: 4px 8px; background: #F1F5F9; border-radius: 4px; color: #475569;">Thu đổi ngoại tệ du lịch</span>
+                <span style="font-size: 0.75rem; padding: 4px 8px; background: #F1F5F9; border-radius: 4px; color: #475569;">Dịch vụ Khách du lịch & VIP</span>
+              </div>
+            </div>
+
+            <!-- Branch 9: ATM Sunset Town Phu Quoc -->
+            <div class="branch-card" data-city="phuquoc" data-type="atm" style="background: #FFF; border: 1px solid #E2E8F0; border-radius: 14px; padding: 24px; box-shadow: 0 2px 8px rgba(0,0,0,0.04);">
+              <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.75rem;">
+                <span style="display: inline-block; padding: 4px 10px; border-radius: 6px; font-size: 0.75rem; font-weight: 700; background: rgba(227, 24, 55, 0.1); color: #E31837;">CÂY ATM</span>
+                <span style="font-size: 0.75rem; color: #16A34A; font-weight: 600;">● Hoạt động 24/7</span>
+              </div>
+              <h4 style="font-size: 1.125rem; font-weight: 800; color: #003B73; margin-bottom: 0.75rem;">ATM Ga Cáp treo Hòn Thơm</h4>
+              <p style="color: #4A5568; font-size: 0.875rem; line-height: 1.6; margin-bottom: 0.75rem;">
+                📍 Ga Ánh Dương (Cáp treo Hòn Thơm), P. An Thới, TP. Phú Quốc
+              </p>
+              <p style="color: #4A5568; font-size: 0.875rem; margin-bottom: 0.5rem;">
+                📞 Hỗ trợ 24/7: <strong>1800 6166</strong>
+              </p>
+              <p style="color: #4A5568; font-size: 0.875rem; margin-bottom: 1rem;">
+                ⏰ Phục vụ: 24/7
+              </p>
+              <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                <span style="font-size: 0.75rem; padding: 4px 8px; background: #F1F5F9; border-radius: 4px; color: #475569;">Chấp nhận thẻ Visa, Master, JCB</span>
+                <span style="font-size: 0.75rem; padding: 4px 8px; background: #F1F5F9; border-radius: 4px; color: #475569;">Rút tiền mặt VND</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION: FAQ MẠNG LƯỚI & GIAO DỊCH
+         ========================================================================== -->
+    <section class="section-padding" style="background-color: #F8FAFC;">
+      <div class="container" style="max-width: 860px;">
+        <div class="section-header text-center">
+          <div class="section-badge">HƯỚNG DẪN GIAO DỊCH TẠI QUẦY</div>
+          <h2 class="section-title">Câu Hỏi Thường Gặp Về Điểm Giao Dịch</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-question">
+              Khách hàng cần mang theo giấy tờ gì khi đến giao dịch tại chi nhánh NCB?
+              <span class="faq-chevron">▼</span>
+            </button>
+            <div class="faq-answer">
+              <p>Quý khách chỉ cần mang theo Căn cước công dân gắn chip bản gốc (hoặc Hộ chiếu còn hiệu lực đối với người nước ngoài). NCB trang bị hệ thống quét NFC căn cước công dân giúp rút ngắn thời gian làm thủ tục tại quầy xuống dưới 3 phút.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              Tôi có thể nộp và rút tiền mặt tại các cây ATM NCB không?
+              <span class="faq-chevron">▼</span>
+            </button>
+            <div class="faq-answer">
+              <p>Có. Các cây ATM/CRM thế hệ mới của NCB tại các chi nhánh trọng điểm hỗ trợ cả chức năng rút tiền mặt và nộp tiền trực tiếp vào tài khoản 24/7 với hạn mức lên đến 100 triệu VNĐ/lần nộp.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              Các chi nhánh NCB có làm việc vào ngày thứ Bảy không?
+              <span class="faq-chevron">▼</span>
+            </button>
+            <div class="faq-answer">
+              <p>Một số chi nhánh và phòng giao dịch tại các khu du lịch trọng điểm như PGD Phú Quốc (Sunset Town), Hạ Long mở cửa phục vụ sáng thứ Bảy từ 8:00 đến 12:00. Quý khách vui lòng liên hệ tổng đài 1800 6166 trước khi đến để được hướng dẫn chi tiết.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==========================================================================
+       FOOTER SECTION
+       ========================================================================== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">NCB</div>
+          <p class="footer-desc">
+            Ngân hàng TMCP Quốc Dân — Khẳng định vị thế, đồng hành cùng sự phồn vinh của khách hàng qua từng thế hệ.
+          </p>
+          <div class="footer-contact">
+            <div>Hotline: <strong>1800 6166 / (024) 38 216 216</strong></div>
+            <div>Email: <strong>callcenter@ncb-bank.vn</strong></div>
+            <div>Hội sở chính: 28C - 28D Bà Triệu, Hàng Bài, Hoàn Kiếm, Hà Nội</div>
+          </div>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Về NCB</div>
+          <ul class="footer-links-list">
+            <li><a href="ve-ncb.html" class="footer-link">Giới thiệu ngân hàng</a></li>
+            <li><a href="ve-ncb.html#tam-nhin" class="footer-link">Tầm nhìn & Sứ mệnh</a></li>
+            <li><a href="ve-ncb.html#lanh-dao" class="footer-link">Ban lãnh đạo</a></li>
+            <li><a href="ve-ncb.html#giai-thuong" class="footer-link">Giải thưởng</a></li>
+            <li><a href="mang-luoi.html" class="footer-link">Mạng lưới & ATM</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Khách hàng Cá nhân</div>
+          <ul class="footer-links-list">
+            <li><a href="tai-khoan.html" class="footer-link">Tài khoản & tiền gửi</a></li>
+            <li><a href="the.html" class="footer-link">Thẻ tín dụng</a></li>
+            <li><a href="vay-von.html" class="footer-link">Vay cá nhân</a></li>
+            <li><a href="ngan-hang-so.html" class="footer-link">Ngân hàng số</a></li>
+            <li><a href="tai-khoan.html#bieu-phi" class="footer-link">Biểu phí & biểu mẫu</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Khách hàng Doanh nghiệp</div>
+          <ul class="footer-links-list">
+            <li><a href="doanh-nghiep.html#tai-khoan" class="footer-link">Giải pháp tài khoản</a></li>
+            <li><a href="doanh-nghiep.html#tin-dung" class="footer-link">Tín dụng doanh nghiệp</a></li>
+            <li><a href="doanh-nghiep.html#thuong-mai" class="footer-link">Thanh toán quốc tế & L/C</a></li>
+            <li><a href="doanh-nghiep.html#izibankbiz" class="footer-link">Dịch vụ iziBankbiz</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Tải ứng dụng & Kết nối</div>
+          <ul class="footer-links-list">
+            <li class="footer-link" style="font-weight: 600;">NCB iziMobile</li>
+            <li><a href="ngan-hang-so.html" class="footer-link">App Store ↗</a></li>
+            <li><a href="ngan-hang-so.html" class="footer-link">Google Play ↗</a></li>
+            <li><a href="tin-tuc.html" class="footer-link">Tin tức & Sự kiện</a></li>
+            <li><a href="ve-ncb.html#lien-he" class="footer-link">Hỗ trợ trực tuyến</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom-bar">
+        <div>© NCB — Ngân hàng TMCP Quốc Dân. Bảo lưu mọi quyền.</div>
+        <div class="footer-legal-links">
+          <a href="ve-ncb.html#dieu-khoan">Điều khoản sử dụng</a>
+          <span>·</span>
+          <a href="ve-ncb.html#bao-mat">Bảo mật</a>
+          <span>·</span>
+          <a href="mang-luoi.html">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Support Action -->
+  <button class="floating-support-btn" aria-label="Hỗ trợ trực tuyến 24/7" title="Hỗ trợ trực tuyến 24/7" onclick="window.location.href='ve-ncb.html#lien-he'">
+    💬
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

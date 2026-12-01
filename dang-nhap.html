@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đăng Nhập Ngân Hàng Trực Tuyến — NCB Internet Banking</title>
+  <meta name="description" content="Cổng đăng nhập an toàn dịch vụ ngân hàng trực tuyến NCB dành cho Khách hàng Cá nhân (NCB iziMobile) và Doanh nghiệp (NCB iziBankbiz).">
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22 font-weight=%22bold%22 fill=%22%23003B73%22>🔐</text></svg>">
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body style="background: #001226;">
+
+  <!-- ==========================================================================
+       1. HEADER (SIMPLIFIED SECURE NAVBAR)
+       ========================================================================== -->
+  <header style="background: rgba(0, 30, 61, 0.95); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(255, 255, 255, 0.1); padding: 14px 0;">
+    <div class="container" style="display: flex; justify-content: space-between; align-items: center;">
+      <a href="index.html" class="nav-logo" aria-label="Trang chủ NCB" style="text-decoration: none;">
+        <span>NCB</span>
+      </a>
+
+      <div style="display: flex; align-items: center; gap: 20px;">
+        <span style="display: inline-flex; align-items: center; gap: 6px; font-size: 0.8125rem; color: #4ADE80; font-weight: 600;">
+          🔒 Kết nối bảo mật 256-bit SSL
+        </span>
+        <a href="index.html" style="color: #FFF; font-size: 0.875rem; text-decoration: none; font-weight: 600; padding: 6px 14px; border-radius: 6px; border: 1px solid rgba(255, 255, 255, 0.2);">
+          ← Quay lại trang chủ
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="mainContent">
+
+    <!-- ==========================================================================
+         LOGIN PORTAL SECTION
+         ========================================================================== -->
+    <section class="login-portal-section">
+      <div class="container" style="display: flex; flex-direction: column; align-items: center; justify-content: center;">
+        
+        <div class="login-portal-card">
+          <!-- Segment Tabs: Personal vs Business -->
+          <div style="display: flex; background: #EDF2F7; padding: 4px; border-radius: 10px; margin-bottom: 1.5rem;">
+            <button id="tabPersonalBtn" type="button" style="flex: 1; padding: 10px; border: none; border-radius: 8px; font-weight: 700; font-size: 0.875rem; cursor: pointer; background: #003B73; color: #FFF; transition: all 0.2s;" onclick="switchLoginTab('personal')">
+              Cá nhân (iziMobile)
+            </button>
+            <button id="tabBusinessBtn" type="button" style="flex: 1; padding: 10px; border: none; border-radius: 8px; font-weight: 700; font-size: 0.875rem; cursor: pointer; background: transparent; color: #4A5568; transition: all 0.2s;" onclick="switchLoginTab('business')">
+              Doanh nghiệp (iziBankbiz)
+            </button>
+          </div>
+
+          <!-- Personal Login Form -->
+          <form id="personalLoginForm" class="consultation-form" onsubmit="handleLoginSubmit(event, 'personal')">
+            <div style="text-align: center; margin-bottom: 1.25rem;">
+              <h1 style="font-size: 1.5rem; font-weight: 800; color: #003B73; margin-bottom: 0.25rem;">Đăng Nhập Khách Hàng Cá Nhân</h1>
+              <p style="font-size: 0.875rem; color: #718096; margin: 0;">Quản lý tài khoản và giao dịch an toàn 24/7</p>
+            </div>
+
+            <div style="margin-bottom: 1rem;">
+              <label for="personalUser" style="display: block; font-weight: 600; font-size: 0.875rem; color: #2D3748; margin-bottom: 6px;">
+                Số điện thoại / Tên đăng nhập *
+              </label>
+              <input type="text" id="personalUser" required placeholder="0901234567" style="width: 100%; padding: 12px 16px; border: 1px solid #CBD5E0; border-radius: 8px; font-size: 0.9375rem;">
+            </div>
+
+            <div style="margin-bottom: 1rem;">
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px;">
+                <label for="personalPass" style="font-weight: 600; font-size: 0.875rem; color: #2D3748; margin: 0;">
+                  Mật khẩu *
+                </label>
+                <a href="#quen-mat-khau" style="font-size: 0.75rem; color: #E31837; text-decoration: none; font-weight: 600;">Quên mật khẩu?</a>
+              </div>
+              <input type="password" id="personalPass" required placeholder="••••••••" style="width: 100%; padding: 12px 16px; border: 1px solid #CBD5E0; border-radius: 8px; font-size: 0.9375rem;">
+            </div>
+
+            <div style="margin-bottom: 1.25rem; display: flex; align-items: center; justify-content: space-between;">
+              <label style="display: flex; align-items: center; gap: 8px; font-size: 0.875rem; color: #4A5568; cursor: pointer;">
+                <input type="checkbox" id="rememberPersonal" style="width: 16px; height: 16px; accent-color: #003B73;">
+                Ghi nhớ tài khoản
+              </label>
+              <span style="font-size: 0.75rem; color: #718096;">Bảo mật Smart OTP</span>
+            </div>
+
+            <button type="submit" class="btn" style="width: 100%; background: #003B73; color: #FFF; font-weight: 800; padding: 14px; border-radius: 8px; font-size: 1rem; box-shadow: 0 4px 14px rgba(0, 59, 115, 0.3);">
+              ĐĂNG NHẬP
+            </button>
+
+            <div style="text-align: center; margin-top: 1.25rem; font-size: 0.875rem; color: #718096;">
+              Chưa có tài khoản NCB? <a href="tai-khoan.html" style="color: #E31837; font-weight: 700; text-decoration: none;">Mở tài khoản eKYC ngay</a>
+            </div>
+          </form>
+
+          <!-- Business Login Form (Initially Hidden) -->
+          <form id="businessLoginForm" class="consultation-form" style="display: none;" onsubmit="handleLoginSubmit(event, 'business')">
+            <div style="text-align: center; margin-bottom: 1.25rem;">
+              <h1 style="font-size: 1.5rem; font-weight: 800; color: #003B73; margin-bottom: 0.25rem;">Đăng Nhập NCB iziBankbiz</h1>
+              <p style="font-size: 0.875rem; color: #718096; margin: 0;">Ngân hàng số dành riêng cho doanh nghiệp</p>
+            </div>
+
+            <div style="margin-bottom: 1rem;">
+              <label for="corporateId" style="display: block; font-weight: 600; font-size: 0.875rem; color: #2D3748; margin-bottom: 6px;">
+                Mã doanh nghiệp (Corporate ID) *
+              </label>
+              <input type="text" id="corporateId" required placeholder="Ví dụ: 0101234567" style="width: 100%; padding: 12px 16px; border: 1px solid #CBD5E0; border-radius: 8px; font-size: 0.9375rem;">
+            </div>
+
+            <div style="margin-bottom: 1rem;">
+              <label for="businessUser" style="display: block; font-weight: 600; font-size: 0.875rem; color: #2D3748; margin-bottom: 6px;">
+                Tên đăng nhập người dùng (User ID) *
+              </label>
+              <input type="text" id="businessUser" required placeholder="ketoan_01" style="width: 100%; padding: 12px 16px; border: 1px solid #CBD5E0; border-radius: 8px; font-size: 0.9375rem;">
+            </div>
+
+            <div style="margin-bottom: 1rem;">
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px;">
+                <label for="businessPass" style="font-weight: 600; font-size: 0.875rem; color: #2D3748; margin: 0;">
+                  Mật khẩu truy cập *
+                </label>
+                <a href="#hotline-dn" style="font-size: 0.75rem; color: #E31837; text-decoration: none; font-weight: 600;">Hỗ trợ kỹ thuật?</a>
+              </div>
+              <input type="password" id="businessPass" required placeholder="••••••••" style="width: 100%; padding: 12px 16px; border: 1px solid #CBD5E0; border-radius: 8px; font-size: 0.9375rem;">
+            </div>
+
+            <button type="submit" class="btn" style="width: 100%; background: #E31837; color: #FFF; font-weight: 800; padding: 14px; border-radius: 8px; font-size: 1rem; box-shadow: 0 4px 14px rgba(227, 24, 55, 0.3);">
+              ĐĂNG NHẬP IZIBANKBIZ
+            </button>
+
+            <div style="text-align: center; margin-top: 1.25rem; font-size: 0.875rem; color: #718096;">
+              Doanh nghiệp mới? <a href="doanh-nghiep.html#dang-ky" style="color: #003B73; font-weight: 700; text-decoration: none;">Đăng ký dịch vụ iziBankbiz</a>
+            </div>
+          </form>
+
+        </div>
+
+        <!-- Security Tips / Lưu ý bảo mật -->
+        <div style="max-width: 480px; width: 100%; margin-top: 2rem; background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.15); border-radius: 12px; padding: 20px; color: rgba(255, 255, 255, 0.85); font-size: 0.8125rem; line-height: 1.6;">
+          <div style="font-weight: 700; color: #D7B45F; margin-bottom: 8px; display: flex; align-items: center; gap: 6px;">
+            🛡️ KHUYẾN CÁO AN TOÀN GIAO DỊCH
+          </div>
+          <ul style="margin: 0; padding-left: 18px;">
+            <li>Ngân hàng NCB <strong>tuyệt đối không bao giờ</strong> yêu cầu quý khách cung cấp mật khẩu hoặc mã OTP/Smart OTP.</li>
+            <li>Luôn kiểm tra địa chỉ trình duyệt đúng tên miền chính thức của ngân hàng trước khi nhập mật khẩu.</li>
+            <li>Tổng đài hỗ trợ khẩn cấp khóa dịch vụ 24/7: <strong>1800 6166</strong>.</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Script for Tab Switching & Login Handling -->
+  <script>
+    function switchLoginTab(tab) {
+      const personalForm = document.getElementById('personalLoginForm');
+      const businessForm = document.getElementById('businessLoginForm');
+      const personalBtn = document.getElementById('tabPersonalBtn');
+      const businessBtn = document.getElementById('tabBusinessBtn');
+
+      if (tab === 'personal') {
+        personalForm.style.display = 'block';
+        businessForm.style.display = 'none';
+        personalBtn.style.background = '#003B73';
+        personalBtn.style.color = '#FFF';
+        businessBtn.style.background = 'transparent';
+        businessBtn.style.color = '#4A5568';
+      } else {
+        personalForm.style.display = 'none';
+        businessForm.style.display = 'block';
+        personalBtn.style.background = 'transparent';
+        personalBtn.style.color = '#4A5568';
+        businessBtn.style.background = '#003B73';
+        businessBtn.style.color = '#FFF';
+      }
+    }
+
+    function handleLoginSubmit(event, type) {
+      event.preventDefault();
+      alert('Đang kết nối bảo mật tới cổng ' + (type === 'personal' ? 'NCB iziMobile' : 'NCB iziBankbiz') + '... Vui lòng kiểm tra mã OTP gửi về thiết bị đã đăng ký.');
+    }
+  </script>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

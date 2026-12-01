@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tiết Kiệm & Lãi Suất Tiền Gửi — Ngân hàng TMCP Quốc Dân NCB</title>
+  <meta name="description" content="Gửi tiết kiệm an toàn, sinh lời tối đa với Tiết kiệm An Phát NCB. Lãi suất cạnh tranh tới 6.5%/năm, kỳ hạn linh hoạt, cộng thêm lãi suất khi gửi online trên iziMobile.">
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22 font-weight=%22bold%22 fill=%22%23003B73%22>N</text></svg>">
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       1. HEADER SECTION
+       ========================================================================== -->
+  <header class="header-wrapper" role="banner">
+    <div class="header-topbar">
+      <div class="container">
+        <nav class="segment-tabs" aria-label="Phân khúc khách hàng">
+          <a href="index.html" class="segment-tab active">Cá nhân</a>
+          <a href="doanh-nghiep.html" class="segment-tab">Doanh nghiệp</a>
+          <a href="priority.html" class="segment-tab">Khách hàng Ưu tiên</a>
+        </nav>
+        <nav class="utility-links" aria-label="Tiện ích liên kết">
+          <a href="ve-ncb.html">Về NCB</a>
+          <a href="tin-tuc.html">Tin tức</a>
+          <a href="mang-luoi.html">Mạng lưới</a>
+          <a href="#ngon-ngu" style="font-weight: 600;">VN | EN</a>
+        </nav>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="main-nav">
+        <a href="index.html" class="nav-logo" aria-label="Trang chủ NCB">
+          <span>NCB</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Menu điều hướng chính">
+          <a href="tai-khoan.html" class="nav-link">Tài khoản</a>
+          <a href="the.html" class="nav-link">Thẻ</a>
+          <a href="tiet-kiem.html" class="nav-link active">Tiết kiệm</a>
+          <a href="vay-von.html" class="nav-link">Vay vốn</a>
+          <a href="ngan-hang-so.html" class="nav-link">Ngân hàng số</a>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="dang-nhap.html" class="btn login-btn">
+            Đăng nhập
+          </a>
+          <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Mở menu di động" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer" role="navigation" aria-label="Menu di động">
+      <a href="tai-khoan.html" class="nav-link">Tài khoản</a>
+      <a href="the.html" class="nav-link">Thẻ tín dụng</a>
+      <a href="tiet-kiem.html" class="nav-link active">Tiết kiệm</a>
+      <a href="vay-von.html" class="nav-link">Vay vốn</a>
+      <a href="ngan-hang-so.html" class="nav-link">Ngân hàng số</a>
+      <a href="priority.html" class="nav-link" style="color: var(--color-gold-400);">NCB Priority</a>
+      <div style="margin-top: 16px; display: flex; flex-direction: column; gap: 12px;">
+        <a href="dang-nhap.html" class="btn btn-primary" style="width: 100%;">Đăng nhập Internet Banking</a>
+        <a href="#bang-lai-suat" class="btn btn-secondary" style="width: 100%;">Xem bảng lãi suất</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==========================================================================
+         PAGE HERO BANNER & BREADCRUMBS
+         ========================================================================== -->
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero-grid">
+          <div class="page-hero-content">
+            <nav class="breadcrumb-nav" aria-label="Đường dẫn trang">
+              <ol class="breadcrumb-list">
+                <li class="breadcrumb-item"><a href="index.html">Trang chủ</a></li>
+                <li class="breadcrumb-separator">/</li>
+                <li class="breadcrumb-item"><a href="index.html">Khách hàng Cá nhân</a></li>
+                <li class="breadcrumb-separator">/</li>
+                <li class="breadcrumb-item active" aria-current="page">Tiết kiệm & Lãi suất</li>
+              </ol>
+            </nav>
+
+            <div class="badge badge-accent animate-float">
+              <span class="live-pulse-dot"></span> LÃI SUẤT HẤP DẪN TỚI 6.5%/NĂM
+            </div>
+
+            <h1 class="page-hero-title">
+              Tiết kiệm An Phát NCB — <span class="shimmer-text">Gia tăng sinh lời an tâm</span>
+            </h1>
+
+            <p class="page-hero-desc">
+              Tối đa hóa lợi nhuận tiền gửi với mức lãi suất ưu đãi bậc nhất thị trường. An toàn vốn 100% cùng chính sách rút gốc linh hoạt, cộng thêm tới 0.3%/năm khi mở sổ online trên NCB iziMobile.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#tinh-toan-lai" class="btn btn-primary">Tính tiền lãi dự kiến</a>
+              <a href="#bang-lai-suat" class="btn btn-secondary">Xem biểu lãi suất</a>
+            </div>
+          </div>
+
+          <div class="page-hero-image-wrap">
+            <img src="assets/images/savings_wealth.jpg" alt="Tích lũy tài sản thịnh vượng cùng Tiết kiệm NCB" class="page-hero-img">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Subpage Navigation Tabs -->
+    <nav class="subpage-nav-bar" aria-label="Điều hướng nhanh trang tiết kiệm">
+      <div class="container">
+        <div class="subpage-tabs">
+          <a href="#cac-goi-tiet-kiem" class="subpage-tab-link active">Các gói tiết kiệm</a>
+          <a href="#bang-lai-suat" class="subpage-tab-link">Bảng lãi suất mới nhất</a>
+          <a href="#tinh-toan-lai" class="subpage-tab-link">Ước tính tiền lãi</a>
+          <a href="#tiet-kiem-online" class="subpage-tab-link">Tiết kiệm online</a>
+          <a href="#dang-ky-tu-van" class="subpage-tab-link">Đăng ký tư vấn</a>
+          <a href="#cau-hoi-thuong-gap" class="subpage-tab-link">Hỏi đáp FAQ</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ==========================================================================
+         SECTION 1: CÁC GÓI TIẾT KIỆM NỔI BẬT
+         ========================================================================== -->
+    <section class="section" id="cac-goi-tiet-kiem">
+      <div class="container">
+        <div class="scroll-reveal" style="text-align: center; max-width: 720px; margin: 0 auto 48px auto;">
+          <div class="badge badge-gold" style="margin-bottom: 12px;">ĐA DẠNG HÌNH THỨC</div>
+          <h2 class="section-title">Giải pháp tiết kiệm thông minh cho tương lai</h2>
+          <p style="color: var(--color-gray-600); font-size: 1rem;">Mỗi mục tiêu tài chính đều có một giải pháp sinh lời phù hợp, minh bạch và an toàn tuyệt đối.</p>
+        </div>
+
+        <div class="supporting-cards-grid scroll-reveal stagger-1">
+          <!-- Gói 1: An Phát -->
+          <article class="product-card">
+            <div class="product-card-visual">
+              <img src="assets/images/imgi_100_Banner_Tiet kiem sieu dac quyen_update 338.jpg" alt="Tiết kiệm An Phát NCB" class="product-card-img" loading="lazy">
+              <div class="product-card-photo-overlay">
+                <span class="product-card-badge-tag">Lãi suất cao nhất</span>
+              </div>
+            </div>
+            <div class="product-card-body">
+              <h3 class="product-card-name">Tiết Kiệm An Phát</h3>
+              <p class="product-card-desc">Lãi suất tối ưu lên tới 6.5%/năm, kỳ hạn từ 1 đến 36 tháng. Nhận lãi linh hoạt cuối kỳ, hàng tháng hoặc đầu kỳ tùy chọn.</p>
+              <ul class="priority-card-perks" style="border: none; padding-top: 0; margin-top: auto;">
+                <li class="priority-card-perk-item"><span class="priority-gold-dot"></span> Số tiền gửi chỉ từ 1.000.000 VNĐ</li>
+                <li class="priority-card-perk-item"><span class="priority-gold-dot"></span> Tự động tái tục gốc và lãi an nhàn</li>
+              </ul>
+              <a href="#dang-ky-tu-van" class="btn btn-navy" style="width: 100%; margin-top: 16px;">Gửi gói An Phát</a>
+            </div>
+          </article>
+
+          <!-- Gói 2: Rút gốc linh hoạt -->
+          <article class="product-card">
+            <div class="product-card-visual">
+              <img src="assets/images/savings_wealth.jpg" alt="Tiết kiệm Rút Gốc Linh Hoạt" class="product-card-img" loading="lazy">
+              <div class="product-card-photo-overlay">
+                <span class="product-card-badge-tag" style="background: #059669; color: #fff;">Chủ động vốn</span>
+              </div>
+            </div>
+            <div class="product-card-body">
+              <h3 class="product-card-name">Tiết Kiệm Rút Gốc Linh Hoạt</h3>
+              <p class="product-card-desc">Cho phép rút một phần tiền gửi trước hạn khi có nhu cầu khẩn cấp; phần tiền gửi còn lại vẫn hưởng nguyên lãi suất ban đầu.</p>
+              <ul class="priority-card-perks" style="border: none; padding-top: 0; margin-top: auto;">
+                <li class="priority-card-perk-item"><span class="priority-gold-dot"></span> Không bị phạt lãi trên số tiền còn lại</li>
+                <li class="priority-card-perk-item"><span class="priority-gold-dot"></span> Linh hoạt tài chính tối đa</li>
+              </ul>
+              <a href="#dang-ky-tu-van" class="btn btn-navy" style="width: 100%; margin-top: 16px;">Gửi linh hoạt</a>
+            </div>
+          </article>
+
+          <!-- Gói 3: Sun Signature Saving -->
+          <article class="product-card">
+            <div class="product-card-visual">
+              <img src="assets/images/imgi_111_1920x597_banner_Sun signature saving.jpg" alt="Sun Signature Saving" class="product-card-img" loading="lazy">
+              <div class="product-card-photo-overlay">
+                <span class="product-card-badge-tag" style="background: var(--color-gold-400); color: #000;">Đặc quyền Sun Group</span>
+              </div>
+            </div>
+            <div class="product-card-body">
+              <h3 class="product-card-name">Sun Signature Saving</h3>
+              <p class="product-card-desc">Gói tiết kiệm liên kết đặc quyền Sun Group. Vừa sinh lời vượt bậc, vừa nhận voucher nghỉ dưỡng Sun World lên tới 10 triệu đồng.</p>
+              <ul class="priority-card-perks" style="border: none; padding-top: 0; margin-top: auto;">
+                <li class="priority-card-perk-item"><span class="priority-gold-dot"></span> Tặng đêm nghỉ dưỡng 5 sao Sun Hospitality</li>
+                <li class="priority-card-perk-item"><span class="priority-gold-dot"></span> Tặng điểm thưởng Sun World</li>
+              </ul>
+              <a href="priority.html" class="btn btn-navy" style="width: 100%; margin-top: 16px;">Khám phá đặc quyền</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 2: BẢNG LÃI SUẤT TIỀN GỬI MỚI NHẤT
+         ========================================================================== -->
+    <section class="section" id="bang-lai-suat" style="background-color: var(--color-gray-50);">
+      <div class="container">
+        <div class="scroll-reveal" style="text-align: center; max-width: 720px; margin: 0 auto 32px auto;">
+          <div class="badge badge-accent" style="margin-bottom: 12px;">CẬP NHẬT THÁNG 11/2026</div>
+          <h2 class="section-title">Biểu lãi suất tiền gửi tiết kiệm NCB (%/năm)</h2>
+          <p style="color: var(--color-gray-600); font-size: 1rem;">Áp dụng cho khách hàng cá nhân gửi tiền VND. Gửi online trên app iziMobile nhận lãi suất cao hơn tại quầy 0.3%/năm.</p>
+        </div>
+
+        <div class="table-wrapper scroll-reveal stagger-1">
+          <table class="rate-table" aria-label="Bảng lãi suất tiền gửi tiết kiệm NCB mới nhất">
+            <thead>
+              <tr>
+                <th>Kỳ hạn gửi</th>
+                <th>Lãi suất tại Quầy (%/năm)</th>
+                <th>Lãi suất Online iziMobile (%/năm)</th>
+                <th>Phương thức lĩnh lãi</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>1 tháng</strong></td>
+                <td>3.80%</td>
+                <td><span class="rate-highlight">4.10%</span></td>
+                <td>Cuối kỳ / Hàng tháng</td>
+              </tr>
+              <tr>
+                <td><strong>3 tháng</strong></td>
+                <td>4.00%</td>
+                <td><span class="rate-highlight">4.30%</span></td>
+                <td>Cuối kỳ / Hàng tháng</td>
+              </tr>
+              <tr>
+                <td><strong>6 tháng</strong></td>
+                <td>5.20%</td>
+                <td><span class="rate-highlight">5.50%</span></td>
+                <td>Cuối kỳ / Hàng tháng</td>
+              </tr>
+              <tr>
+                <td><strong>9 tháng</strong></td>
+                <td>5.40%</td>
+                <td><span class="rate-highlight">5.70%</span></td>
+                <td>Cuối kỳ / Hàng tháng</td>
+              </tr>
+              <tr>
+                <td><strong>12 tháng (1 năm)</strong></td>
+                <td>5.80%</td>
+                <td><span class="rate-highlight">6.10%</span></td>
+                <td>Cuối kỳ / Hàng tháng / Đầu kỳ</td>
+              </tr>
+              <tr>
+                <td><strong>18 tháng</strong></td>
+                <td>6.00%</td>
+                <td><span class="rate-highlight">6.30%</span></td>
+                <td>Cuối kỳ / Hàng tháng</td>
+              </tr>
+              <tr>
+                <td><strong>24 - 36 tháng</strong></td>
+                <td>6.20%</td>
+                <td><span class="rate-highlight">6.50% (Đỉnh cao)</span></td>
+                <td>Cuối kỳ / Hàng tháng / Quý</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 3: BẢNG TÍNH LÃI TIẾT KIỆM TƯƠNG TÁC
+         ========================================================================== -->
+    <section class="section calculator-section" id="tinh-toan-lai">
+      <div class="container">
+        <div class="scroll-reveal" style="text-align: center; max-width: 720px; margin: 0 auto 36px auto;">
+          <h2 class="section-title">Ước tính lợi nhuận tiền gửi của bạn</h2>
+          <p style="color: var(--color-gray-600); font-size: 1rem;">Kéo thanh chọn số tiền gửi và kỳ hạn để hệ thống tính toán số tiền lãi thực nhận.</p>
+        </div>
+
+        <div class="calculator-panel scroll-reveal stagger-1">
+          <!-- Bảng thông số nhập liệu -->
+          <div class="calculator-inputs">
+            <div class="calc-mode-toggle" role="group" aria-label="Chế độ tính toán">
+              <button class="calc-mode-btn active" data-mode="savings">Tính lãi tiết kiệm</button>
+              <button class="calc-mode-btn" data-mode="loan">Ước tính khoản vay</button>
+            </div>
+
+            <!-- Slider số tiền gửi -->
+            <div class="slider-group">
+              <div class="slider-label-row">
+                <span class="slider-label">Số tiền gửi:</span>
+                <span class="slider-value-display" id="depositValueDisplay">500.000.000 VNĐ</span>
+              </div>
+              <input type="range" class="range-slider" id="depositAmountSlider" min="10000000" max="5000000000" step="10000000" value="500000000" aria-label="Kéo chọn số tiền gửi">
+              <div class="range-limits-row">
+                <span>10 triệu</span>
+                <span>5 tỷ</span>
+              </div>
+            </div>
+
+            <!-- Slider kỳ hạn gửi -->
+            <div class="slider-group">
+              <div class="slider-label-row">
+                <span class="slider-label">Kỳ hạn gửi:</span>
+                <span class="slider-value-display" id="termValueDisplay">12 tháng</span>
+              </div>
+              <input type="range" class="range-slider" id="depositTermSlider" min="1" max="36" step="1" value="12" aria-label="Kéo chọn kỳ hạn">
+              <div class="range-limits-row">
+                <span>1 tháng</span>
+                <span>36 tháng</span>
+              </div>
+            </div>
+
+            <!-- Lựa chọn gói sản phẩm -->
+            <div style="background: var(--color-gray-100); padding: 14px 16px; border-radius: var(--radius-sm); border: 1px solid var(--color-gray-200); display: flex; justify-content: space-between; align-items: center;">
+              <span style="font-size: 0.9375rem; color: var(--color-gray-700);">Gói sản phẩm: <strong>Tiết kiệm An Phát Online</strong></span>
+              <span style="color: var(--color-gray-500);">⌄</span>
+            </div>
+          </div>
+
+          <!-- Thẻ kết quả hiển thị tiền lãi (Live Counter) -->
+          <div class="calculator-result-card">
+            <div class="calculator-illustration-vault" style="margin-bottom: 14px; display: flex; justify-content: center;">
+              <svg viewBox="0 0 160 80" width="160" height="80" fill="none">
+                <defs>
+                  <linearGradient id="vaultGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#003B73"/>
+                    <stop offset="100%" stop-color="#001F3F"/>
+                  </linearGradient>
+                  <linearGradient id="goldCoinGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#FFE082"/>
+                    <stop offset="50%" stop-color="#D7B45F"/>
+                  </linearGradient>
+                  <linearGradient id="chartLineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#00E5FF"/>
+                    <stop offset="100%" stop-color="#10B981"/>
+                  </linearGradient>
+                </defs>
+                <rect x="15" y="15" width="55" height="55" rx="12" fill="url(#vaultGrad)" stroke="#003B73" stroke-width="2"/>
+                <circle cx="42.5" cy="42.5" r="18" fill="none" stroke="url(#goldCoinGrad)" stroke-width="3" stroke-dasharray="6 3"/>
+                <circle cx="42.5" cy="42.5" r="7" fill="url(#goldCoinGrad)"/>
+                <ellipse cx="90" cy="62" rx="14" ry="4.5" fill="url(#goldCoinGrad)" stroke="#B45309" stroke-width="1"/>
+                <ellipse cx="90" cy="56" rx="14" ry="4.5" fill="url(#goldCoinGrad)" stroke="#B45309" stroke-width="1"/>
+                <ellipse cx="90" cy="50" rx="14" ry="4.5" fill="url(#goldCoinGrad)" stroke="#B45309" stroke-width="1"/>
+                <path d="M75 52 C90 42, 110 32, 142 16" stroke="url(#chartLineGrad)" stroke-width="3.5" stroke-linecap="round"/>
+                <path d="M132 15 h10 v10" stroke="#10B981" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="142" cy="16" r="3" fill="#10B981"/>
+              </svg>
+            </div>
+
+            <div class="result-heading">Tiền lãi dự kiến nhận được</div>
+            <div class="result-number" id="interestResultDisplay">32.500.000 VNĐ</div>
+            <div class="result-rate" id="interestRateDisplay">Lãi suất áp dụng: 6,5%/năm</div>
+            <div class="result-disclaimer">Kết quả mang tính chất tham khảo tại thời điểm hiện tại.</div>
+            <a href="#dang-ky-tu-van" class="btn btn-primary" style="width: 100%;">
+              Đăng ký gửi gói này
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 4: FORM ĐĂNG KÝ TƯ VẤN TIẾT KIỆM
+         ========================================================================== -->
+    <section class="section" id="dang-ky-tu-van" style="background-color: var(--color-gray-50);">
+      <div class="container">
+        <div class="form-card scroll-reveal" style="max-width: 800px; margin: 0 auto;">
+          <div style="text-align: center; margin-bottom: 28px;">
+            <div class="badge badge-gold" style="margin-bottom: 10px;">TƯ VẤN SINH LỜI</div>
+            <h2 style="font-size: 1.875rem; font-weight: 800; color: var(--color-gray-900);">Đăng ký tư vấn tiết kiệm sinh lời tối đa</h2>
+            <p style="color: var(--color-gray-600); font-size: 0.9375rem; margin-top: 6px;">Chuyên viên tiền gửi NCB sẽ liên hệ tư vấn kỳ hạn và chính sách cộng thêm lãi suất tốt nhất.</p>
+          </div>
+
+          <form class="consultation-form">
+            <div class="form-grid form-grid-2">
+              <div class="form-group">
+                <label class="form-label" for="savFullName">Họ và tên Quý khách *</label>
+                <input type="text" class="form-input" id="savFullName" placeholder="Nguyễn Văn A" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="savPhone">Số điện thoại liên hệ *</label>
+                <input type="tel" class="form-input" id="savPhone" placeholder="0912 345 678" required>
+              </div>
+            </div>
+
+            <div class="form-grid form-grid-2" style="margin-top: 16px;">
+              <div class="form-group">
+                <label class="form-label" for="savAmount">Số tiền dự kiến gửi</label>
+                <select class="branch-select" id="savAmount">
+                  <option value="under-100">Dưới 100 triệu VNĐ</option>
+                  <option value="100-500">Từ 100 - 500 triệu VNĐ</option>
+                  <option value="500-1b">Từ 500 triệu - 1 tỷ VNĐ</option>
+                  <option value="above-1b">Trên 1 tỷ VNĐ (Chính sách VIP)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="savTerm">Kỳ hạn dự kiến</label>
+                <select class="branch-select" id="savTerm">
+                  <option value="6m">6 tháng (Lãi suất 5.5%/năm)</option>
+                  <option value="12m" selected>12 tháng (Lãi suất 6.1%/năm)</option>
+                  <option value="24m">24 tháng (Lãi suất 6.5%/năm)</option>
+                  <option value="flexible">Rút gốc linh hoạt</option>
+                </select>
+              </div>
+            </div>
+
+            <div style="margin-top: 24px;">
+              <button type="submit" class="btn btn-primary" style="width: 100%; padding: 14px;">Gửi yêu cầu tư vấn tiết kiệm</button>
+              <div class="form-feedback" style="display: none; margin-top: 12px; font-weight: 600; text-align: center;"></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 5: CÂU HỎI THƯỜNG GẶP FAQ
+         ========================================================================== -->
+    <section class="section" id="cau-hoi-thuong-gap">
+      <div class="container" style="max-width: 860px;">
+        <div class="scroll-reveal" style="text-align: center; margin-bottom: 32px;">
+          <h2 class="section-title">Câu hỏi thường gặp về Tiết kiệm NCB</h2>
+        </div>
+
+        <div class="faq-list scroll-reveal stagger-1">
+          <div class="faq-item active">
+            <button class="faq-question">
+              <span>Tiền gửi tiết kiệm tại NCB có an toàn không?</span>
+              <span class="faq-icon">▾</span>
+            </button>
+            <div class="faq-answer">
+              Toàn bộ các khoản tiền gửi tiết kiệm của Quý khách tại NCB đều được bảo hiểm tiền gửi theo quy định của Ngân hàng Nhà nước Việt Nam và được bảo mật đa tầng tuyệt đối.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Tôi có thể rút sổ tiết kiệm trước hạn được không?</span>
+              <span class="faq-icon">▾</span>
+            </button>
+            <div class="faq-answer">
+              Quý khách có thể rút tiền trước hạn bất cứ lúc nào. Với sản phẩm tiết kiệm thông thường, số tiền rút trước hạn sẽ áp dụng lãi suất không kỳ hạn. Nếu Quý khách gửi sản phẩm "Tiết kiệm Rút gốc linh hoạt", Quý khách được rút từng phần mà phần gốc còn lại vẫn hưởng nguyên lãi suất ban đầu.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Sổ tiết kiệm online có giá trị pháp lý tương đương sổ tại quầy không?</span>
+              <span class="faq-icon">▾</span>
+            </button>
+            <div class="faq-answer">
+              Sổ tiết kiệm mở online trên ứng dụng NCB iziMobile có đầy đủ giá trị pháp lý tương đương sổ tiết kiệm mở tại quầy, đồng thời được hưởng lãi suất cao hơn tại quầy tới 0.3%/năm và có thể tất toán online 24/7 tức thì.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================================================
+       FOOTER SECTION
+       ========================================================================== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-nav-grid">
+        <div>
+          <div class="footer-col-title">Về NCB</div>
+          <ul class="footer-links-list">
+            <li class="footer-link">Ngân hàng TMCP Quốc Dân</li>
+            <li class="footer-link" style="color: var(--color-gray-400);">Hotline 24/7</li>
+            <li class="hotline-highlight">1800 6166</li>
+            <li><a href="ve-ncb.html" class="footer-link">Về chúng tôi</a></li>
+            <li><a href="mang-luoi.html" class="footer-link">Mạng lưới & ATM</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Khách hàng Cá nhân</div>
+          <ul class="footer-links-list">
+            <li><a href="tai-khoan.html" class="footer-link">Tài khoản & tiền gửi</a></li>
+            <li><a href="the.html" class="footer-link">Thẻ tín dụng</a></li>
+            <li><a href="vay-von.html" class="footer-link">Vay cá nhân</a></li>
+            <li><a href="ngan-hang-so.html" class="footer-link">Ngân hàng số</a></li>
+            <li><a href="tai-khoan.html#bieu-phi" class="footer-link">Biểu phí & biểu mẫu</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Khách hàng Doanh nghiệp</div>
+          <ul class="footer-links-list">
+            <li><a href="doanh-nghiep.html#tai-khoan" class="footer-link">Giải pháp tài khoản</a></li>
+            <li><a href="doanh-nghiep.html#tin-dung" class="footer-link">Tín dụng doanh nghiệp</a></li>
+            <li><a href="doanh-nghiep.html#thanh-toan-qt" class="footer-link">Thanh toán quốc tế</a></li>
+            <li><a href="doanh-nghiep.html#izibankbiz" class="footer-link">Dịch vụ ngân hàng số</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Tải ứng dụng & Kết nối</div>
+          <ul class="footer-links-list">
+            <li class="footer-link" style="font-weight: 600;">NCB iziMobile</li>
+            <li><a href="ngan-hang-so.html" class="footer-link">App Store ↗</a></li>
+            <li><a href="ngan-hang-so.html" class="footer-link">Google Play ↗</a></li>
+            <li><a href="tin-tuc.html" class="footer-link">Tin tức & Sự kiện</a></li>
+            <li><a href="ve-ncb.html#lien-he" class="footer-link">Hỗ trợ trực tuyến</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom-bar">
+        <div>© NCB — Ngân hàng TMCP Quốc Dân. Bảo lưu mọi quyền.</div>
+        <div class="footer-legal-links">
+          <a href="ve-ncb.html#dieu-khoan">Điều khoản sử dụng</a>
+          <span>·</span>
+          <a href="ve-ncb.html#bao-mat">Bảo mật</a>
+          <span>·</span>
+          <a href="mang-luoi.html">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="floating-support-btn" aria-label="Hỗ trợ trực tuyến 24/7" title="Hỗ trợ trực tuyến 24/7" onclick="window.location.href='ve-ncb.html#lien-he'">
+    💬
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

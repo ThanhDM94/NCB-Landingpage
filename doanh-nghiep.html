@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Khách Hàng Doanh Nghiệp — Ngân hàng TMCP Quốc Dân NCB</title>
+  <meta name="description" content="Giải pháp tài chính toàn diện cho doanh nghiệp: Vay vốn lưu động, tài trợ thương mại, quản lý dòng tiền và ngân hàng số thế hệ mới NCB iziBankbiz.">
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22 font-weight=%22bold%22 fill=%22%23003B73%22>B</text></svg>">
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       1. HEADER SECTION
+       ========================================================================== -->
+  <header class="header-wrapper" role="banner">
+    <!-- Topbar -->
+    <div class="header-topbar">
+      <div class="container">
+        <nav class="segment-tabs" aria-label="Phân khúc khách hàng">
+          <a href="index.html" class="segment-tab">Cá nhân</a>
+          <a href="doanh-nghiep.html" class="segment-tab active">Doanh nghiệp</a>
+          <a href="priority.html" class="segment-tab">Khách hàng Ưu tiên</a>
+        </nav>
+        <nav class="utility-links" aria-label="Tiện ích liên kết">
+          <a href="ve-ncb.html">Về NCB</a>
+          <a href="tin-tuc.html">Tin tức</a>
+          <a href="mang-luoi.html">Mạng lưới</a>
+          <a href="#ngon-ngu" style="font-weight: 600;">VN | EN</a>
+        </nav>
+      </div>
+    </div>
+
+    <!-- Main Navigation Bar -->
+    <div class="container">
+      <div class="main-nav">
+        <a href="index.html" class="nav-logo" aria-label="Trang chủ NCB">
+          <span>NCB</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Menu điều hướng chính">
+          <a href="#tai-khoan" class="nav-link">Tài khoản & Dòng tiền</a>
+          <a href="#tin-dung" class="nav-link">Tín dụng</a>
+          <a href="#thuong-mai" class="nav-link">Tài trợ thương mại</a>
+          <a href="#izibankbiz" class="nav-link">iziBankbiz</a>
+          <a href="#uu-dai" class="nav-link">Ưu đãi</a>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="dang-nhap.html" class="btn login-btn">
+            Đăng nhập iziBankbiz
+          </a>
+          <a href="#dang-ky" class="btn nav-cta-btn">
+            Mở tài khoản DN
+          </a>
+        </div>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button class="menu-toggle-btn" aria-label="Mở menu điều hướng" aria-expanded="false" aria-controls="mobileDrawer">
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <aside id="mobileDrawer" class="mobile-drawer" aria-hidden="true" role="dialog" aria-label="Menu di động">
+    <div class="drawer-header">
+      <div class="nav-logo">
+        <span>NCB DOANH NGHIỆP</span>
+      </div>
+      <button class="close-drawer-btn" aria-label="Đóng menu">✕</button>
+    </div>
+    <div class="drawer-segments">
+      <a href="index.html" class="segment-tab">Cá nhân</a>
+      <a href="doanh-nghiep.html" class="segment-tab active">Doanh nghiệp</a>
+      <a href="priority.html" class="segment-tab">Khách hàng Ưu tiên</a>
+    </div>
+    <ul class="drawer-nav-list">
+      <li><a href="#tai-khoan" class="drawer-nav-link">Tài khoản & Tiền gửi DN</a></li>
+      <li><a href="#tin-dung" class="drawer-nav-link">Tín dụng Doanh nghiệp</a></li>
+      <li><a href="#thuong-mai" class="drawer-nav-link">Tài trợ thương mại & L/C</a></li>
+      <li><a href="#izibankbiz" class="drawer-nav-link">Ngân hàng số iziBankbiz</a></li>
+      <li><a href="ve-ncb.html" class="drawer-nav-link">Về NCB</a></li>
+      <li><a href="tin-tuc.html" class="drawer-nav-link">Tin tức</a></li>
+      <li><a href="mang-luoi.html" class="drawer-nav-link">Mạng lưới & ATM</a></li>
+    </ul>
+    <div class="drawer-actions">
+      <a href="dang-nhap.html" class="btn login-btn" style="width: 100%;">Đăng nhập iziBankbiz</a>
+      <a href="#dang-ky" class="btn nav-cta-btn" style="width: 100%;">Đăng ký tư vấn DN</a>
+    </div>
+  </aside>
+  <div id="drawerOverlay" class="drawer-overlay" aria-hidden="true"></div>
+
+  <main id="mainContent">
+
+    <!-- ==========================================================================
+         PAGE HERO
+         ========================================================================== -->
+    <section class="page-hero" style="background: linear-gradient(135deg, rgba(0, 59, 115, 0.92) 0%, rgba(0, 30, 61, 0.95) 100%), url('assets/images/business_corporate.jpg') center/cover no-repeat;">
+      <div class="container">
+        <nav class="breadcrumb-nav" aria-label="Đường dẫn trang">
+          <a href="index.html">Trang chủ</a>
+          <span class="breadcrumb-separator">/</span>
+          <span class="breadcrumb-current">Khách hàng Doanh nghiệp</span>
+        </nav>
+
+        <div style="max-width: 800px; margin-top: 1rem;">
+          <span style="display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 9999px; background: rgba(227, 24, 55, 0.2); border: 1px solid rgba(227, 24, 55, 0.4); color: #FF6B81; font-size: 0.875rem; font-weight: 700; margin-bottom: 1.25rem;">
+            ★ ĐỒNG HÀNH BỨT PHÁ KINH DOANH
+          </span>
+          <h1 class="page-hero-title">Giải Pháp Tài Chính Chuyên Biệt Cho Doanh Nghiệp</h1>
+          <p class="page-hero-subtitle">
+            Khơi thông nguồn vốn với gói tín dụng ưu đãi, tối ưu dòng tiền thông qua hệ sinh thái số hiện đại NCB iziBankbiz và các giải pháp thanh toán thương mại toàn cầu.
+          </p>
+
+          <div class="hero-actions" style="margin-top: 2rem;">
+            <a href="#dang-ky" class="btn nav-cta-btn" style="font-weight: 700; padding: 0.875rem 2rem;">
+              Đăng ký tư vấn doanh nghiệp
+            </a>
+            <a href="dang-nhap.html" class="btn" style="background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.3); color: #FFF; padding: 0.875rem 1.75rem;">
+              Đăng nhập iziBankbiz
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Subpage Nav Bar -->
+    <nav class="subpage-nav-bar" aria-label="Điều hướng nhanh trang Doanh nghiệp">
+      <div class="container subpage-nav-inner">
+        <a href="#tai-khoan" class="subpage-nav-item active">Tài Khoản & Dòng Tiền</a>
+        <a href="#tin-dung" class="subpage-nav-item">Tín Dụng & Cho Vay</a>
+        <a href="#thuong-mai" class="subpage-nav-item">Tài Trợ Thương Mại</a>
+        <a href="#izibankbiz" class="subpage-nav-item">NCB iziBankbiz</a>
+        <a href="#uu-dai" class="subpage-nav-item">Gói Ưu Đãi SME</a>
+        <a href="#dang-ky" class="subpage-nav-item">Đăng Ký Tư Vấn</a>
+        <a href="#faq" class="subpage-nav-item">Hỏi & Đáp</a>
+      </div>
+    </nav>
+
+    <!-- ==========================================================================
+         SECTION: TÀI KHOẢN & DÒNG TIỀN
+         ========================================================================== -->
+    <section id="tai-khoan" class="section-padding">
+      <div class="container">
+        <div class="section-header text-center">
+          <div class="section-badge">QUẢN TRỊ DÒNG TIỀN HIỆU QUẢ</div>
+          <h2 class="section-title">Giải Pháp Tài Khoản Doanh Nghiệp</h2>
+          <p class="section-description">
+            Tiết kiệm chi phí vận hành và quản lý tài chính doanh nghiệp tập trung, thông minh 24/7.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon-wrapper" style="background: rgba(0, 59, 115, 0.1); color: #003B73;">
+              🏢
+            </div>
+            <h3 style="font-size: 1.25rem; font-weight: 700; color: #003B73; margin-bottom: 0.75rem;">Tài Khoản Số Đẹp Đẳng Cấp</h3>
+            <p style="color: #4A5568; font-size: 0.9375rem; line-height: 1.6; margin-bottom: 1rem;">
+              Tặng số tài khoản theo Mã số thuế, ngày thành lập hoặc phong thủy phát tài miễn phí 100%, nâng tầm uy tín doanh nghiệp khi giao dịch đối tác.
+            </p>
+            <ul style="list-style: none; padding: 0; margin: 0; font-size: 0.875rem; color: #718096; line-height: 1.8;">
+              <li>✓ Miễn 100% phí mở tài khoản theo MST</li>
+              <li>✓ Miễn phí duy trì tài khoản năm đầu tiên</li>
+            </ul>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon-wrapper" style="background: rgba(227, 24, 55, 0.1); color: #E31837;">
+              💸
+            </div>
+            <h3 style="font-size: 1.25rem; font-weight: 700; color: #003B73; margin-bottom: 0.75rem;">Dịch Vụ Chi Lương Payroll 0 Đồng</h3>
+            <p style="color: #4A5568; font-size: 0.9375rem; line-height: 1.6; margin-bottom: 1rem;">
+              Chi trả lương tự động theo lô hàng nghìn nhân sự chỉ trong vài cú click chuột. Toàn bộ nhân viên được miễn phí mở thẻ và rút tiền ATM toàn quốc.
+            </p>
+            <ul style="list-style: none; padding: 0; margin: 0; font-size: 0.875rem; color: #718096; line-height: 1.8;">
+              <li>✓ 0 đồng phí chi lương trong và ngoài hệ thống</li>
+              <li>✓ Tặng gói bảo hiểm tai nạn cho cán bộ nhân viên</li>
+            </ul>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon-wrapper" style="background: rgba(215, 180, 95, 0.15); color: #B89640;">
+              📊
+            </div>
+            <h3 style="font-size: 1.25rem; font-weight: 700; color: #003B73; margin-bottom: 0.75rem;">Quản Lý Thanh Khoản Tập Trung</h3>
+            <p style="color: #4A5568; font-size: 0.9375rem; line-height: 1.6; margin-bottom: 1rem;">
+              Tự động điều chuyển vốn giữa tài khoản công ty mẹ và các chi nhánh theo hạn mức thiết lập sẵn, tối ưu hóa tiền gửi sinh lời qua đêm.
+            </p>
+            <ul style="list-style: none; padding: 0; margin: 0; font-size: 0.875rem; color: #718096; line-height: 1.8;">
+              <li>✓ Điều phối dòng tiền đa tài khoản tự động</li>
+              <li>✓ Báo cáo đối soát minh bạch đa chiều</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION: TÍN DỤNG & CHO VAY DOANH NGHIỆP
+         ========================================================================== -->
+    <section id="tin-dung" class="section-padding" style="background-color: #F8FAFC;">
+      <div class="container">
+        <div class="section-header text-center">
+          <div class="section-badge">NGUỒN VỐN BỨT PHÁ</div>
+          <h2 class="section-title">Gói Tín Dụng Doanh Nghiệp Toàn Diện</h2>
+          <p class="section-description">
+            Đáp ứng nhanh chóng nhu cầu vốn kinh doanh với hạn mức cao, lãi suất hấp dẫn và quy trình phê duyệt tinh gọn.
+          </p>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px;">
+          <!-- Loan 1 -->
+          <div class="product-card" style="background: #FFF; border-radius: 16px; padding: 32px; box-shadow: 0 4px 16px rgba(0,0,0,0.04); border-top: 4px solid #003B73;">
+            <div style="font-size: 0.8125rem; font-weight: 700; color: #003B73; text-transform: uppercase; margin-bottom: 0.5rem;">Vốn Lưu Động</div>
+            <h3 style="font-size: 1.375rem; font-weight: 800; color: #003B73; margin-bottom: 0.75rem;">Vay Bổ Sung Vốn Lưu Động</h3>
+            <p style="color: #4A5568; font-size: 0.9375rem; line-height: 1.6; margin-bottom: 1.25rem;">
+              Cấp hạn mức tín dụng dự phòng, thấu chi tài khoản thanh toán giúp doanh nghiệp chủ động tài chính nhập hàng và thanh toán chi phí kịp thời.
+            </p>
+            <div style="background: #F1F5F9; border-radius: 10px; padding: 14px; margin-bottom: 1.25rem;">
+              <div style="font-size: 0.8125rem; color: #64748B;">Lãi suất chỉ từ:</div>
+              <div style="font-size: 1.5rem; font-weight: 800; color: #E31837;">5.99%/năm</div>
+              <div style="font-size: 0.8125rem; color: #64748B; margin-top: 2px;">Hạn mức vay lên đến 85% giá trị TSBĐ</div>
+            </div>
+            <ul style="list-style: none; padding: 0; margin: 0 0 1.5rem 0; font-size: 0.875rem; color: #4A5568; line-height: 1.8;">
+              <li>✓ Thời hạn hạn mức tối đa 12 tháng</li>
+              <li>✓ Đa dạng tài sản bảo đảm: BĐS, sổ tiết kiệm, hàng hóa kho</li>
+              <li>✓ Thủ tục thẩm định và giải ngân trong vòng 48 giờ</li>
+            </ul>
+            <a href="#dang-ky" class="btn" style="width: 100%; text-align: center; background: #003B73; color: #FFF; font-weight: 600;">Đăng ký gói vay</a>
+          </div>
+
+          <!-- Loan 2 -->
+          <div class="product-card" style="background: #FFF; border-radius: 16px; padding: 32px; box-shadow: 0 4px 16px rgba(0,0,0,0.04); border-top: 4px solid #E31837;">
+            <div style="font-size: 0.8125rem; font-weight: 700; color: #E31837; text-transform: uppercase; margin-bottom: 0.5rem;">Đầu Tư Dài Hạn</div>
+            <h3 style="font-size: 1.375rem; font-weight: 800; color: #003B73; margin-bottom: 0.75rem;">Vay Đầu Tư Máy Móc & Nhà Xưởng</h3>
+            <p style="color: #4A5568; font-size: 0.9375rem; line-height: 1.6; margin-bottom: 1.25rem;">
+              Đồng hành mở rộng quy mô kinh doanh, hiện đại hóa trang thiết bị sản xuất, đầu tư phương tiện vận tải hoặc mua đất công nghiệp làm trụ sở.
+            </p>
+            <div style="background: #F1F5F9; border-radius: 10px; padding: 14px; margin-bottom: 1.25rem;">
+              <div style="font-size: 0.8125rem; color: #64748B;">Thời gian vay tối đa:</div>
+              <div style="font-size: 1.5rem; font-weight: 800; color: #003B73;">Lên tới 10 năm</div>
+              <div style="font-size: 0.8125rem; color: #64748B; margin-top: 2px;">Ân hạn nợ gốc lên đến 24 tháng</div>
+            </div>
+            <ul style="list-style: none; padding: 0; margin: 0 0 1.5rem 0; font-size: 0.875rem; color: #4A5568; line-height: 1.8;">
+              <li>✓ Tài trợ tới 80% tổng giá trị dự án đầu tư</li>
+              <li>✓ Chấp nhận tài sản hình thành từ vốn vay làm TSBĐ</li>
+              <li>✓ Phương thức trả nợ linh hoạt theo chu kỳ kinh doanh</li>
+            </ul>
+            <a href="#dang-ky" class="btn" style="width: 100%; text-align: center; background: #E31837; color: #FFF; font-weight: 600;">Đăng ký gói vay</a>
+          </div>
+
+          <!-- Loan 3 -->
+          <div class="product-card" style="background: #FFF; border-radius: 16px; padding: 32px; box-shadow: 0 4px 16px rgba(0,0,0,0.04); border-top: 4px solid #D7B45F;">
+            <div style="font-size: 0.8125rem; font-weight: 700; color: #B89640; text-transform: uppercase; margin-bottom: 0.5rem;">Chuỗi Cung Ứng</div>
+            <h3 style="font-size: 1.375rem; font-weight: 800; color: #003B73; margin-bottom: 0.75rem;">Tài Trợ Chuỗi Sun Group & Đối Tác</h3>
+            <p style="color: #4A5568; font-size: 0.9375rem; line-height: 1.6; margin-bottom: 1.25rem;">
+              Chương trình tài trợ tín dụng không tài sản bảo đảm dành riêng cho nhà thầu, nhà cung ứng nguyên vật liệu trong hệ sinh thái dự án của Sun Group.
+            </p>
+            <div style="background: #F1F5F9; border-radius: 10px; padding: 14px; margin-bottom: 1.25rem;">
+              <div style="font-size: 0.8125rem; color: #64748B;">Hạn mức bảo lãnh & vay:</div>
+              <div style="font-size: 1.5rem; font-weight: 800; color: #B89640;">Không cần TSBĐ</div>
+              <div style="font-size: 0.8125rem; color: #64748B; margin-top: 2px;">Dựa trên dòng tiền hợp đồng kinh tế ký kết</div>
+            </div>
+            <ul style="list-style: none; padding: 0; margin: 0 0 1.5rem 0; font-size: 0.875rem; color: #4A5568; line-height: 1.8;">
+              <li>✓ Ứng vốn ngay sau khi nghiệm thu hợp đồng</li>
+              <li>✓ Phí phát hành thư bảo lãnh cạnh tranh chỉ từ 0.8%/năm</li>
+              <li>✓ Thủ tục bảo lãnh online cấp tốc trong 4 giờ</li>
+            </ul>
+            <a href="#dang-ky" class="btn" style="width: 100%; text-align: center; background: #D7B45F; color: #001E3D; font-weight: 700;">Đăng ký gói vay</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION: TÀI TRỢ THƯƠNG MẠI & NGOẠI HỐI
+         ========================================================================== -->
+    <section id="thuong-mai" class="section-padding">
+      <div class="container">
+        <div style="display: grid; grid-template-columns: 1.1fr 1fr; gap: 48px; align-items: center;">
+          <div>
+            <div class="section-badge">GIAO THƯƠNG QUỐC TẾ</div>
+            <h2 class="section-title" style="text-align: left; margin-bottom: 1.25rem;">
+              Tài Trợ Thương Mại & Ngoại Hối Chuyên Nghiệp
+            </h2>
+            <p style="color: #4A5568; font-size: 1.0625rem; line-height: 1.7; margin-bottom: 1.5rem;">
+              Hỗ trợ doanh nghiệp xuất nhập khẩu vươn tầm quốc tế với mạng lưới ngân hàng đại lý rộng khắp toàn cầu và các công cụ phòng ngừa rủi ro tỷ giá.
+            </p>
+
+            <div style="display: flex; flex-direction: column; gap: 1rem;">
+              <div style="padding: 1.25rem; background: #F8FAFC; border-radius: 12px; border-left: 4px solid #003B73;">
+                <h4 style="font-size: 1.0625rem; font-weight: 700; color: #003B73; margin-bottom: 0.25rem;">Phát Hành Thư Tín Dụng (L/C)</h4>
+                <p style="color: #64748B; font-size: 0.875rem; margin: 0;">Đa dạng loại hình L/C: Trả ngay (At sight), Trả chậm (Usance), L/C giáp lưng (Back to back) với tỷ lệ ký quỹ thấp, hỗ trợ tư vấn rà soát bộ chứng từ xuất nhập khẩu chuẩn UCP 600.</p>
+              </div>
+
+              <div style="padding: 1.25rem; background: #F8FAFC; border-radius: 12px; border-left: 4px solid #E31837;">
+                <h4 style="font-size: 1.0625rem; font-weight: 700; color: #003B73; margin-bottom: 0.25rem;">Bảo Lãnh Doanh Nghiệp</h4>
+                <p style="color: #64748B; font-size: 0.875rem; margin: 0;">Bảo lãnh dự thầu, thực hiện hợp đồng, tạm ứng, bảo hành chất lượng công trình với thủ tục phát hành điện tử nhanh chóng, được chấp thuận bởi mọi chủ đầu tư lớn.</p>
+              </div>
+
+              <div style="padding: 1.25rem; background: #F8FAFC; border-radius: 12px; border-left: 4px solid #D7B45F;">
+                <h4 style="font-size: 1.0625rem; font-weight: 700; color: #003B73; margin-bottom: 0.25rem;">Giao Dịch Ngoại Hối & Phái Sinh (FX & Derivatives)</h4>
+                <p style="color: #64748B; font-size: 0.875rem; margin: 0;">Tỷ giá mua bán ngoại tệ cạnh tranh hàng đầu thị trường cho các đồng tiền USD, EUR, JPY, GBP, CNY... Kết hợp hợp đồng kỳ hạn (Forward), hoán đổi (Swap) giúp triệt tiêu rủi ro biến động tỷ giá.</p>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <div style="border-radius: 20px; overflow: hidden; box-shadow: 0 16px 36px rgba(0, 30, 61, 0.12);">
+              <img src="assets/images/business_corporate.jpg" alt="Thương mại quốc tế NCB" style="width: 100%; height: auto; display: block;">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION: NGÂN HÀNG SỐ NCB IZIBANKBIZ
+         ========================================================================== -->
+    <section id="izibankbiz" class="section-padding" style="background: linear-gradient(135deg, #001E3D 0%, #003B73 100%); color: #FFF;">
+      <div class="container">
+        <div class="section-header text-center">
+          <div class="section-badge" style="background: rgba(255,255,255,0.15); color: #FFF; border-color: rgba(255,255,255,0.3);">
+            NỀN TẢNG SỐ DOANH NGHIỆP
+          </div>
+          <h2 class="section-title" style="color: #FFF;">NCB iziBankbiz — Quản Trị Tài Chính 4.0</h2>
+          <p class="section-description" style="color: rgba(255,255,255,0.85);">
+            Hệ thống ngân hàng số chuyên biệt cho Kế toán trưởng và Chủ doanh nghiệp: Phê duyệt đa tầng, an toàn và tức thì trên mọi thiết bị.
+          </p>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px;">
+          <div style="background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.15); border-radius: 16px; padding: 28px;">
+            <div style="font-size: 2rem; margin-bottom: 1rem;">👥</div>
+            <h3 style="font-size: 1.25rem; font-weight: 700; color: #FFF; margin-bottom: 0.5rem;">Phân Quyền Linh Hoạt</h3>
+            <p style="color: rgba(255,255,255,0.8); font-size: 0.9375rem; line-height: 1.6;">
+              Mô hình Maker (Lập lệnh) — Checker (Kiểm soát) — Approver (Phê duyệt) đa cấp độ, tùy chỉnh theo hạn mức thẩm quyền của từng vị trí lãnh đạo.
+            </p>
+          </div>
+
+          <div style="background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.15); border-radius: 16px; padding: 28px;">
+            <div style="font-size: 2rem; margin-bottom: 1rem;">📱</div>
+            <h3 style="font-size: 1.25rem; font-weight: 700; color: #FFF; margin-bottom: 0.5rem;">Duyệt Lệnh Trên Mobile</h3>
+            <p style="color: rgba(255,255,255,0.8); font-size: 0.9375rem; line-height: 1.6;">
+              Giám đốc có thể kiểm tra số dư và duyệt các khoản thanh toán, chuyển tiền quốc tế mọi lúc mọi nơi ngay trên ứng dụng điện thoại an toàn.
+            </p>
+          </div>
+
+          <div style="background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.15); border-radius: 16px; padding: 28px;">
+            <div style="font-size: 2rem; margin-bottom: 1rem;">🔐</div>
+            <h3 style="font-size: 1.25rem; font-weight: 700; color: #FFF; margin-bottom: 0.5rem;">Smart OTP Nâng Cao</h3>
+            <p style="color: rgba(255,255,255,0.8); font-size: 0.9375rem; line-height: 1.6;">
+              Phương thức xác thực sinh trắc học và mã hóa khóa công khai chuẩn quốc tế, bảo vệ an toàn cho các giao dịch quy mô hàng trăm tỷ VNĐ.
+            </p>
+          </div>
+
+          <div style="background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.15); border-radius: 16px; padding: 28px;">
+            <div style="font-size: 2rem; margin-bottom: 1rem;">⚡</div>
+            <h3 style="font-size: 1.25rem; font-weight: 700; color: #FFF; margin-bottom: 0.5rem;">Kết Nối ERP Doanh Nghiệp</h3>
+            <p style="color: rgba(255,255,255,0.8); font-size: 0.9375rem; line-height: 1.6;">
+              Cung cấp cổng Open API kết nối trực tiếp với phần mềm kế toán MISA, Bravo, SAP giúp tự động hóa hoàn toàn luồng ghi sổ kế toán.
+            </p>
+          </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 2.5rem;">
+          <a href="dang-nhap.html" class="btn" style="background: #E31837; color: #FFF; font-weight: 700; padding: 12px 32px; border-radius: 8px;">
+            Đăng nhập NCB iziBankbiz ngay
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION: ƯU ĐÃI SME
+         ========================================================================== -->
+    <section id="uu-dai" class="section-padding">
+      <div class="container">
+        <div class="section-header text-center">
+          <div class="section-badge">GÓI ĐẶC QUYỀN DOANH NGHIỆP</div>
+          <h2 class="section-title">Gói Giải Pháp Ưu Đãi SME Start-Up & Tăng Tốc</h2>
+          <p class="section-description">
+            Tiết kiệm tới hàng trăm triệu đồng chi phí giao dịch thường niên cho doanh nghiệp.
+          </p>
+        </div>
+
+        <div class="table-wrapper">
+          <table class="rate-table">
+            <thead>
+              <tr>
+                <th>Hạng mục dịch vụ</th>
+                <th style="text-align: center;">Mức phí thông thường</th>
+                <th style="text-align: center; color: #003B73;">Gói Khởi sự (SME Start)</th>
+                <th style="text-align: center; color: #E31837;">Gói Thịnh vượng (SME Pro)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Mở tài khoản số đẹp theo MST</strong></td>
+                <td style="text-align: center;">Từ 2.000.000 VNĐ</td>
+                <td style="text-align: center; font-weight: 700; color: #003B73;">Miễn phí 100%</td>
+                <td style="text-align: center; font-weight: 700; color: #E31837;">Miễn phí 100%</td>
+              </tr>
+              <tr>
+                <td><strong>Chuyển tiền trực tuyến qua iziBankbiz</strong></td>
+                <td style="text-align: center;">0.02% giá trị món</td>
+                <td style="text-align: center; font-weight: 700; color: #003B73;">Miễn phí 100% (6 tháng)</td>
+                <td style="text-align: center; font-weight: 700; color: #E31837;">Miễn phí trọn đời</td>
+              </tr>
+              <tr>
+                <td><strong>Phí chi lương tự động (Payroll)</strong></td>
+                <td style="text-align: center;">5.000 VNĐ/nhân sự</td>
+                <td style="text-align: center; font-weight: 700; color: #003B73;">Miễn phí</td>
+                <td style="text-align: center; font-weight: 700; color: #E31837;">Miễn phí + Tặng thẻ tín dụng DN</td>
+              </tr>
+              <tr>
+                <td><strong>Phát hành bảo lãnh trực tuyến</strong></td>
+                <td style="text-align: center;">Từ 1.2%/năm</td>
+                <td style="text-align: center;">Giảm 30% phí</td>
+                <td style="text-align: center; font-weight: 700; color: #E31837;">Giảm 50% phí chỉ từ 0.6%/năm</td>
+              </tr>
+              <tr>
+                <td><strong>Tài trợ vốn lưu động lãi suất ưu đãi</strong></td>
+                <td style="text-align: center;">Theo biểu lãi suất</td>
+                <td style="text-align: center;">Từ 6.5%/năm</td>
+                <td style="text-align: center; font-weight: 700; color: #E31837;">Chỉ từ 5.99%/năm</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION: FORM ĐĂNG KÝ DOANH NGHIỆP
+         ========================================================================== -->
+    <section id="dang-ky" class="section-padding" style="background-color: #F8FAFC;">
+      <div class="container" style="max-width: 860px;">
+        <div class="form-card" style="border-top: 5px solid #003B73;">
+          <div class="text-center" style="margin-bottom: 2rem;">
+            <div class="section-badge">LIÊN HỆ CHUYÊN VIÊN TƯ VẤN DN</div>
+            <h2 style="font-size: 1.875rem; font-weight: 800; color: #003B73; margin-top: 0.5rem;">
+              Đăng Ký Tư Vấn Doanh Nghiệp
+            </h2>
+            <p style="color: #718096; margin-top: 0.5rem;">
+              Chuyên viên khách hàng doanh nghiệp NCB sẽ liên hệ tư vấn giải pháp tối ưu cho quý công ty trong vòng 2 giờ làm việc.
+            </p>
+          </div>
+
+          <form class="consultation-form">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+              <div>
+                <label for="companyName" style="display: block; font-weight: 600; font-size: 0.875rem; margin-bottom: 6px; color: #2D3748;">Tên doanh nghiệp *</label>
+                <input type="text" id="companyName" required placeholder="Công ty TNHH / Cổ phần ABC" style="width: 100%; padding: 12px 16px; border: 1px solid #CBD5E0; border-radius: 8px; font-size: 0.9375rem;">
+              </div>
+
+              <div>
+                <label for="taxId" style="display: block; font-weight: 600; font-size: 0.875rem; margin-bottom: 6px; color: #2D3748;">Mã số thuế doanh nghiệp *</label>
+                <input type="text" id="taxId" required placeholder="0101234567" style="width: 100%; padding: 12px 16px; border: 1px solid #CBD5E0; border-radius: 8px; font-size: 0.9375rem;">
+              </div>
+            </div>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 1rem;">
+              <div>
+                <label for="repName" style="display: block; font-weight: 600; font-size: 0.875rem; margin-bottom: 6px; color: #2D3748;">Người đại diện liên hệ *</label>
+                <input type="text" id="repName" required placeholder="Họ và tên người liên hệ" style="width: 100%; padding: 12px 16px; border: 1px solid #CBD5E0; border-radius: 8px; font-size: 0.9375rem;">
+              </div>
+
+              <div>
+                <label for="repPhone" style="display: block; font-weight: 600; font-size: 0.875rem; margin-bottom: 6px; color: #2D3748;">Số điện thoại di động *</label>
+                <input type="tel" id="repPhone" required placeholder="090 999 8888" style="width: 100%; padding: 12px 16px; border: 1px solid #CBD5E0; border-radius: 8px; font-size: 0.9375rem;">
+              </div>
+            </div>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 1rem;">
+              <div>
+                <label for="repEmail" style="display: block; font-weight: 600; font-size: 0.875rem; margin-bottom: 6px; color: #2D3748;">Email doanh nghiệp</label>
+                <input type="email" id="repEmail" placeholder="ketoan@congty.com" style="width: 100%; padding: 12px 16px; border: 1px solid #CBD5E0; border-radius: 8px; font-size: 0.9375rem;">
+              </div>
+
+              <div>
+                <label for="serviceNeed" style="display: block; font-weight: 600; font-size: 0.875rem; margin-bottom: 6px; color: #2D3748;">Giải pháp quan tâm</label>
+                <select id="serviceNeed" style="width: 100%; padding: 12px 16px; border: 1px solid #CBD5E0; border-radius: 8px; font-size: 0.9375rem; background: #FFF;">
+                  <option value="account">Mở tài khoản số đẹp & Gói chi lương</option>
+                  <option value="credit">Vay vốn lưu động & Dự án đầu tư</option>
+                  <option value="trade">Tài trợ thương mại & Thư bảo lãnh, L/C</option>
+                  <option value="izibankbiz">Đăng ký ngân hàng số NCB iziBankbiz</option>
+                  <option value="sungroup">Tài trợ chuỗi cung ứng Sun Group</option>
+                </select>
+              </div>
+            </div>
+
+            <div style="margin-top: 1.5rem; text-align: center;">
+              <button type="submit" class="btn" style="background: #003B73; color: #FFF; font-weight: 700; font-size: 1rem; padding: 14px 40px; border-radius: 8px;">
+                GỬI YÊU CẦU TƯ VẤN DOANH NGHIỆP
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION: FAQ
+         ========================================================================== -->
+    <section id="faq" class="section-padding">
+      <div class="container" style="max-width: 860px;">
+        <div class="section-header text-center">
+          <div class="section-badge">HỎI ĐÁP DOANH NGHIỆP</div>
+          <h2 class="section-title">Câu Hỏi Thường Gặp Về Dịch Vụ Doanh Nghiệp</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-question">
+              Hồ sơ mở tài khoản doanh nghiệp tại NCB cần những giấy tờ gì?
+              <span class="faq-chevron">▼</span>
+            </button>
+            <div class="faq-answer">
+              <p>Hồ sơ bao gồm: Giấy chứng nhận đăng ký doanh nghiệp, Quyết định bổ nhiệm Người đại diện pháp luật & Kế toán trưởng, Căn cước công dân của Người đại diện và Kế toán trưởng, kèm Mẫu dấu doanh nghiệp (nếu có). NCB hỗ trợ cử cán bộ thu nhận hồ sơ tận trụ sở của quý công ty.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              Thời gian cấp hạn mức vay vốn bổ sung vốn lưu động mất bao lâu?
+              <span class="faq-chevron">▼</span>
+            </button>
+            <div class="faq-answer">
+              <p>Sau khi nhận đầy đủ hồ sơ tài chính và phương án kinh doanh, NCB cam kết thông báo kết quả phê duyệt nguyên tắc trong vòng 48 giờ làm việc và giải ngân theo tiến độ hợp đồng.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              Nền tảng NCB iziBankbiz có hỗ trợ duyệt lệnh trên điện thoại thông minh không?
+              <span class="faq-chevron">▼</span>
+            </button>
+            <div class="faq-answer">
+              <p>Có. Ứng dụng NCB iziBankbiz Mobile hỗ trợ đầy đủ các tính năng cho Người phê duyệt (Approver): duyệt lệnh chuyển tiền theo lô, duyệt lệnh bảo lãnh và thanh toán quốc tế với chữ ký số sinh trắc học chuẩn an toàn cao nhất.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==========================================================================
+       FOOTER SECTION
+       ========================================================================== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">NCB</div>
+          <p class="footer-desc">
+            Ngân hàng TMCP Quốc Dân — Đối tác tài chính tin cậy, đồng hành cùng doanh nghiệp phát triển bền vững và hội nhập quốc tế.
+          </p>
+          <div class="footer-contact">
+            <div>Hotline Doanh nghiệp: <strong>1800 6166 (Nhánh 2)</strong></div>
+            <div>Email: <strong>corporate@ncb-bank.vn</strong></div>
+            <div>Hội sở chính: 28C - 28D Bà Triệu, Hàng Bài, Hoàn Kiếm, Hà Nội</div>
+          </div>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Về NCB</div>
+          <ul class="footer-links-list">
+            <li><a href="ve-ncb.html" class="footer-link">Giới thiệu ngân hàng</a></li>
+            <li><a href="ve-ncb.html#tam-nhin" class="footer-link">Tầm nhìn & Sứ mệnh</a></li>
+            <li><a href="ve-ncb.html#lanh-dao" class="footer-link">Ban lãnh đạo</a></li>
+            <li><a href="ve-ncb.html#giai-thuong" class="footer-link">Giải thưởng</a></li>
+            <li><a href="mang-luoi.html" class="footer-link">Mạng lưới & ATM</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Khách hàng Cá nhân</div>
+          <ul class="footer-links-list">
+            <li><a href="tai-khoan.html" class="footer-link">Tài khoản & tiền gửi</a></li>
+            <li><a href="the.html" class="footer-link">Thẻ tín dụng</a></li>
+            <li><a href="vay-von.html" class="footer-link">Vay cá nhân</a></li>
+            <li><a href="ngan-hang-so.html" class="footer-link">Ngân hàng số</a></li>
+            <li><a href="tai-khoan.html#bieu-phi" class="footer-link">Biểu phí & biểu mẫu</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Khách hàng Doanh nghiệp</div>
+          <ul class="footer-links-list">
+            <li><a href="doanh-nghiep.html#tai-khoan" class="footer-link">Giải pháp tài khoản</a></li>
+            <li><a href="doanh-nghiep.html#tin-dung" class="footer-link">Tín dụng doanh nghiệp</a></li>
+            <li><a href="doanh-nghiep.html#thuong-mai" class="footer-link">Thanh toán quốc tế & L/C</a></li>
+            <li><a href="doanh-nghiep.html#izibankbiz" class="footer-link">Dịch vụ iziBankbiz</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Tải ứng dụng & Kết nối</div>
+          <ul class="footer-links-list">
+            <li class="footer-link" style="font-weight: 600;">NCB iziBankbiz Mobile</li>
+            <li><a href="dang-nhap.html" class="footer-link">Cổng đăng nhập trực tuyến</a></li>
+            <li><a href="tin-tuc.html" class="footer-link">Tin tức doanh nghiệp</a></li>
+            <li><a href="ve-ncb.html#lien-he" class="footer-link">Hỗ trợ khách hàng DN</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom-bar">
+        <div>© NCB — Ngân hàng TMCP Quốc Dân. Bảo lưu mọi quyền.</div>
+        <div class="footer-legal-links">
+          <a href="ve-ncb.html#dieu-khoan">Điều khoản sử dụng</a>
+          <span>·</span>
+          <a href="ve-ncb.html#bao-mat">Bảo mật</a>
+          <span>·</span>
+          <a href="mang-luoi.html">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Support Action -->
+  <button class="floating-support-btn" aria-label="Hỗ trợ trực tuyến 24/7" title="Hỗ trợ trực tuyến 24/7" onclick="window.location.href='ve-ncb.html#lien-he'">
+    💬
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

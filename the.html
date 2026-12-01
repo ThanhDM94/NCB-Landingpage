@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thẻ Tín Dụng & Thẻ Ghi Nợ — Ngân hàng TMCP Quốc Dân NCB</title>
+  <meta name="description" content="Khám phá bộ sưu tập thẻ tín dụng quốc tế NCB Visa Sun Signature, Sun Paradise Land, Visa Tự Hào và Priority Infinite. Miễn lãi 45 ngày, hoàn phí ngoại tệ chỉ 1,1%.">
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22 font-weight=%22bold%22 fill=%22%23003B73%22>N</text></svg>">
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       1. HEADER SECTION
+       ========================================================================== -->
+  <header class="header-wrapper" role="banner">
+    <div class="header-topbar">
+      <div class="container">
+        <nav class="segment-tabs" aria-label="Phân khúc khách hàng">
+          <a href="index.html" class="segment-tab active">Cá nhân</a>
+          <a href="doanh-nghiep.html" class="segment-tab">Doanh nghiệp</a>
+          <a href="priority.html" class="segment-tab">Khách hàng Ưu tiên</a>
+        </nav>
+        <nav class="utility-links" aria-label="Tiện ích liên kết">
+          <a href="ve-ncb.html">Về NCB</a>
+          <a href="tin-tuc.html">Tin tức</a>
+          <a href="mang-luoi.html">Mạng lưới</a>
+          <a href="#ngon-ngu" style="font-weight: 600;">VN | EN</a>
+        </nav>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="main-nav">
+        <a href="index.html" class="nav-logo" aria-label="Trang chủ NCB">
+          <span>NCB</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Menu điều hướng chính">
+          <a href="tai-khoan.html" class="nav-link">Tài khoản</a>
+          <a href="the.html" class="nav-link active">Thẻ</a>
+          <a href="tiet-kiem.html" class="nav-link">Tiết kiệm</a>
+          <a href="vay-von.html" class="nav-link">Vay vốn</a>
+          <a href="ngan-hang-so.html" class="nav-link">Ngân hàng số</a>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="dang-nhap.html" class="btn login-btn">
+            Đăng nhập
+          </a>
+          <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Mở menu di động" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer" role="navigation" aria-label="Menu di động">
+      <a href="tai-khoan.html" class="nav-link">Tài khoản</a>
+      <a href="the.html" class="nav-link active">Thẻ tín dụng</a>
+      <a href="tiet-kiem.html" class="nav-link">Tiết kiệm</a>
+      <a href="vay-von.html" class="nav-link">Vay vốn</a>
+      <a href="ngan-hang-so.html" class="nav-link">Ngân hàng số</a>
+      <a href="priority.html" class="nav-link" style="color: var(--color-gold-400);">NCB Priority</a>
+      <div style="margin-top: 16px; display: flex; flex-direction: column; gap: 12px;">
+        <a href="dang-nhap.html" class="btn btn-primary" style="width: 100%;">Đăng nhập Internet Banking</a>
+        <a href="#dang-ky-mo-the" class="btn btn-secondary" style="width: 100%;">Mở thẻ ngay</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==========================================================================
+         PAGE HERO BANNER & BREADCRUMBS
+         ========================================================================== -->
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero-grid">
+          <div class="page-hero-content">
+            <nav class="breadcrumb-nav" aria-label="Đường dẫn trang">
+              <ol class="breadcrumb-list">
+                <li class="breadcrumb-item"><a href="index.html">Trang chủ</a></li>
+                <li class="breadcrumb-separator">/</li>
+                <li class="breadcrumb-item"><a href="index.html">Khách hàng Cá nhân</a></li>
+                <li class="breadcrumb-separator">/</li>
+                <li class="breadcrumb-item active" aria-current="page">Thẻ tín dụng & ghi nợ</li>
+              </ol>
+            </nav>
+
+            <div class="badge badge-gold animate-float">
+              ✨ ĐẶC QUYỀN HỆ SINH THÁI SUN GROUP
+            </div>
+
+            <h1 class="page-hero-title">
+              Bộ sưu tập Thẻ NCB Visa — <span class="shimmer-text">Mở lối trải nghiệm thượng lưu</span>
+            </h1>
+
+            <p class="page-hero-desc">
+              Phí chuyển đổi ngoại tệ chỉ 1,1% — thấp nhất thị trường, 45 ngày miễn lãi tối đa. Thỏa sức tận hưởng ưu đãi ẩm thực, giải trí và nghỉ dưỡng 5 sao tại hệ thống Sun World & Sun Hospitality toàn quốc.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#dang-ky-mo-the" class="btn btn-primary">Mở thẻ ngay</a>
+              <a href="#so-sanh-the" class="btn btn-secondary">So sánh các dòng thẻ</a>
+            </div>
+          </div>
+
+          <div class="page-hero-image-wrap">
+            <img src="assets/images/hero_lifestyle.jpg" alt="Đặc quyền nghỉ dưỡng sang trọng cùng thẻ NCB Visa" class="page-hero-img">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Subpage Navigation Tabs -->
+    <nav class="subpage-nav-bar" aria-label="Điều hướng nhanh trang thẻ">
+      <div class="container">
+        <div class="subpage-tabs">
+          <a href="#cac-dong-the" class="subpage-tab-link active">Các dòng thẻ nổi bật</a>
+          <a href="#so-sanh-the" class="subpage-tab-link">So sánh đặc quyền</a>
+          <a href="#dac-quyen-sun-group" class="subpage-tab-link">Hệ sinh thái Sun Group</a>
+          <a href="#quy-trinh-mo-the" class="subpage-tab-link">Quy trình mở thẻ</a>
+          <a href="#dang-ky-mo-the" class="subpage-tab-link">Đăng ký online</a>
+          <a href="#cau-hoi-thuong-gap" class="subpage-tab-link">Hỏi đáp FAQ</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ==========================================================================
+         SECTION 1: CÁC DÒNG THẺ NỔI BẬT
+         ========================================================================== -->
+    <section class="section" id="cac-dong-the">
+      <div class="container">
+        <div class="scroll-reveal" style="text-align: center; max-width: 720px; margin: 0 auto 48px auto;">
+          <div class="badge badge-accent" style="margin-bottom: 12px;">BỘ SƯU TẬP 2026</div>
+          <h2 class="section-title">Khám phá các dòng thẻ tín dụng NCB Visa</h2>
+          <p style="color: var(--color-gray-600); font-size: 1rem;">Được thiết kế tinh xảo, đáp ứng trọn vẹn phong cách sống từ chi tiêu thường nhật đến du lịch thượng lưu.</p>
+        </div>
+
+        <!-- Featured Card 1: NCB Visa Sun Signature -->
+        <div class="featured-card-banner scroll-reveal stagger-1" style="margin-bottom: 40px;">
+          <div class="featured-banner-grid">
+            <div class="featured-info">
+              <div class="badge badge-gold">FLAGSHIP CARD • HOÀN PHÍ 1,1%</div>
+              <h3 class="featured-title" style="color: var(--color-white);">NCB Visa Sun Signature</h3>
+              <p style="color: #E2E8F0; font-size: 0.9375rem; line-height: 1.6;">
+                Dòng thẻ tín dụng cao cấp nhất dành cho người yêu thích du lịch và ẩm thực. Mở ra cánh cửa trải nghiệm hệ sinh thái nghỉ dưỡng đẳng cấp bậc nhất của Sun Group.
+              </p>
+              <ul class="benefits-list">
+                <li class="benefits-item"><span class="check-dot"></span> Phí chuyển đổi ngoại tệ 1,1% — cạnh tranh nhất ngành ngân hàng</li>
+                <li class="benefits-item"><span class="check-dot"></span> Tối đa 45 ngày miễn lãi suất chi tiêu</li>
+                <li class="benefits-item"><span class="check-dot"></span> Giảm tới 20% tại chuỗi resort, khách sạn Sun Hospitality và vé Sun World</li>
+                <li class="benefits-item"><span class="check-dot"></span> Tặng gói bảo hiểm du lịch toàn cầu trị giá tới 12 tỷ đồng</li>
+              </ul>
+              <div style="display: flex; gap: 16px; align-items: center; margin-top: 12px;">
+                <a href="#dang-ky-mo-the" class="btn btn-primary">Đăng ký mở thẻ</a>
+                <a href="#so-sanh-the" style="color: var(--color-white); font-weight: 600; font-size: 0.9375rem;">Chi tiết điều kiện →</a>
+              </div>
+            </div>
+
+            <!-- Card Visual Mockup -->
+            <div style="display: flex; justify-content: center; align-items: center;">
+              <div class="credit-card-mockup" style="max-width: 380px;">
+                <div class="card-top">
+                  <div class="card-logo">NCB</div>
+                  <div class="card-chip"></div>
+                </div>
+                <div>
+                  <div class="card-type">VISA SUN SIGNATURE</div>
+                  <div class="card-number">••••  ••••  ••••  8888</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3 Supporting Cards Grid -->
+        <div class="supporting-cards-grid scroll-reveal stagger-2">
+          <!-- Card 2: Paradise Land -->
+          <article class="product-card">
+            <div class="product-card-visual">
+              <img src="assets/images/card_paradise.jpg" alt="NCB Visa Sun Paradise Land" class="product-card-img" loading="lazy">
+              <div class="product-card-photo-overlay">
+                <span class="product-card-badge-tag">Biển đảo & Du lịch</span>
+                <div class="mini-card" style="width: 140px; height: 86px; padding: 10px;">
+                  <div style="font-weight: 800; font-size: 0.875rem;">NCB</div>
+                  <div style="font-size: 0.5625rem; font-weight: 600; letter-spacing: 0.08em;">PARADISE LAND</div>
+                </div>
+              </div>
+            </div>
+            <div class="product-card-body">
+              <h4 class="product-card-name">NCB Visa Sun Paradise Land</h4>
+              <p class="product-card-desc">Thẻ đồng thương hiệu độc quyền tại Hòn Thơm & Phú Quốc. Tích lũy dặm bay, miễn phí vé cáp treo vượt biển và hoàn tiền vui chơi giải trí.</p>
+              <ul class="priority-card-perks" style="border: none; padding-top: 0; margin-top: auto;">
+                <li class="priority-card-perk-item"><span class="priority-gold-dot"></span> Miễn phí phí thường niên năm đầu</li>
+                <li class="priority-card-perk-item"><span class="priority-gold-dot"></span> Hạn mức cấp sẵn tới 500 triệu đồng</li>
+              </ul>
+              <a href="#dang-ky-mo-the" class="btn btn-navy" style="width: 100%; margin-top: 16px;">Mở thẻ Paradise</a>
+            </div>
+          </article>
+
+          <!-- Card 3: Visa Tự Hào -->
+          <article class="product-card">
+            <div class="product-card-visual">
+              <img src="assets/images/card_tuhao.jpg" alt="NCB Visa Tự Hào" class="product-card-img" loading="lazy">
+              <div class="product-card-photo-overlay">
+                <span class="product-card-badge-tag">Chi tiêu & Hoàn tiền</span>
+                <div class="mini-card" style="width: 140px; height: 86px; padding: 10px; background: linear-gradient(135deg, #A81229 0%, #E31837 100%);">
+                  <div style="font-weight: 800; font-size: 0.875rem;">NCB</div>
+                  <div style="font-size: 0.5625rem; font-weight: 600; letter-spacing: 0.08em;">VISA TỰ HÀO</div>
+                </div>
+              </div>
+            </div>
+            <div class="product-card-body">
+              <h4 class="product-card-name">NCB Visa Tự Hào</h4>
+              <p class="product-card-desc">Hoàn tiền 10% không giới hạn cho mọi giao dịch chi tiêu thiết yếu tại siêu thị, ẩm thực, mua sắm trực tuyến và giải trí cuối tuần.</p>
+              <ul class="priority-card-perks" style="border: none; padding-top: 0; margin-top: auto;">
+                <li class="priority-card-perk-item"><span class="priority-gold-dot"></span> Hoàn tới 6 triệu đồng/năm</li>
+                <li class="priority-card-perk-item"><span class="priority-gold-dot"></span> Trả góp 0% lãi suất tại hơn 100 đối tác</li>
+              </ul>
+              <a href="#dang-ky-mo-the" class="btn btn-navy" style="width: 100%; margin-top: 16px;">Mở thẻ Tự Hào</a>
+            </div>
+          </article>
+
+          <!-- Card 4: Priority Infinite -->
+          <article class="product-card">
+            <div class="product-card-visual">
+              <img src="assets/images/card_priority_infinite.jpg" alt="NCB Visa Priority Infinite" class="product-card-img" loading="lazy">
+              <div class="product-card-photo-overlay">
+                <span class="product-card-badge-tag" style="background: var(--color-gold-400); color: #000;">Thượng lưu VIP</span>
+                <div class="mini-card mini-card-gold" style="width: 140px; height: 86px; padding: 10px;">
+                  <div style="font-weight: 800; font-size: 0.875rem; color: var(--color-gold-400);">NCB</div>
+                  <div style="font-size: 0.5625rem; font-weight: 600; letter-spacing: 0.08em; color: var(--color-gold-400);">PRIORITY INFINITE</div>
+                </div>
+              </div>
+            </div>
+            <div class="product-card-body">
+              <h4 class="product-card-name">NCB Visa Priority Infinite</h4>
+              <p class="product-card-desc">Thẻ đen kim loại danh giá dành riêng cho hội viên NCB Priority. Không giới hạn phòng chờ sân bay toàn cầu, quản gia tài chính và đặc quyền sân golf.</p>
+              <ul class="priority-card-perks" style="border: none; padding-top: 0; margin-top: auto;">
+                <li class="priority-card-perk-item"><span class="priority-gold-dot"></span> Hạn mức tín dụng không giới hạn</li>
+                <li class="priority-card-perk-item"><span class="priority-gold-dot"></span> Miễn phí lượt chơi golf quốc tế</li>
+              </ul>
+              <a href="priority.html" class="btn btn-navy" style="width: 100%; margin-top: 16px;">Đặc quyền Priority</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 2: BẢNG SO SÁNH QUYỀN LỢI CÁC DÒNG THẺ
+         ========================================================================== -->
+    <section class="section" id="so-sanh-the" style="background-color: var(--color-gray-50);">
+      <div class="container">
+        <div class="scroll-reveal" style="text-align: center; max-width: 720px; margin: 0 auto 32px auto;">
+          <h2 class="section-title">So sánh tính năng & biểu phí các dòng thẻ</h2>
+          <p style="color: var(--color-gray-600); font-size: 1rem;">Lựa chọn chiếc thẻ phù hợp nhất với thói quen chi tiêu và mục tiêu tài chính của bạn.</p>
+        </div>
+
+        <div class="table-wrapper scroll-reveal stagger-1">
+          <table class="rate-table" aria-label="Bảng so sánh tính năng các dòng thẻ tín dụng NCB">
+            <thead>
+              <tr>
+                <th>Tiêu chí so sánh</th>
+                <th>NCB Visa Tự Hào</th>
+                <th>Sun Paradise Land</th>
+                <th>NCB Visa Sun Signature</th>
+                <th>Priority Infinite</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Hạn mức tín dụng</strong></td>
+                <td>Từ 10 - 100 triệu</td>
+                <td>Từ 50 - 500 triệu</td>
+                <td>Từ 100 triệu - 2 tỷ</td>
+                <td><span class="rate-highlight">Lên đến 10 tỷ (Không giới hạn)</span></td>
+              </tr>
+              <tr>
+                <td><strong>Thời gian miễn lãi</strong></td>
+                <td>Tối đa 45 ngày</td>
+                <td>Tối đa 45 ngày</td>
+                <td><span class="rate-highlight">Tối đa 45 ngày</span></td>
+                <td>Tối đa 55 ngày</td>
+              </tr>
+              <tr>
+                <td><strong>Phí chuyển đổi ngoại tệ</strong></td>
+                <td>2.0%</td>
+                <td>1.5%</td>
+                <td><span class="rate-highlight">1.1% (Thấp nhất)</span></td>
+                <td>1.0%</td>
+              </tr>
+              <tr>
+                <td><strong>Chương trình hoàn tiền</strong></td>
+                <td>Hoàn tới 10% chi tiêu</td>
+                <td>Hoàn dặm bay & vé cáp treo</td>
+                <td>Hoàn 5% vé Sun World</td>
+                <td>Quản lý tài sản chuyên biệt</td>
+              </tr>
+              <tr>
+                <td><strong>Phòng chờ sân bay VIP</strong></td>
+                <td>Không áp dụng</td>
+                <td>2 lượt / năm</td>
+                <td>4 lượt / năm</td>
+                <td><span class="rate-highlight">Không giới hạn toàn cầu</span></td>
+              </tr>
+              <tr>
+                <td><strong>Điều kiện thu nhập</strong></td>
+                <td>Từ 6 triệu / tháng</td>
+                <td>Từ 12 triệu / tháng</td>
+                <td>Từ 25 triệu / tháng</td>
+                <td>Hội viên NCB Priority</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 3: QUY TRÌNH MỞ THẺ TÍN DỤNG (3 BƯỚC ONLINE)
+         ========================================================================== -->
+    <section class="section" id="quy-trinh-mo-the">
+      <div class="container">
+        <div class="scroll-reveal" style="text-align: center; max-width: 720px; margin: 0 auto 40px auto;">
+          <div class="badge" style="background: var(--color-brand-light); color: var(--color-brand-primary); margin-bottom: 12px;">ĐĂNG KÝ TRỰC TUYẾN</div>
+          <h2 class="section-title">Quy trình mở thẻ tín dụng NCB trong 3 bước</h2>
+          <p style="color: var(--color-gray-600); font-size: 1rem;">Thủ tục thẩm định hồ sơ phê duyệt tự động nhanh chóng, nhận thẻ tận nhà.</p>
+        </div>
+
+        <div class="steps-grid scroll-reveal stagger-1">
+          <div class="step-card">
+            <div class="step-number">01</div>
+            <h3 class="step-title">Điền thông tin trực tuyến</h3>
+            <p class="step-desc">Hoàn tất biểu mẫu đăng ký mở thẻ trên website hoặc ứng dụng NCB iziMobile chỉ trong 3 phút.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-number">02</div>
+            <h3 class="step-title">Phê duyệt hạn mức tức thì</h3>
+            <p class="step-desc">Hệ thống chấm điểm tín dụng tự động kiểm tra và thông báo hạn mức thẻ khả dụng tới bạn.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-number">03</div>
+            <h3 class="step-title">Phát hành thẻ ảo & Thẻ vật lý</h3>
+            <p class="step-desc">Kích hoạt thẻ ảo thanh toán online ngay lập tức; thẻ vật lý được giao tận tay bạn miễn phí sau 3-5 ngày làm việc.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-number">04</div>
+            <h3 class="step-title">Chi tiêu & Nhận hoàn tiền</h3>
+            <p class="step-desc">Kích hoạt chi tiêu đầu tiên để nhận voucher nghỉ dưỡng Sun Group và tích điểm đổi quà không giới hạn.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 4: FORM ĐĂNG KÝ MỞ THẺ ONLINE
+         ========================================================================== -->
+    <section class="section" id="dang-ky-mo-the" style="background-color: var(--color-gray-50);">
+      <div class="container">
+        <div class="form-card scroll-reveal" style="max-width: 800px; margin: 0 auto;">
+          <div style="text-align: center; margin-bottom: 28px;">
+            <div class="badge badge-accent" style="margin-bottom: 10px;">ĐĂNG KÝ NHANH</div>
+            <h2 style="font-size: 1.875rem; font-weight: 800; color: var(--color-gray-900);">Đăng ký mở thẻ tín dụng NCB Visa</h2>
+            <p style="color: var(--color-gray-600); font-size: 0.9375rem; margin-top: 6px;">Chuyên viên thẻ NCB sẽ liên hệ hỗ trợ bạn thẩm định hồ sơ và giao thẻ tận nơi.</p>
+          </div>
+
+          <form class="consultation-form">
+            <div class="form-grid form-grid-2">
+              <div class="form-group">
+                <label class="form-label" for="cardFullName">Họ và tên Quý khách *</label>
+                <input type="text" class="form-input" id="cardFullName" placeholder="Nguyễn Văn A" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="cardPhone">Số điện thoại di động *</label>
+                <input type="tel" class="form-input" id="cardPhone" placeholder="0912 345 678" required>
+              </div>
+            </div>
+
+            <div class="form-grid form-grid-2" style="margin-top: 16px;">
+              <div class="form-group">
+                <label class="form-label" for="cardChoice">Dòng thẻ muốn đăng ký *</label>
+                <select class="branch-select" id="cardChoice">
+                  <option value="sun-signature">NCB Visa Sun Signature (Hoàn phí ngoại tệ 1.1%)</option>
+                  <option value="paradise-land">NCB Visa Sun Paradise Land (Du lịch & Nghỉ dưỡng)</option>
+                  <option value="tu-hao">NCB Visa Tự Hào (Hoàn tiền chi tiêu 10%)</option>
+                  <option value="priority-infinite">NCB Visa Priority Infinite (Hạng thượng lưu)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="cardIncome">Mức thu nhập hàng tháng</label>
+                <select class="branch-select" id="cardIncome">
+                  <option value="sub-10">Dưới 10 triệu VNĐ</option>
+                  <option value="10-20">Từ 10 - 20 triệu VNĐ</option>
+                  <option value="20-50">Từ 20 - 50 triệu VNĐ</option>
+                  <option value="above-50">Trên 50 triệu VNĐ</option>
+                </select>
+              </div>
+            </div>
+
+            <div style="margin-top: 24px;">
+              <button type="submit" class="btn btn-primary" style="width: 100%; padding: 14px;">Gửi thông tin đăng ký mở thẻ</button>
+              <div class="form-feedback" style="display: none; margin-top: 12px; font-weight: 600; text-align: center;"></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 5: CÂU HỎI THƯỜNG GẶP FAQ
+         ========================================================================== -->
+    <section class="section" id="cau-hoi-thuong-gap">
+      <div class="container" style="max-width: 860px;">
+        <div class="scroll-reveal" style="text-align: center; margin-bottom: 32px;">
+          <h2 class="section-title">Câu hỏi thường gặp về Thẻ tín dụng NCB</h2>
+        </div>
+
+        <div class="faq-list scroll-reveal stagger-1">
+          <div class="faq-item active">
+            <button class="faq-question">
+              <span>Điều kiện để được phát hành thẻ tín dụng NCB là gì?</span>
+              <span class="faq-icon">▾</span>
+            </button>
+            <div class="faq-answer">
+              Quý khách là công dân Việt Nam từ đủ 18 tuổi trở lên, có thu nhập ổn định từ lương chuyển khoản hoặc sở hữu sổ tiết kiệm / hợp đồng tiền gửi tại NCB hoặc khách hàng sở hữu bất động sản Sun Group.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Chính sách miễn lãi 45 ngày được tính như thế nào?</span>
+              <span class="faq-icon">▾</span>
+            </button>
+            <div class="faq-answer">
+              Thời gian miễn lãi tối đa 45 ngày bao gồm chu kỳ sao kê 30 ngày cộng thêm 15 ngày ân hạn thanh toán sau ngày sao kê. Nếu Quý khách thanh toán toàn bộ dư nợ đúng hạn, Quý khách sẽ không phải trả bất kỳ khoản lãi nào.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Làm thế nào để nhận ưu đãi tại hệ thống Sun World và Sun Hospitality?</span>
+              <span class="faq-icon">▾</span>
+            </button>
+            <div class="faq-answer">
+              Quý khách chỉ cần sử dụng thẻ tín dụng NCB Visa Sun Signature hoặc Sun Paradise Land để thanh toán trực tiếp tại quầy vé, nhà hàng, khách sạn hoặc đặt dịch vụ qua cổng thanh toán liên kết Sun World để được giảm giá trực tiếp đến 20%.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================================================
+       FOOTER SECTION
+       ========================================================================== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-nav-grid">
+        <div>
+          <div class="footer-col-title">Về NCB</div>
+          <ul class="footer-links-list">
+            <li class="footer-link">Ngân hàng TMCP Quốc Dân</li>
+            <li class="footer-link" style="color: var(--color-gray-400);">Hotline 24/7</li>
+            <li class="hotline-highlight">1800 6166</li>
+            <li><a href="ve-ncb.html" class="footer-link">Về chúng tôi</a></li>
+            <li><a href="mang-luoi.html" class="footer-link">Mạng lưới & ATM</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Khách hàng Cá nhân</div>
+          <ul class="footer-links-list">
+            <li><a href="tai-khoan.html" class="footer-link">Tài khoản & tiền gửi</a></li>
+            <li><a href="the.html" class="footer-link">Thẻ tín dụng</a></li>
+            <li><a href="vay-von.html" class="footer-link">Vay cá nhân</a></li>
+            <li><a href="ngan-hang-so.html" class="footer-link">Ngân hàng số</a></li>
+            <li><a href="tai-khoan.html#bieu-phi" class="footer-link">Biểu phí & biểu mẫu</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Khách hàng Doanh nghiệp</div>
+          <ul class="footer-links-list">
+            <li><a href="doanh-nghiep.html#tai-khoan" class="footer-link">Giải pháp tài khoản</a></li>
+            <li><a href="doanh-nghiep.html#tin-dung" class="footer-link">Tín dụng doanh nghiệp</a></li>
+            <li><a href="doanh-nghiep.html#thanh-toan-qt" class="footer-link">Thanh toán quốc tế</a></li>
+            <li><a href="doanh-nghiep.html#izibankbiz" class="footer-link">Dịch vụ ngân hàng số</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Tải ứng dụng & Kết nối</div>
+          <ul class="footer-links-list">
+            <li class="footer-link" style="font-weight: 600;">NCB iziMobile</li>
+            <li><a href="ngan-hang-so.html" class="footer-link">App Store ↗</a></li>
+            <li><a href="ngan-hang-so.html" class="footer-link">Google Play ↗</a></li>
+            <li><a href="tin-tuc.html" class="footer-link">Tin tức & Sự kiện</a></li>
+            <li><a href="ve-ncb.html#lien-he" class="footer-link">Hỗ trợ trực tuyến</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom-bar">
+        <div>© NCB — Ngân hàng TMCP Quốc Dân. Bảo lưu mọi quyền.</div>
+        <div class="footer-legal-links">
+          <a href="ve-ncb.html#dieu-khoan">Điều khoản sử dụng</a>
+          <span>·</span>
+          <a href="ve-ncb.html#bao-mat">Bảo mật</a>
+          <span>·</span>
+          <a href="mang-luoi.html">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="floating-support-btn" aria-label="Hỗ trợ trực tuyến 24/7" title="Hỗ trợ trực tuyến 24/7" onclick="window.location.href='ve-ncb.html#lien-he'">
+    💬
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,1044 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NCB — Ngân hàng TMCP Quốc Dân | Tận Hưởng Đặc Quyền Tinh Hoa</title>
+  <meta name="description" content="Khám phá hệ sinh thái tài chính và đặc quyền nghỉ dưỡng Sun Group đẳng cấp cùng NCB Visa Sun Signature. Lãi suất ưu đãi, ngân hàng số NCB iziMobile tiện lợi.">
+
+  <!-- Favicon placeholder -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22 font-weight=%22bold%22 fill=%22%23003B73%22>N</text></svg>">
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       1. HEADER SECTION (Sticky Header, Segment Tabs, Main Navigation, Drawer)
+       ========================================================================== -->
+  <header class="header-wrapper" role="banner">
+    <!-- Top Utility & Customer Segment Bar (Desktop) -->
+    <div class="header-topbar">
+      <div class="container">
+        <!-- Phân khúc khách hàng -->
+        <nav class="segment-tabs" aria-label="Phân khúc khách hàng">
+          <a href="index.html" class="segment-tab active">Cá nhân</a>
+          <a href="doanh-nghiep.html" class="segment-tab">Doanh nghiệp</a>
+          <a href="priority.html" class="segment-tab">Khách hàng Ưu tiên</a>
+        </nav>
+        <!-- Tiện ích phụ -->
+        <nav class="utility-links" aria-label="Tiện ích liên kết">
+          <a href="ve-ncb.html">Về NCB</a>
+          <a href="ve-ncb.html">Nhà đầu tư</a>
+          <a href="tin-tuc.html">Tuyển dụng</a>
+          <a href="mang-luoi.html">Mạng lưới</a>
+          <a href="#ngon-ngu" style="font-weight: 600;">VN | EN</a>
+        </nav>
+      </div>
+    </div>
+
+    <!-- Main Navigation Bar -->
+    <div class="container">
+      <div class="main-nav">
+        <!-- Logo thương hiệu NCB -->
+        <a href="index.html" class="nav-logo" aria-label="Trang chủ NCB">
+          <span>NCB</span>
+        </a>
+
+        <!-- Danh mục sản phẩm chính (Desktop/Tablet) -->
+        <nav class="nav-links" aria-label="Menu điều hướng chính">
+          <a href="tai-khoan.html" class="nav-link">Tài khoản</a>
+          <a href="the.html" class="nav-link active">Thẻ</a>
+          <a href="tiet-kiem.html" class="nav-link">Tiết kiệm</a>
+          <a href="vay-von.html" class="nav-link">Vay vốn</a>
+          <a href="ngan-hang-so.html" class="nav-link">Ngân hàng số</a>
+        </nav>
+
+        <!-- Hành động: Tìm kiếm & Đăng nhập -->
+        <div class="nav-actions">
+          <button class="search-toggle-btn" aria-label="Tìm kiếm dịch vụ">
+            🔍
+          </button>
+          <a href="dang-nhap.html" class="btn login-btn">
+            Đăng nhập
+          </a>
+          <!-- Nút Hamburger Menu (Mobile) -->
+          <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Mở menu di động" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" role="navigation" aria-label="Menu di động">
+      <a href="tai-khoan.html" class="nav-link">Tài khoản</a>
+      <a href="the.html" class="nav-link">Thẻ tín dụng</a>
+      <a href="tiet-kiem.html" class="nav-link">Tiết kiệm</a>
+      <a href="vay-von.html" class="nav-link">Vay vốn</a>
+      <a href="ngan-hang-so.html" class="nav-link">Ngân hàng số</a>
+      <a href="priority.html" class="nav-link" style="color: var(--color-gold-400);">NCB Priority</a>
+      <div style="margin-top: 16px; display: flex; flex-direction: column; gap: 12px;">
+        <a href="dang-nhap.html" class="btn btn-primary" style="width: 100%;">Đăng nhập Internet Banking</a>
+        <a href="tai-khoan.html" class="btn btn-secondary" style="width: 100%;">Mở tài khoản eKYC</a>
+      </div>
+    </div>
+  </header>
+
+
+  <main>
+    <!-- ==========================================================================
+         2. HERO SECTION — 4-BANNER SCROLL SEQUENCE (400VH) & SCREEN-VIEW HEIGHT
+         - 4 Banner sự kiện nổi bật: Sun Signature, Tiết kiệm An Phát, Chuyển tiền QT, Tri ân đối tác
+         - Cuộn chuột đổi banner tuần tự (01 -> 02 -> 03 -> 04), cuộn hết mới chuyển sang Section tiếp theo
+         - Đã bỏ hình ảnh thẻ ở giữa Hero theo đúng yêu cầu
+         - Quick Services: Căn giữa tuyệt đối 100%, ghim ở chân trang, tự động biến mất khi cuộn qua
+         ========================================================================== -->
+    <section class="hero-scroll-container" id="hero">
+      <div class="hero-sticky-viewport">
+        <!-- 4 Banner Slides Backgrounds with Full-Bleed 100vw -->
+        <div class="hero-slides-wrapper">
+          <!-- Slide 01: Thẻ Visa Sun Signature & Sun Group -->
+          <div class="hero-slide active" data-slide="0">
+            <img src="assets/images/imgi_111_1920x597_banner_Sun signature saving.jpg" alt="NCB Visa Sun Signature & Hệ sinh thái Sun Group" class="hero-bg-image" loading="eager">
+            <div class="hero-bg-overlay"></div>
+          </div>
+          <!-- Slide 02: Tiết kiệm An Phát -->
+          <div class="hero-slide" data-slide="1">
+            <img src="assets/images/imgi_100_Banner_Tiet kiem sieu dac quyen_update 338.jpg" alt="Tiết kiệm Siêu đặc quyền NCB" class="hero-bg-image" loading="lazy">
+            <div class="hero-bg-overlay"></div>
+          </div>
+          <!-- Slide 03: Chuyển tiền quốc tế -->
+          <div class="hero-slide" data-slide="2">
+            <img src="assets/images/imgi_105_CTQT-BANNER-WEB-UPDATE.jpg" alt="Dịch vụ Chuyển tiền quốc tế an toàn" class="hero-bg-image" loading="lazy">
+            <div class="hero-bg-overlay"></div>
+          </div>
+          <!-- Slide 04: Tri ân Đối tác & Vinh danh -->
+          <div class="hero-slide" data-slide="3">
+            <img src="assets/images/imgi_110_Vinhdanh-2027_Banner-web.jpg" alt="Vinh danh đối tác & Tri ân khách hàng thân thiết" class="hero-bg-image" loading="lazy">
+            <div class="hero-bg-overlay"></div>
+          </div>
+        </div>
+
+        <!-- Quầng sáng tương tác Mouse Tracking -->
+        <div class="hero-spotlight"></div>
+
+        <!-- Lớp nội dung Hero nổi bật (Không có thẻ ở giữa) -->
+        <div class="hero-container container">
+          <div class="hero-content-deck">
+            <!-- Nội dung Sự kiện 01 -->
+            <div class="hero-banner-content active" data-content="0">
+              <div class="badge badge-glass animate-float">
+                <span class="live-pulse-dot"></span> SỰ KIỆN 01 • HỆ SINH THÁI SUN GROUP
+              </div>
+              <h1 class="hero-title">
+                Tận hưởng đặc quyền tinh hoa cùng <span class="shimmer-text">NCB Visa Sun Signature</span>
+              </h1>
+              <p class="hero-desc">
+                Phí chuyển đổi ngoại tệ chỉ 1,1% • 45 ngày miễn lãi tối đa • Trải nghiệm ẩm thực thượng lưu và nghỉ dưỡng đẳng cấp tại các điểm đến Sun World trên toàn quốc.
+              </p>
+              <div class="hero-actions">
+                <a href="tai-khoan.html#dang-ky" class="btn btn-primary">Mở thẻ ngay</a>
+                <a href="the.html" class="btn btn-secondary">Khám phá đặc quyền</a>
+              </div>
+            </div>
+
+            <!-- Nội dung Sự kiện 02 -->
+            <div class="hero-banner-content" data-content="1">
+              <div class="badge badge-glass animate-float">
+                <span class="live-pulse-dot"></span> SỰ KIỆN 02 • TIẾT KIỆM SIÊU ĐẶC QUYỀN
+              </div>
+              <h1 class="hero-title">
+                Tiết kiệm An Phát — <span class="shimmer-text">Sinh lời siêu đặc quyền</span> tới 6.5%/năm
+              </h1>
+              <p class="hero-desc">
+                Tối đa hóa hiệu quả tích lũy với mức sinh lời vượt trội, kỳ hạn đa dạng, bảo toàn nguồn vốn an toàn vững vàng cùng các tiện ích quản lý sổ tiết kiệm online 24/7.
+              </p>
+              <div class="hero-actions">
+                <a href="vay-von.html#cong-cu-tinh" class="btn btn-primary">Tính lãi tiết kiệm</a>
+                <a href="tiet-kiem.html#bang-lai-suat" class="btn btn-secondary">Xem biểu lãi suất</a>
+              </div>
+            </div>
+
+            <!-- Nội dung Sự kiện 03 -->
+            <div class="hero-banner-content" data-content="2">
+              <div class="badge badge-glass animate-float">
+                <span class="live-pulse-dot"></span> SỰ KIỆN 03 • KẾT NỐI TOÀN CẦU
+              </div>
+              <h1 class="hero-title">
+                Chuyển tiền quốc tế siêu tốc — <span class="shimmer-text">Ưu đãi phí giao dịch 0đ</span>
+              </h1>
+              <p class="hero-desc">
+                Kết nối trực tiếp hệ thống Swift và mạng lưới ngân hàng toàn cầu. Hồ sơ thủ tục minh bạch, giải ngân tức thì cho mục đích du học, định cư và thanh toán quốc tế.
+              </p>
+              <div class="hero-actions">
+                <a href="ngan-hang-so.html" class="btn btn-primary">Chuyển tiền ngay</a>
+                <a href="doanh-nghiep.html#thuong-mai" class="btn btn-secondary">Tra cứu tỷ giá ngoại tệ</a>
+              </div>
+            </div>
+
+            <!-- Nội dung Sự kiện 04 -->
+            <div class="hero-banner-content" data-content="3">
+              <div class="badge badge-glass animate-float">
+                <span class="live-pulse-dot"></span> SỰ KIỆN 04 • TRI ÂN ĐỐI TÁC
+              </div>
+              <h1 class="hero-title">
+                Vinh danh Vị thế Đối tác — <span class="shimmer-text">Tri ân Khách hàng Đồng hành</span>
+              </h1>
+              <p class="hero-desc">
+                Khẳng định vị thế thương hiệu với giải thưởng ngân hàng uy tín hàng đầu Châu Á. Hàng triệu phần quà tri ân và chương trình ưu đãi đặc quyền suốt năm 2026.
+              </p>
+              <div class="hero-actions">
+                <a href="tin-tuc.html" class="btn btn-primary">Xem chi tiết sự kiện</a>
+                <a href="tin-tuc.html#khuyen-mai" class="btn btn-secondary">Khám phá khuyến mại</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Chỉ báo bước sự kiện (Desktop Stepper) -->
+          <div class="hero-scroll-stepper" aria-label="Danh sách sự kiện nổi bật">
+            <div class="stepper-items">
+              <button class="step-btn active" data-step="0"><span class="step-num">01</span><span class="step-label">Thẻ Sun Signature</span></button>
+              <button class="step-btn" data-step="1"><span class="step-num">02</span><span class="step-label">Tiết kiệm An Phát</span></button>
+              <button class="step-btn" data-step="2"><span class="step-num">03</span><span class="step-label">Chuyển tiền Quốc tế</span></button>
+              <button class="step-btn" data-step="3"><span class="step-num">04</span><span class="step-label">Tri ân Đối tác</span></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Service Dock — Ghim cách lề dưới 48px, Căn giữa chuẩn xác 100%, tự động ẩn khi cuộn qua Hero -->
+        <div class="floating-services-dock glass-effect" id="quickServicesDock" role="region" aria-label="Tra cứu dịch vụ nhanh">
+          <div class="dock-grid">
+            <!-- 1. Lãi suất -->
+            <button class="dock-item active" data-href="tiet-kiem.html#bang-lai-suat" title="Tra cứu Lãi suất tiền gửi và tiết kiệm">
+              <span class="dock-icon-svg">
+                <svg viewBox="0 0 24 24" width="28" height="28" fill="none">
+                  <path d="M3 20h18" stroke="#003B73" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M4 16l6-6 4 4 6-7" stroke="#003B73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M16 7h4v4" stroke="#E31837" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  <circle cx="20" cy="7" r="2.5" fill="#E31837"/>
+                </svg>
+              </span>
+              <span class="dock-label">Lãi suất</span>
+            </button>
+
+            <!-- 2. Tỷ giá -->
+            <button class="dock-item" data-href="doanh-nghiep.html#thuong-mai" title="Tra cứu Tỷ giá ngoại tệ hôm nay">
+              <span class="dock-icon-svg">
+                <svg viewBox="0 0 24 24" width="28" height="28" fill="none">
+                  <circle cx="12" cy="12" r="9" stroke="#003B73" stroke-width="2"/>
+                  <path d="M8 9.5h8m-3-3l3 3-3 3" stroke="#003B73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M16 14.5H8m3 3l-3-3 3-3" stroke="#E31837" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+              <span class="dock-label">Tỷ giá</span>
+            </button>
+
+            <!-- 3. Biểu phí -->
+            <button class="dock-item" data-href="tai-khoan.html#bieu-phi" title="Xem Biểu phí dịch vụ ngân hàng">
+              <span class="dock-icon-svg">
+                <svg viewBox="0 0 24 24" width="28" height="28" fill="none">
+                  <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z" stroke="#003B73" stroke-width="2" stroke-linejoin="round"/>
+                  <path d="M14 2v6h6" stroke="#003B73" stroke-width="2" stroke-linejoin="round"/>
+                  <path d="M8 13h5M8 17h8" stroke="#003B73" stroke-width="2" stroke-linecap="round"/>
+                  <circle cx="16" cy="13" r="2" fill="#E31837"/>
+                  <path d="M8 9h3" stroke="#E31837" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+              </span>
+              <span class="dock-label">Biểu phí</span>
+            </button>
+
+            <!-- 4. Ưu đãi -->
+            <button class="dock-item" data-href="tin-tuc.html" title="Khám phá Chương trình ưu đãi và khuyến mại">
+              <span class="dock-icon-svg">
+                <svg viewBox="0 0 24 24" width="28" height="28" fill="none">
+                  <rect x="3" y="8" width="18" height="13" rx="2" stroke="#003B73" stroke-width="2"/>
+                  <path d="M12 8v13" stroke="#003B73" stroke-width="2"/>
+                  <path d="M2 8h20" stroke="#E31837" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M7.5 8a2.5 2.5 0 010-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 010 5" stroke="#E31837" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+              <span class="dock-label">Ưu đãi</span>
+            </button>
+
+            <!-- 5. Mạng lưới -->
+            <button class="dock-item" data-href="mang-luoi.html" title="Tìm Chi nhánh và Điểm đặt ATM NCB">
+              <span class="dock-icon-svg">
+                <svg viewBox="0 0 24 24" width="28" height="28" fill="none">
+                  <path d="M12 21c-4-4.5-8-8.5-8-12a8 8 0 1116 0c0 3.5-4 7.5-8 12z" stroke="#003B73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  <circle cx="12" cy="9" r="3.5" stroke="#E31837" stroke-width="2"/>
+                  <circle cx="12" cy="9" r="1.5" fill="#E31837"/>
+                </svg>
+              </span>
+              <span class="dock-label">Mạng lưới</span>
+            </button>
+
+            <!-- 6. Hỗ trợ -->
+            <button class="dock-item" data-href="ve-ncb.html#lien-he" title="Liên hệ Trung tâm Chăm sóc Khách hàng 24/7">
+              <span class="dock-icon-svg">
+                <svg viewBox="0 0 24 24" width="28" height="28" fill="none">
+                  <path d="M3 13a9 9 0 0118 0v5a2 2 0 01-2 2h-1a2 2 0 01-2-2v-3a2 2 0 012-2h3v-2a7 7 0 00-14 0v2h3a2 2 0 012 2v3a2 2 0 01-2 2H5a2 2 0 01-2-2v-5z" stroke="#003B73" stroke-width="2" stroke-linejoin="round"/>
+                  <path d="M19 16v2a3 3 0 01-3 3h-3" stroke="#E31837" stroke-width="2" stroke-linecap="round"/>
+                  <circle cx="13" cy="21" r="1.5" fill="#E31837"/>
+                </svg>
+              </span>
+              <span class="dock-label">Hỗ trợ</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         PROMOTIONAL CAROUSEL SECTION — BANNER KHUYẾN MẠI TƯƠNG TÁC
+         - Trình chiếu các banner quảng cáo NCB thực tế với animation mượt mà
+         - Hỗ trợ Auto-play, Pause on hover, Điều hướng Mũi tên & Dot Indicators
+         ========================================================================== -->
+    <section class="promo-carousel-section" id="chuong-trinh-khuyen-mai">
+      <div class="container">
+        <div class="carousel-container">
+          <!-- Track chứa các slide banner quảng cáo -->
+          <div class="carousel-track" id="promoCarouselTrack">
+            <!-- Slide 1 -->
+            <div class="carousel-slide">
+              <img src="assets/images/imgi_100_Banner_Tiet kiem sieu dac quyen_update 338.jpg" alt="Tiết kiệm siêu đặc quyền NCB - Ưu đãi lãi suất" loading="lazy">
+            </div>
+            <!-- Slide 2 -->
+            <div class="carousel-slide">
+              <img src="assets/images/imgi_111_1920x597_banner_Sun signature saving.jpg" alt="Sun Signature Saving - Lợi suất vượt trội từ Sun Group" loading="lazy">
+            </div>
+            <!-- Slide 3 -->
+            <div class="carousel-slide">
+              <img src="assets/images/imgi_105_CTQT-BANNER-WEB-UPDATE.jpg" alt="Dịch vụ Chuyển tiền quốc tế nhanh chóng an toàn" loading="lazy">
+            </div>
+            <!-- Slide 4 -->
+            <div class="carousel-slide">
+              <img src="assets/images/imgi_110_Vinhdanh-2027_Banner-web.jpg" alt="Vinh danh đối tác chiến lược NCB" loading="lazy">
+            </div>
+            <!-- Slide 5 -->
+            <div class="carousel-slide">
+              <img src="assets/images/imgi_106_Dich vu nhan so phu dinh ky qua email.png" alt="Dịch vụ nhận sổ phụ định kỳ qua email" loading="lazy">
+            </div>
+          </div>
+
+          <!-- Nút điều hướng trước / sau -->
+          <button class="carousel-arrow carousel-prev" id="promoCarouselPrev" aria-label="Banner trước">‹</button>
+          <button class="carousel-arrow carousel-next" id="promoCarouselNext" aria-label="Banner tiếp theo">›</button>
+
+          <!-- Dấu chấm chỉ báo slide -->
+          <div class="carousel-dots" id="promoCarouselDots"></div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ==========================================================================
+         3. CORE PRODUCTS SECTION (GIẢI PHÁP TÀI CHÍNH DÀNH CHO BẠN)
+         ========================================================================== -->
+    <section class="section products-section" id="san-pham">
+      <div class="container">
+        <!-- Tiêu đề mục -->
+        <div class="scroll-reveal">
+          <h2 class="section-title">Giải pháp tài chính dành cho bạn</h2>
+        </div>
+
+        <!-- Tabs lọc danh mục sản phẩm -->
+        <div class="category-tabs-wrapper scroll-reveal stagger-1">
+          <div class="category-tabs" role="tablist">
+            <button class="category-tab-btn active" role="tab">Thẻ tín dụng</button>
+            <button class="category-tab-btn" role="tab">Tiết kiệm</button>
+            <button class="category-tab-btn" role="tab">Vay cá nhân</button>
+            <button class="category-tab-btn" role="tab">Tài khoản</button>
+            <button class="category-tab-btn" role="tab">Bảo hiểm</button>
+            <button class="category-tab-btn" role="tab">Đầu tư</button>
+          </div>
+        </div>
+
+        <!-- Banner sản phẩm nổi bật (Featured Credit Card Banner) -->
+        <div class="featured-card-banner scroll-reveal stagger-1">
+          <div class="featured-banner-grid">
+            <div class="featured-info">
+              <div class="badge badge-accent">NỔI BẬT NHẤT</div>
+              <h3 class="featured-title">NCB Visa Sun Signature</h3>
+              <ul class="benefits-list">
+                <li class="benefits-item">
+                  <span class="check-dot"></span>
+                  Phí chuyển đổi ngoại tệ chỉ 1,1% — thấp nhất thị trường
+                </li>
+                <li class="benefits-item">
+                  <span class="check-dot"></span>
+                  Tận hưởng 45 ngày miễn lãi tối đa
+                </li>
+                <li class="benefits-item">
+                  <span class="check-dot"></span>
+                  Đặc quyền giảm giá lên đến 20% tại hệ thống Sun World & Sun Hospitality
+                </li>
+              </ul>
+              <div style="display: flex; gap: 16px; align-items: center; margin-top: 8px;">
+                <a href="the.html#dang-ky" class="btn btn-primary">Đăng ký ngay</a>
+                <a href="the.html" style="color: var(--color-white); font-weight: 600; font-size: 0.9375rem;">Chi tiết →</a>
+              </div>
+            </div>
+
+            <!-- Card visual preview -->
+            <div style="display: flex; justify-content: center; align-items: center;">
+              <div class="credit-card-mockup" style="max-width: 380px;">
+                <div class="card-top">
+                  <div class="card-logo">NCB</div>
+                  <div class="card-chip"></div>
+                </div>
+                <div>
+                  <div class="card-type">VISA SUN SIGNATURE</div>
+                  <div class="card-number">••••  ••••  ••••  8888</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Grid 3 cột các thẻ bổ trợ (Supporting Cards Grid có hình ảnh thực tế) -->
+        <div class="supporting-cards-grid scroll-reveal stagger-2">
+          <!-- Card 1: Sun Paradise Land -->
+          <article class="product-card">
+            <div class="product-card-visual">
+              <img src="assets/images/card_paradise.jpg" alt="NCB Visa Sun Paradise Land" class="product-card-img" loading="lazy">
+              <div class="product-card-photo-overlay">
+                <span class="product-card-badge-tag">Du lịch & Nghỉ dưỡng</span>
+                <div class="mini-card" style="width: 140px; height: 86px; padding: 10px;">
+                  <div style="font-weight: 800; font-size: 0.875rem;">NCB</div>
+                  <div style="font-size: 0.5625rem; font-weight: 600; letter-spacing: 0.08em;">PARADISE LAND</div>
+                </div>
+              </div>
+            </div>
+            <div class="product-card-body">
+              <h4 class="product-card-name">NCB Visa Sun Paradise Land</h4>
+              <p class="product-card-desc">Miễn lãi lên đến 45 ngày. Tích lũy dặm bay và ưu đãi vui chơi giải trí bất tận tại Phú Quốc & Hòn Thơm.</p>
+              <a href="the.html" class="product-card-link">Chi tiết →</a>
+            </div>
+          </article>
+
+          <!-- Card 2: Visa Tự Hào -->
+          <article class="product-card">
+            <div class="product-card-visual">
+              <img src="assets/images/card_tuhao.jpg" alt="NCB Visa Tự Hào" class="product-card-img" loading="lazy">
+              <div class="product-card-photo-overlay">
+                <span class="product-card-badge-tag">Ẩm thực & Mua sắm</span>
+                <div class="mini-card" style="width: 140px; height: 86px; padding: 10px; background: linear-gradient(135deg, #A81229 0%, #E31837 100%);">
+                  <div style="font-weight: 800; font-size: 0.875rem;">NCB</div>
+                  <div style="font-size: 0.5625rem; font-weight: 600; letter-spacing: 0.08em;">VISA TỰ HÀO</div>
+                </div>
+              </div>
+            </div>
+            <div class="product-card-body">
+              <h4 class="product-card-name">NCB Visa Tự Hào</h4>
+              <p class="product-card-desc">Hoàn tiền không giới hạn mọi giao dịch chi tiêu ẩm thực, mua sắm tiêu dùng hàng ngày và giải trí gia đình.</p>
+              <a href="the.html" class="product-card-link">Chi tiết →</a>
+            </div>
+          </article>
+
+          <!-- Card 3: Priority Infinite -->
+          <article class="product-card">
+            <div class="product-card-visual">
+              <img src="assets/images/card_priority_infinite.jpg" alt="NCB Visa Priority Infinite" class="product-card-img" loading="lazy">
+              <div class="product-card-photo-overlay">
+                <span class="product-card-badge-tag" style="background: var(--color-gold-400); color: #000;">Thượng lưu VIP</span>
+                <div class="mini-card mini-card-gold" style="width: 140px; height: 86px; padding: 10px;">
+                  <div style="font-weight: 800; font-size: 0.875rem; color: var(--color-gold-400);">NCB</div>
+                  <div style="font-size: 0.5625rem; font-weight: 600; letter-spacing: 0.08em; color: var(--color-gold-400);">PRIORITY INFINITE</div>
+                </div>
+              </div>
+            </div>
+            <div class="product-card-body">
+              <h4 class="product-card-name">NCB Visa Priority Infinite</h4>
+              <p class="product-card-desc">Đặc quyền phòng chờ sân bay quốc tế không giới hạn và dịch vụ quản gia tài chính gia sản chuyên biệt 24/7.</p>
+              <a href="the.html" class="product-card-link">Chi tiết →</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="view-all-center scroll-reveal stagger-2">
+          <a href="the.html" class="btn btn-outline-navy">Xem tất cả Thẻ tín dụng →</a>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ==========================================================================
+         4. FINANCIAL CALCULATOR SECTION (ƯỚC TÍNH KẾ HOẠCH TÀI CHÍNH TƯƠNG TÁC)
+         ========================================================================== -->
+    <section class="section calculator-section" id="tinh-toan-tai-chinh">
+      <div class="container">
+        <div class="scroll-reveal">
+          <h2 class="section-title">Ước tính kế hoạch tài chính của bạn</h2>
+        </div>
+
+        <div class="calculator-panel scroll-reveal stagger-1">
+          <!-- Bảng thông số nhập liệu -->
+          <div class="calculator-inputs">
+            <!-- Chọn chế độ tính -->
+            <div class="calc-mode-toggle" role="group" aria-label="Chế độ tính toán">
+              <button class="calc-mode-btn active" data-mode="savings">Tính lãi tiết kiệm</button>
+              <button class="calc-mode-btn" data-mode="loan">Ước tính khoản vay</button>
+            </div>
+
+            <!-- Slider số tiền gửi -->
+            <div class="slider-group">
+              <div class="slider-label-row">
+                <span class="slider-label">Số tiền gửi:</span>
+                <span class="slider-value-display" id="depositValueDisplay">500.000.000 VNĐ</span>
+              </div>
+              <input type="range" class="range-slider" id="depositAmountSlider" min="10000000" max="5000000000" step="10000000" value="500000000" aria-label="Kéo chọn số tiền gửi">
+              <div class="range-limits-row">
+                <span>10 triệu</span>
+                <span>5 tỷ</span>
+              </div>
+            </div>
+
+            <!-- Slider kỳ hạn gửi -->
+            <div class="slider-group">
+              <div class="slider-label-row">
+                <span class="slider-label">Kỳ hạn gửi:</span>
+                <span class="slider-value-display" id="termValueDisplay">12 tháng</span>
+              </div>
+              <input type="range" class="range-slider" id="depositTermSlider" min="1" max="36" step="1" value="12" aria-label="Kéo chọn kỳ hạn">
+              <div class="range-limits-row">
+                <span>1 tháng</span>
+                <span>36 tháng</span>
+              </div>
+            </div>
+
+            <!-- Lựa chọn gói sản phẩm -->
+            <div style="background: var(--color-gray-100); padding: 14px 16px; border-radius: var(--radius-sm); border: 1px solid var(--color-gray-200); display: flex; justify-content: space-between; align-items: center;">
+              <span style="font-size: 0.9375rem; color: var(--color-gray-700);">Gói sản phẩm: <strong>Tiết kiệm An Phát</strong></span>
+              <span style="color: var(--color-gray-500);">⌄</span>
+            </div>
+
+            <!-- Thẻ cam kết an tâm tích lũy có hình ảnh thực tế -->
+            <div style="display: flex; align-items: center; gap: 14px; margin-top: 14px; padding: 12px 14px; background: rgba(0, 59, 115, 0.05); border-radius: var(--radius-sm); border: 1px solid rgba(0, 59, 115, 0.12);">
+              <img src="assets/images/savings_wealth.jpg" alt="Tích lũy tài sản an nhàn" style="width: 52px; height: 52px; border-radius: 8px; object-fit: cover;" loading="lazy">
+              <div>
+                <div style="font-weight: 700; font-size: 0.875rem; color: var(--color-brand-primary);">Tích lũy thảnh thơi, trọn vẹn tương lai</div>
+                <div style="font-size: 0.75rem; color: var(--color-gray-600);">Bảo hiểm tiền gửi tuyệt đối & sinh lời an toàn cùng NCB</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Thẻ kết quả hiển thị tiền lãi (Live Counter) -->
+          <div class="calculator-result-card">
+            <!-- Minh họa Banking: Tích lũy an toàn & Tăng trưởng sinh lời -->
+            <div class="calculator-illustration-vault" style="margin-bottom: 14px; display: flex; justify-content: center;">
+              <svg viewBox="0 0 160 80" width="160" height="80" fill="none" aria-label="Biểu đồ sinh lời an toàn">
+                <defs>
+                  <linearGradient id="vaultGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#003B73"/>
+                    <stop offset="100%" stop-color="#001F3F"/>
+                  </linearGradient>
+                  <linearGradient id="goldCoinGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#FFE082"/>
+                    <stop offset="100%" stop-color="#D7B45F"/>
+                  </linearGradient>
+                  <linearGradient id="chartLineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#00E5FF"/>
+                    <stop offset="100%" stop-color="#10B981"/>
+                  </linearGradient>
+                </defs>
+                <!-- Vault door base -->
+                <rect x="15" y="15" width="55" height="55" rx="12" fill="url(#vaultGrad)" stroke="#003B73" stroke-width="2"/>
+                <circle cx="42.5" cy="42.5" r="18" fill="none" stroke="url(#goldCoinGrad)" stroke-width="3" stroke-dasharray="6 3"/>
+                <circle cx="42.5" cy="42.5" r="7" fill="url(#goldCoinGrad)"/>
+                <rect x="40.5" y="30" width="4" height="25" rx="2" fill="#FFFFFF"/>
+                <rect x="30" y="40.5" width="25" height="4" rx="2" fill="#FFFFFF"/>
+
+                <!-- Stacks of coins -->
+                <ellipse cx="90" cy="62" rx="14" ry="4.5" fill="url(#goldCoinGrad)" stroke="#B45309" stroke-width="1"/>
+                <ellipse cx="90" cy="56" rx="14" ry="4.5" fill="url(#goldCoinGrad)" stroke="#B45309" stroke-width="1"/>
+                <ellipse cx="90" cy="50" rx="14" ry="4.5" fill="url(#goldCoinGrad)" stroke="#B45309" stroke-width="1"/>
+
+                <ellipse cx="125" cy="62" rx="16" ry="5" fill="url(#goldCoinGrad)" stroke="#B45309" stroke-width="1"/>
+                <ellipse cx="125" cy="55" rx="16" ry="5" fill="url(#goldCoinGrad)" stroke="#B45309" stroke-width="1"/>
+                <ellipse cx="125" cy="48" rx="16" ry="5" fill="url(#goldCoinGrad)" stroke="#B45309" stroke-width="1"/>
+                <ellipse cx="125" cy="41" rx="16" ry="5" fill="url(#goldCoinGrad)" stroke="#B45309" stroke-width="1"/>
+                <ellipse cx="125" cy="34" rx="16" ry="5" fill="url(#goldCoinGrad)" stroke="#B45309" stroke-width="1"/>
+
+                <!-- Ascending growth arrow -->
+                <path d="M75 52 C90 42, 110 32, 142 16" stroke="url(#chartLineGrad)" stroke-width="3.5" stroke-linecap="round"/>
+                <path d="M132 15 h10 v10" stroke="#10B981" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="142" cy="16" r="3" fill="#10B981"/>
+              </svg>
+            </div>
+
+            <div class="result-heading">Tiền lãi dự kiến nhận được</div>
+            <div class="result-number" id="interestResultDisplay">32.500.000 VNĐ</div>
+            <div class="result-rate" id="interestRateDisplay">Lãi suất áp dụng: 6,5%/năm</div>
+            <div class="result-disclaimer">Kết quả mang tính chất tham khảo tại thời điểm hiện tại.</div>
+            <a href="tiet-kiem.html#dang-ky" class="btn btn-primary" style="width: 100%;">
+              Đăng ký tư vấn gói này
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ==========================================================================
+         5. DIGITAL BANKING SECTION (BENTO GRID: APP IZIMOBILE & TÀI KHOẢN SỐ ĐẸP)
+         ========================================================================== -->
+    <section class="section" id="ngan-hang-so-section">
+      <div class="container">
+        <div class="scroll-reveal">
+          <h2 class="section-title">Ngân hàng trong tầm tay bạn</h2>
+        </div>
+
+        <div class="bento-grid scroll-reveal stagger-1">
+          <!-- Bento Ô 1: Giới thiệu ứng dụng NCB iziMobile -->
+          <div class="bento-card-izimobile">
+            <div>
+              <div class="badge badge-glass" style="margin-bottom: 16px;">NGÂN HÀNG SỐ THẾ HỆ MỚI</div>
+              <h3 style="font-size: 1.875rem; font-weight: 700; line-height: 1.25; margin-bottom: 16px;">NCB iziMobile</h3>
+              <p style="color: rgba(255, 255, 255, 0.85); margin-bottom: 24px; font-size: 0.9375rem;">
+                Trải nghiệm giao dịch thông minh, mượt mà với hàng trăm tiện ích tài chính mọi lúc, mọi nơi.
+              </p>
+              <ul class="benefits-list" style="margin-bottom: 28px;">
+                <li class="benefits-item">
+                  <span class="check-dot"></span>
+                  Mở tài khoản eKYC chỉ trong 1 phút
+                </li>
+                <li class="benefits-item">
+                  <span class="check-dot"></span>
+                  Miễn phí chuyển tiền trọn đời
+                </li>
+                <li class="benefits-item">
+                  <span class="check-dot"></span>
+                  Thanh toán hóa đơn & QR Pay siêu tốc
+                </li>
+              </ul>
+              <div style="display: flex; gap: 12px; align-items: center;">
+                <span style="font-size: 2rem;">📲</span>
+                <div>
+                  <div style="font-weight: 600; font-size: 0.875rem;">Tải ngay ứng dụng</div>
+                  <div style="font-size: 0.75rem; color: rgba(255, 255, 255, 0.65);">Khả dụng trên iOS & Android</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Minh họa Banking Độc quyền: iziMobile Smartphone, eKYC Shield & Floating Card -->
+            <div class="banking-illustration-izimobile" style="display: flex; justify-content: center; align-items: center;">
+              <svg viewBox="0 0 320 370" width="100%" max-width="280px" style="max-height: 350px;" fill="none" aria-label="Minh họa ngân hàng số iziMobile và bảo mật eKYC">
+                <defs>
+                  <linearGradient id="phoneBodyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#0F284E"/>
+                    <stop offset="100%" stop-color="#001830"/>
+                  </linearGradient>
+                  <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#E31837"/>
+                    <stop offset="100%" stop-color="#8B0015"/>
+                  </linearGradient>
+                  <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#FFE082"/>
+                    <stop offset="50%" stop-color="#D7B45F"/>
+                    <stop offset="100%" stop-color="#A68326"/>
+                  </linearGradient>
+                  <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#00E5FF"/>
+                    <stop offset="100%" stop-color="#0052CC"/>
+                  </linearGradient>
+                  <filter id="glowFilter" x="-20%" y="-20%" width="140%" height="140%">
+                    <feGaussianBlur stdDeviation="8" result="blur"/>
+                    <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+                  </filter>
+                </defs>
+                <!-- Quầng sáng công nghệ -->
+                <circle cx="160" cy="180" r="110" fill="url(#shieldGrad)" opacity="0.12" filter="url(#glowFilter)"/>
+
+                <!-- Khung Thân Smartphone -->
+                <rect x="55" y="30" width="210" height="310" rx="30" fill="url(#phoneBodyGrad)" stroke="rgba(255,255,255,0.25)" stroke-width="2"/>
+                <!-- Màn hình bên trong -->
+                <rect x="66" y="44" width="188" height="282" rx="20" fill="#F8FAFC"/>
+                
+                <!-- Tai thỏ / Loa & Camera -->
+                <rect x="125" y="37" width="70" height="4" rx="2" fill="rgba(255,255,255,0.3)"/>
+
+                <!-- Thanh Header NCB iziMobile -->
+                <rect x="66" y="44" width="188" height="48" rx="20" fill="#003B73"/>
+                <rect x="66" y="68" width="188" height="24" fill="#003B73"/>
+                <text x="82" y="74" fill="#FFFFFF" font-size="13" font-weight="800" font-family="sans-serif">NCB iziMobile</text>
+                <circle cx="232" cy="70" r="8" fill="rgba(255,255,255,0.2)"/>
+                <path d="M232 66v8m4-4h-8" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round"/>
+
+                <!-- Card Số dư trên app -->
+                <rect x="76" y="102" width="168" height="64" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+                <text x="88" y="122" fill="#64748B" font-size="9" font-family="sans-serif">Số dư khả dụng</text>
+                <text x="88" y="146" fill="#003B73" font-size="16" font-weight="800" font-family="sans-serif">88.888.888 đ</text>
+                <circle cx="226" cy="122" r="4.5" fill="#10B981"/>
+
+                <!-- Phím tắt nhanh trên App -->
+                <rect x="76" y="174" width="78" height="36" rx="8" fill="#F1F5F9"/>
+                <text x="115" y="196" fill="#003B73" font-size="10" font-weight="600" text-anchor="middle" font-family="sans-serif">Chuyển tiền</text>
+                <rect x="166" y="174" width="78" height="36" rx="8" fill="#F1F5F9"/>
+                <text x="205" y="196" fill="#E31837" font-size="10" font-weight="600" text-anchor="middle" font-family="sans-serif">QR Pay</text>
+
+                <!-- Biểu tượng Khiên Bảo mật Sinh trắc học eKYC nổi (Biometric Shield) -->
+                <g class="animate-float" style="transform-origin: 50px 240px;">
+                  <path d="M36 210c0-12 18-20 28-24 10 4 28 12 28 24 0 24-18 42-28 48-10-6-28-24-28-48z" fill="url(#shieldGrad)" stroke="#FFFFFF" stroke-width="2"/>
+                  <path d="M54 226l6 6 14-14" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                  <circle cx="64" cy="226" r="24" stroke="rgba(0,229,255,0.4)" stroke-width="2" stroke-dasharray="4 4"/>
+                </g>
+
+                <!-- Thẻ tín dụng NCB Visa bay lượn (Floating Card) -->
+                <g style="filter: drop-shadow(0 12px 20px rgba(0,0,0,0.35));">
+                  <rect x="150" y="222" width="145" height="90" rx="10" fill="url(#cardGrad)" stroke="rgba(255,255,255,0.4)" stroke-width="1.5" transform="rotate(-6 150 222)"/>
+                  <text x="165" y="248" fill="#FFFFFF" font-size="11" font-weight="bold" font-family="sans-serif" transform="rotate(-6 150 222)">NCB</text>
+                  <rect x="165" y="258" width="22" height="15" rx="3" fill="url(#goldGrad)" transform="rotate(-6 150 222)"/>
+                  <text x="165" y="292" fill="#FFFFFF" font-size="8" font-family="monospace" letter-spacing="1" opacity="0.9" transform="rotate(-6 150 222)">•••• 8888</text>
+                  <!-- Sóng thanh toán không tiếp xúc (Contactless) -->
+                  <path d="M265 240a12 12 0 010 16m-4-13a8 8 0 010 10" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" stroke-linecap="round" transform="rotate(-6 150 222)"/>
+                </g>
+
+                <!-- Đồng tiền vàng may mắn bay lơ lửng -->
+                <g class="animate-float" style="animation-delay: -2s;">
+                  <circle cx="48" cy="130" r="14" fill="url(#goldGrad)" stroke="#FFFFFF" stroke-width="1.5"/>
+                  <text x="48" y="134" fill="#78350F" font-size="11" font-weight="bold" text-anchor="middle">đ</text>
+                </g>
+                <g class="animate-float" style="animation-delay: -1s;">
+                  <circle cx="280" cy="150" r="11" fill="url(#goldGrad)" stroke="#FFFFFF" stroke-width="1.5"/>
+                  <text x="280" y="154" fill="#78350F" font-size="9" font-weight="bold" text-anchor="middle">đ</text>
+                </g>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Bento Ô 2: Chọn tài khoản số đẹp theo ý muốn -->
+          <div class="bento-card-account">
+            <!-- Hình ảnh phong cách sống thanh toán thông minh -->
+            <div style="border-radius: var(--radius-md); overflow: hidden; height: 130px; margin-bottom: 16px;">
+              <img src="assets/images/digital_lifestyle.jpg" alt="Trải nghiệm ngân hàng số NCB iziMobile tiện lợi" style="width: 100%; height: 100%; object-fit: cover;" loading="lazy">
+            </div>
+            <div class="badge" style="background: var(--color-brand-light); color: var(--color-brand-primary);">TÀI KHOẢN SỐ ĐẸP</div>
+            <h3 style="font-size: 1.5rem; font-weight: 700; color: var(--color-gray-900); line-height: 1.3;">
+              Chọn tài khoản số đẹp theo ý muốn
+            </h3>
+            <p style="color: var(--color-gray-600); font-size: 0.9375rem;">
+              Nhập ngày sinh, số điện thoại hoặc dãy số phong thủy may mắn để tạo dấu ấn tài chính riêng biệt.
+            </p>
+
+            <form class="account-search-form" id="accountSearchForm">
+              <input type="text" class="search-input-field" id="accountInputField" placeholder="VD: 1995, 8888, 6868..." aria-label="Nhập dãy số mong muốn">
+              <button type="submit" class="btn btn-navy" style="width: 100%;">Kiểm tra ngay</button>
+              <div id="accountSearchFeedback" style="display: none;"></div>
+            </form>
+            <div style="font-size: 0.8125rem; color: var(--color-gray-400);">Dấu ấn cá nhân, khởi đầu như ý cùng NCB.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ==========================================================================
+         6. PRIORITY BANKING SECTION — ĐẶC QUYỀN XỨNG TẦM VỊ THẾ TINH HOA
+         - Tái thiết kế toàn diện theo Key Visual chuẩn NCB Priority & Hệ sinh thái Sun Group
+         - Thể hiện 4 trụ cột đặc quyền thượng lưu:
+           1. Kiệt tác Nghỉ dưỡng & Ẩm thực 5 sao Sun Group
+           2. Phòng chờ Thương gia & Hàng không VIP toàn cầu
+           3. Quản lý Gia sản Chuyên biệt May đo
+           4. Đặc quyền Sân Golf Quốc tế & Concierge 24/7
+         - Tích hợp hình ảnh thực tế chất lượng cao, màu sắc sang trọng Midnight Navy & Gold
+         ========================================================================== -->
+    <section class="section priority-section" id="khach-hang-uu-tien">
+      <div class="container">
+        <!-- Header Phần Priority sang trọng chuẩn Design System -->
+        <div class="priority-header scroll-reveal">
+          <!-- Huy hiệu Vương miện & Kim cương Hoàng gia NCB Priority -->
+          <div class="priority-crest-art">
+            <svg viewBox="0 0 100 80" width="80" height="64" fill="none" aria-label="Biểu tượng NCB Priority Hoàng gia">
+              <defs>
+                <linearGradient id="vipGoldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#FFF3C4"/>
+                  <stop offset="50%" stop-color="#D7B45F"/>
+                  <stop offset="100%" stop-color="#996515"/>
+                </linearGradient>
+              </defs>
+              <path d="M50 12 L66 32 L50 68 L34 32 Z" fill="url(#vipGoldGrad)" opacity="0.95"/>
+              <path d="M50 12 L34 32 H66 Z" fill="#FFF3C4"/>
+              <path d="M22 28 L34 32 L50 68 L16 38 Z" fill="url(#vipGoldGrad)" opacity="0.8"/>
+              <path d="M78 28 L66 32 L50 68 L84 38 Z" fill="url(#vipGoldGrad)" opacity="0.8"/>
+              <circle cx="50" cy="8" r="3" fill="#FFF3C4"/>
+              <circle cx="22" cy="24" r="2.5" fill="url(#vipGoldGrad)"/>
+              <circle cx="78" cy="24" r="2.5" fill="url(#vipGoldGrad)"/>
+              <path d="M15 50 C12 60 22 70 34 72" stroke="url(#vipGoldGrad)" stroke-width="2" stroke-linecap="round"/>
+              <path d="M85 50 C88 60 78 70 66 72" stroke="url(#vipGoldGrad)" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="badge badge-gold">✨ NCB PRIORITY • HỆ SINH THÁI SUN GROUP</div>
+          <h2 class="section-title">
+            Đặc quyền Xứng tầm <span class="shimmer-text">Vị thế Tinh hoa</span>
+          </h2>
+          <p class="priority-subtitle">
+            Khẳng định đẳng cấp thượng lưu với hệ sinh thái đặc quyền toàn diện từ tài chính cá nhân chuyên biệt, quản gia gia sản độc bản đến chuỗi trải nghiệm nghỉ dưỡng, hàng không và ẩm thực đỉnh cao hàng đầu Việt Nam.
+          </p>
+        </div>
+
+        <!-- Lưới 4 Trụ Cột Đặc Quyền Thượng Lưu (4 Luxury Pillars Grid) -->
+        <div class="priority-pillars-grid scroll-reveal stagger-1">
+          <!-- Trụ cột 1: Kiệt tác Nghỉ dưỡng Sun Group -->
+          <article class="priority-pillar-card">
+            <div class="priority-card-media">
+              <img src="assets/images/priority_resort.jpg" alt="Kiệt tác nghỉ dưỡng Sun Hospitality 5 sao" class="priority-card-img" loading="lazy">
+              <div class="priority-card-media-overlay"></div>
+              <span class="priority-card-badge">SUN HOSPITALITY</span>
+            </div>
+            <div class="priority-card-body">
+              <h3 class="priority-card-title">Nghỉ dưỡng & Ẩm thực 5 Sao</h3>
+              <p class="priority-card-desc">
+                Tận hưởng kỳ nghỉ dưỡng tại InterContinental Danang, JW Marriott Phu Quoc, Capella Hanoi và đặc quyền ẩm thực Michelin.
+              </p>
+              <ul class="priority-card-perks">
+                <li class="priority-card-perk-item">
+                  <span class="priority-gold-dot"></span>
+                  Giảm tới 20% ẩm thực & spa cao cấp
+                </li>
+                <li class="priority-card-perk-item">
+                  <span class="priority-gold-dot"></span>
+                  Lối đi ưu tiên VIP tại Sun World
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Trụ cột 2: Phòng chờ Thương gia & Hàng không -->
+          <article class="priority-pillar-card">
+            <div class="priority-card-media">
+              <img src="assets/images/priority_lounge.jpg" alt="Phòng chờ thương gia sân bay quốc tế" class="priority-card-img" loading="lazy">
+              <div class="priority-card-media-overlay"></div>
+              <span class="priority-card-badge">HÀNG KHÔNG VIP</span>
+            </div>
+            <div class="priority-card-body">
+              <h3 class="priority-card-title">Phòng chờ Thương gia Toàn cầu</h3>
+              <p class="priority-card-desc">
+                Không giới hạn lượt sử dụng phòng chờ hạng thương gia tại hơn 1.200 sân bay quốc tế và quốc nội trên toàn thế giới.
+              </p>
+              <ul class="priority-card-perks">
+                <li class="priority-card-perk-item">
+                  <span class="priority-gold-dot"></span>
+                  Dịch vụ Fast-track đón tiễn ưu tiên
+                </li>
+                <li class="priority-card-perk-item">
+                  <span class="priority-gold-dot"></span>
+                  Bảo hiểm du lịch toàn cầu tới 23 tỷ
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Trụ cột 3: Quản lý Gia sản Chuyên biệt -->
+          <article class="priority-pillar-card">
+            <div class="priority-card-media">
+              <img src="assets/images/priority_lifestyle.jpg" alt="Giám đốc quản lý tài sản chuyên biệt NCB" class="priority-card-img" loading="lazy">
+              <div class="priority-card-media-overlay"></div>
+              <span class="priority-card-badge">PRIVATE WEALTH</span>
+            </div>
+            <div class="priority-card-body">
+              <h3 class="priority-card-title">Quản lý Gia sản Chuyên biệt</h3>
+              <p class="priority-card-desc">
+                Giám đốc Quản lý tài sản (Relationship Manager) cao cấp tận tâm may đo giải pháp bảo toàn và gia tăng tài sản bền vững.
+              </p>
+              <ul class="priority-card-perks">
+                <li class="priority-card-perk-item">
+                  <span class="priority-gold-dot"></span>
+                  Cộng thêm tới 0.5%/năm lãi suất tiết kiệm
+                </li>
+                <li class="priority-card-perk-item">
+                  <span class="priority-gold-dot"></span>
+                  Hạn mức chuyển tiền & thẻ tín dụng tối đa
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Trụ cột 4: Sân Golf Quốc tế & Phong cách sống -->
+          <article class="priority-pillar-card">
+            <div class="priority-card-media">
+              <img src="assets/images/priority_golf.jpg" alt="Đặc quyền chơi golf quốc tế tại Ba Na Hills Golf Club" class="priority-card-img" loading="lazy">
+              <div class="priority-card-media-overlay"></div>
+              <span class="priority-card-badge">ELITE GOLF & CONCIERGE</span>
+            </div>
+            <div class="priority-card-body">
+              <h3 class="priority-card-title">Golf Đẳng cấp & Concierge 24/7</h3>
+              <p class="priority-card-desc">
+                Đặc quyền miễn phí lượt chơi tại hệ thống sân golf vô địch danh giá và dịch vụ quản gia phong cách sống toàn cầu 24/7.
+              </p>
+              <ul class="priority-card-perks">
+                <li class="priority-card-perk-item">
+                  <span class="priority-gold-dot"></span>
+                  Tặng lượt ra sân tại Ba Na Hills Golf
+                </li>
+                <li class="priority-card-perk-item">
+                  <span class="priority-gold-dot"></span>
+                  Hỗ trợ đặt chỗ sự kiện VIP quốc tế
+                </li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <!-- Khung Hành động Khách hàng Ưu tiên (Priority CTA Bar) -->
+        <div class="priority-cta-bar scroll-reveal stagger-2">
+          <div class="priority-cta-info">
+            <div class="priority-cta-title">Khởi đầu hành trình tinh hoa cùng NCB Priority</div>
+            <div class="priority-cta-desc">Đăng ký để nhận tư vấn trực tiếp từ Giám đốc Quản lý tài sản cao cấp của chúng tôi.</div>
+          </div>
+          <div class="priority-cta-actions">
+            <div class="priority-hotline-tag">
+              <span class="live-pulse-dot"></span> Hotline VIP: 1800 6166 (Nhánh 1)
+            </div>
+            <a href="priority.html#dang-ky" class="btn btn-gold">
+              Trở thành Khách hàng Ưu tiên
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ==========================================================================
+         7. NEWS AND PARTNERS SECTION (TIN TỨC, ƯU ĐÃI & ĐỐI TÁC CHIẾN LƯỢC)
+         ========================================================================== -->
+    <section class="section news-section" id="tin-tuc">
+      <div class="container">
+        <!-- Đối tác đồng hành -->
+        <div class="partners-bar scroll-reveal">
+          <div class="partners-label">ĐỒNG HÀNH & GHI NHẬN</div>
+          <div class="partner-logo-item">GBAF Award</div>
+          <div class="partner-logo-item">Visa</div>
+          <div class="partner-logo-item">Sun Group</div>
+          <div class="partner-logo-item">PVI</div>
+        </div>
+
+        <!-- Tiêu đề mục Tin tức -->
+        <div class="news-heading-row scroll-reveal">
+          <h2 class="section-title" style="margin-bottom: 0;">Tin tức & Ưu đãi mới nhất</h2>
+          <a href="tin-tuc.html" style="color: var(--color-brand-primary); font-weight: 600; font-size: 0.9375rem;">Xem tất cả →</a>
+        </div>
+
+        <!-- Grid 3 tin tức nổi bật có hình ảnh -->
+        <div class="news-grid scroll-reveal stagger-1">
+          <!-- Bài viết 1 -->
+          <article class="news-card">
+            <img src="assets/images/news_card.jpg" alt="Ưu đãi ẩm thực thẻ Visa Sun Signature" class="news-img" loading="lazy">
+            <div class="news-body">
+              <div class="news-tag">Ưu đãi thẻ</div>
+              <h3 class="news-title">Khám phá đặc quyền thượng lưu cùng NCB Visa Sun Signature</h3>
+              <div class="news-date">Ngày đăng: 20/11/2024</div>
+            </div>
+          </article>
+
+          <!-- Bài viết 2 -->
+          <article class="news-card">
+            <img src="assets/images/news_mobile.jpg" alt="Trải nghiệm ứng dụng NCB iziMobile" class="news-img" loading="lazy">
+            <div class="news-body">
+              <div class="news-tag">Ngân hàng số</div>
+              <h3 class="news-title">Trải nghiệm giao dịch thuận tiện và an toàn với NCB iziMobile</h3>
+              <div class="news-date">Ngày đăng: 15/11/2024</div>
+            </div>
+          </article>
+
+          <!-- Bài viết 3 -->
+          <article class="news-card">
+            <img src="assets/images/news_finance.jpg" alt="Kế hoạch tài chính doanh nghiệp và cá nhân" class="news-img" loading="lazy">
+            <div class="news-body">
+              <div class="news-tag">Tin NCB</div>
+              <h3 class="news-title">Cập nhật những giải pháp tài chính tối ưu dành riêng cho bạn</h3>
+              <div class="news-date">Ngày đăng: 10/11/2024</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <!-- ==========================================================================
+       8. FOOTER SECTION (THÔNG TIN LIÊN HỆ, PHÁP LÝ & BẢN QUYỀN)
+       ========================================================================== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-nav-grid">
+        <!-- Cột 1: Về NCB -->
+        <div>
+          <div class="footer-col-title">Về NCB</div>
+          <ul class="footer-links-list">
+            <li class="footer-link">Ngân hàng TMCP Quốc Dân</li>
+            <li class="footer-link" style="color: var(--color-gray-400);">Hotline 24/7</li>
+            <li class="hotline-highlight">1800 6166</li>
+            <li><a href="ve-ncb.html" class="footer-link">Về chúng tôi</a></li>
+            <li><a href="mang-luoi.html" class="footer-link">Mạng lưới & ATM</a></li>
+          </ul>
+        </div>
+
+        <!-- Cột 2: Khách hàng cá nhân -->
+        <div>
+          <div class="footer-col-title">Khách hàng Cá nhân</div>
+          <ul class="footer-links-list">
+            <li><a href="tai-khoan.html" class="footer-link">Tài khoản & tiền gửi</a></li>
+            <li><a href="the.html" class="footer-link">Thẻ tín dụng</a></li>
+            <li><a href="vay-von.html" class="footer-link">Vay cá nhân</a></li>
+            <li><a href="ngan-hang-so.html" class="footer-link">Ngân hàng số</a></li>
+            <li><a href="tai-khoan.html#bieu-phi" class="footer-link">Biểu phí & biểu mẫu</a></li>
+          </ul>
+        </div>
+
+        <!-- Cột 3: Khách hàng doanh nghiệp -->
+        <div>
+          <div class="footer-col-title">Khách hàng Doanh nghiệp</div>
+          <ul class="footer-links-list">
+            <li><a href="doanh-nghiep.html#tai-khoan" class="footer-link">Giải pháp tài khoản</a></li>
+            <li><a href="doanh-nghiep.html#tin-dung" class="footer-link">Tín dụng doanh nghiệp</a></li>
+            <li><a href="doanh-nghiep.html#thuong-mai" class="footer-link">Thanh toán quốc tế</a></li>
+            <li><a href="doanh-nghiep.html#izibankbiz" class="footer-link">Dịch vụ ngân hàng số</a></li>
+          </ul>
+        </div>
+
+        <!-- Cột 4: Kết nối ứng dụng -->
+        <div>
+          <div class="footer-col-title">Tải ứng dụng & Kết nối</div>
+          <ul class="footer-links-list">
+            <li class="footer-link" style="font-weight: 600;">NCB iziMobile</li>
+            <li><a href="ngan-hang-so.html" class="footer-link">App Store ↗</a></li>
+            <li><a href="ngan-hang-so.html" class="footer-link">Google Play ↗</a></li>
+            <li><a href="https://facebook.com/NCB.Bank.Vietnam" target="_blank" rel="noopener noreferrer" class="footer-link">Facebook · YouTube</a></li>
+            <li><a href="ve-ncb.html#lien-he" class="footer-link">Hỗ trợ trực tuyến</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Thanh bản quyền & điều khoản pháp lý -->
+      <div class="footer-bottom-bar">
+        <div>© NCB — Ngân hàng TMCP Quốc Dân. Bảo lưu mọi quyền.</div>
+        <div class="footer-legal-links">
+          <a href="ve-ncb.html#tam-nhin">Điều khoản sử dụng</a>
+          <span>·</span>
+          <a href="dang-nhap.html">Bảo mật</a>
+          <span>·</span>
+          <a href="mang-luoi.html">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- Nút hỗ trợ trực tuyến nổi (Floating Support Action) -->
+  <button class="floating-support-btn" aria-label="Hỗ trợ trực tuyến 24/7" title="Hỗ trợ trực tuyến 24/7" onclick="window.location.href='ve-ncb.html#lien-he'">
+    💬
+  </button>
+
+  <!-- Main JavaScript File -->
+  <script src="js/main.js"></script>
+</body>
+</html>

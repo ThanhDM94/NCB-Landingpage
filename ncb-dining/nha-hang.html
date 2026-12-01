@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Danh Sách 50+ Nhà Hàng Tuyển Chọn | NCB Dining</title>
+  <meta name="description" content="Khám phá danh bạ 50+ nhà hàng đối tác đẳng cấp của NCB Dining tại Hà Nội, TP.HCM, Đà Nẵng với ưu đãi giảm 20% hóa đơn.">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header-wrapper">
+    <div class="top-bar">
+      <a href="index.html" class="header-logo">
+        <img src="assets/images/ncb-logo-header.png" alt="NCB Logo">
+      </a>
+      <div class="top-bar-right">
+        <a href="tel:02871058696" class="hotline-link">
+          <img src="assets/icons/phone.svg" alt="Phone" width="16" height="16">
+          <span>HOTLINE ĐẶT BÀN: 028 7105 8696</span>
+        </a>
+        <div class="utility-divider"></div>
+        <button class="lang-switch">VI</button>
+        <button class="mobile-menu-toggle" aria-label="Mở Menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+    <div class="header-divider"></div>
+    <nav class="main-nav">
+      <ul class="nav-links">
+        <li><a href="gioi-thieu.html" class="nav-item"><span class="nav-item-left"><img src="assets/icons/info-circle.svg" alt=""><span>Giới thiệu</span></span><img src="assets/icons/chevron-down.svg" alt="" class="dropdown-chevron"></a></li>
+        <li><a href="quyen-loi.html" class="nav-item"><span class="nav-item-left"><img src="assets/icons/gift-box.svg" alt=""><span>Quyền lợi</span></span><img src="assets/icons/chevron-down.svg" alt="" class="dropdown-chevron"></a></li>
+        <li><a href="nha-hang.html" class="nav-item active"><span class="nav-item-left"><img src="assets/icons/fork.svg" alt=""><span>Nhà hàng</span></span><img src="assets/icons/chevron-down.svg" alt="" class="dropdown-chevron"></a></li>
+        <li><a href="dieu-khoan.html" class="nav-item"><span class="nav-item-left"><img src="assets/icons/document.svg" alt=""><span>Điều khoản</span></span><img src="assets/icons/chevron-down.svg" alt="" class="dropdown-chevron"></a></li>
+        <li><a href="lien-he.html" class="nav-item"><span class="nav-item-left"><img src="assets/icons/phone.svg" alt=""><span>Liên hệ</span></span><img src="assets/icons/chevron-down.svg" alt="" class="dropdown-chevron"></a></li>
+        <li><a href="huong-dan-booking.html" class="nav-item"><span class="nav-item-left"><img src="assets/icons/guide-book.svg" alt=""><span>Hướng dẫn booking</span></span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer-overlay"></div>
+  <aside class="mobile-drawer">
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+      <img src="assets/images/ncb-logo-header.png" alt="NCB Logo" style="height: 32px;">
+      <button class="mobile-drawer-close" style="color: white; font-size: 24px;">&times;</button>
+    </div>
+    <a href="index.html" class="mobile-nav-link">Trang chủ</a>
+    <a href="gioi-thieu.html" class="mobile-nav-link">Giới thiệu</a>
+    <a href="quyen-loi.html" class="mobile-nav-link">Quyền lợi</a>
+    <a href="nha-hang.html" class="mobile-nav-link active">Nhà hàng</a>
+    <a href="dieu-khoan.html" class="mobile-nav-link">Điều khoản</a>
+    <a href="lien-he.html" class="mobile-nav-link">Liên hệ</a>
+    <a href="huong-dan-booking.html" class="mobile-nav-link">Hướng dẫn booking</a>
+  </aside>
+
+  <!-- Subpage Hero -->
+  <section class="subpage-hero">
+    <div class="art-deco-bg">
+      <div class="art-deco-far" style="background-image: url('assets/images/art-deco-bg.png');"></div>
+    </div>
+    <div class="container subpage-hero-content reveal">
+      <div class="breadcrumb">
+        <a href="index.html">Trang chủ</a> <span>/</span> <span>Nhà hàng</span>
+      </div>
+      <h1 class="subpage-title">Bộ Sưu Tập 52+ Nhà Hàng Tuyển Chọn</h1>
+      <p class="subpage-desc">
+        Hội tụ các thương hiệu ẩm thực danh tiếng đạt sao Michelin, khách sạn 5 sao và không gian thưởng vị thượng lưu tại Hà Nội, TP.HCM & Đà Nẵng.
+      </p>
+    </div>
+  </section>
+
+  <!-- Main Directory Section -->
+  <main class="content-section" style="background-color: var(--dining-navy); color: white; padding-top: 60px;">
+    <div class="container">
+      
+      <!-- Filter Bar -->
+      <div class="filter-bar reveal">
+        <div class="cuisine-categories">
+          <button class="filter-btn active" data-filter="all">Tất cả (52)</button>
+          <button class="filter-btn" data-filter="vietnam">Việt Nam</button>
+          <button class="filter-btn" data-filter="japan">Nhật Bản</button>
+          <button class="filter-btn" data-filter="canton">Quảng Đông</button>
+          <button class="filter-btn" data-filter="western">Âu / Steakhouse</button>
+          <button class="filter-btn" data-filter="seafood">Hải sản</button>
+        </div>
+
+        <div class="search-box">
+          <svg class="search-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+          </svg>
+          <input type="text" class="search-input" placeholder="Tìm tên nhà hàng, địa chỉ, món ăn...">
+        </div>
+      </div>
+
+      <!-- Grid các nhà hàng -->
+      <div class="restaurants-grid">
+        <!-- 1. Backstage @ Capella Hanoi -->
+        <article class="restaurant-card reveal delay-1" data-category="vietnam" data-address="11 Lê Phụng Hiểu, Hoàn Kiếm, Hà Nội">
+          <div class="restaurant-thumb">
+            <img src="assets/images/restaurant-capella.png" alt="Backstage @ Capella Hanoi">
+            <span class="discount-tag">Giảm 20%</span>
+          </div>
+          <div class="restaurant-body">
+            <span class="restaurant-location">HÀ NỘI • ẨM THỰC BẮC BỘ</span>
+            <h3 class="restaurant-name">Backstage @ Capella Hanoi</h3>
+            <p class="restaurant-desc">Hương vị Bắc Bộ tinh tế trong không gian đậm cảm hứng nghệ thuật sân khấu opera cổ điển.</p>
+            <a href="#" class="restaurant-link btn-open-modal"><span>Khám phá nhà hàng</span><span class="arrow">→</span></a>
+          </div>
+        </article>
+
+        <!-- 2. Hibana by Koki -->
+        <article class="restaurant-card reveal delay-2" data-category="japan" data-address="Tầng hầm Capella Hanoi, 11 Lê Phụng Hiểu, Hoàn Kiếm, Hà Nội">
+          <div class="restaurant-thumb">
+            <img src="assets/images/step-1.png" alt="Hibana by Koki">
+            <span class="discount-tag">Giảm 20%</span>
+          </div>
+          <div class="restaurant-body">
+            <span class="restaurant-location">HÀ NỘI • TEPPANYAKI 1 SAO MICHELIN</span>
+            <h3 class="restaurant-name">Hibana by Koki</h3>
+            <p class="restaurant-desc">Nghệ thuật Teppanyaki đỉnh cao với bò Wagyu Yaeyama Kyori danh tiếng từ đảo Okinawa.</p>
+            <a href="#" class="restaurant-link btn-open-modal"><span>Khám phá nhà hàng</span><span class="arrow">→</span></a>
+          </div>
+        </article>
+
+        <!-- 3. Gia Restaurant -->
+        <article class="restaurant-card reveal delay-3" data-category="vietnam" data-address="61 Văn Miếu, Đống Đa, Hà Nội">
+          <div class="restaurant-thumb">
+            <img src="assets/images/step-2.png" alt="Gia Restaurant">
+            <span class="discount-tag">Giảm 20%</span>
+          </div>
+          <div class="restaurant-body">
+            <span class="restaurant-location">HÀ NỘI • ĐƯƠNG ĐẠI 1 SAO MICHELIN</span>
+            <h3 class="restaurant-name">Gia Restaurant</h3>
+            <p class="restaurant-desc">Tôn vinh cội nguồn ẩm thực Việt Nam qua hành trình tasting menu theo mùa đầy cảm xúc.</p>
+            <a href="#" class="restaurant-link btn-open-modal"><span>Khám phá nhà hàng</span><span class="arrow">→</span></a>
+          </div>
+        </article>
+
+        <!-- 4. The Monkey Gallery Dining -->
+        <article class="restaurant-card reveal delay-1" data-category="western" data-address="91 Mạc Thị Bưởi, Bến Nghé, Quận 1, TP.HCM">
+          <div class="restaurant-thumb">
+            <img src="assets/images/step-3-bento.png" alt="The Monkey Gallery Dining">
+            <span class="discount-tag">Giảm 20%</span>
+          </div>
+          <div class="restaurant-body">
+            <span class="restaurant-location">TP.HCM • ẨM THỰC ÂU ĐƯƠNG ĐẠI</span>
+            <h3 class="restaurant-name">The Monkey Gallery Dining</h3>
+            <p class="restaurant-desc">Giao thoa nghệ thuật thị giác và ẩm thực Âu sáng tạo với những kỹ thuật chế biến tinh vi nhất.</p>
+            <a href="#" class="restaurant-link btn-open-modal"><span>Khám phá nhà hàng</span><span class="arrow">→</span></a>
+          </div>
+        </article>
+
+        <!-- 5. Tim Ho Wan Lotte Hanoi -->
+        <article class="restaurant-card reveal delay-2" data-category="canton" data-address="Tầng 2 Khách sạn Lotte, 54 Liễu Giai, Ba Đình, Hà Nội">
+          <div class="restaurant-thumb">
+            <img src="assets/images/hero-bg.png" alt="Tim Ho Wan Lotte">
+            <span class="discount-tag">Giảm 20%</span>
+          </div>
+          <div class="restaurant-body">
+            <span class="restaurant-location">HÀ NỘI • DIM SUM QUẢNG ĐÔNG</span>
+            <h3 class="restaurant-name">Tim Ho Wan Lotte Hanoi</h3>
+            <p class="restaurant-desc">Thiên đường dim sum trứ danh Hồng Kông với hương vị nguyên bản và không gian nhìn toàn cảnh thành phố.</p>
+            <a href="#" class="restaurant-link btn-open-modal"><span>Khám phá nhà hàng</span><span class="arrow">→</span></a>
+          </div>
+        </article>
+
+        <!-- 6. Mỹ Hạnh Seafood Đà Nẵng -->
+        <article class="restaurant-card reveal delay-3" data-category="seafood" data-address="Lô 9-10 Hoàng Sa, Sơn Trà, Đà Nẵng">
+          <div class="restaurant-thumb">
+            <img src="assets/images/restaurant-capella.png" alt="Mỹ Hạnh Seafood">
+            <span class="discount-tag">Giảm 20%</span>
+          </div>
+          <div class="restaurant-body">
+            <span class="restaurant-location">ĐÀ NẴNG • HẢI SẢN CAO CẤP VEN BIỂN</span>
+            <h3 class="restaurant-name">Mỹ Hạnh Seafood Đà Nẵng</h3>
+            <p class="restaurant-desc">Hải sản tươi sống cao cấp đánh bắt trong ngày, không gian ngắm trọn vẹn vịnh biển Mỹ Khê lãng mạn.</p>
+            <a href="#" class="restaurant-link btn-open-modal"><span>Khám phá nhà hàng</span><span class="arrow">→</span></a>
+          </div>
+        </article>
+
+        <!-- 7. Tầm Vị Hanoi -->
+        <article class="restaurant-card reveal delay-1" data-category="vietnam" data-address="4B Yên Thế, Văn Miếu, Đống Đa, Hà Nội">
+          <div class="restaurant-thumb">
+            <img src="assets/images/step-1.png" alt="Tầm Vị Hanoi">
+            <span class="discount-tag">Giảm 20%</span>
+          </div>
+          <div class="restaurant-body">
+            <span class="restaurant-location">HÀ NỘI • MÂM CƠM BẮC 1 SAO MICHELIN</span>
+            <h3 class="restaurant-name">Tầm Vị Hanoi</h3>
+            <p class="restaurant-desc">Tái hiện trọn vẹn không khí ấm cúng và phong vị tinh túy của mâm cơm gia đình truyền thống miền Bắc.</p>
+            <a href="#" class="restaurant-link btn-open-modal"><span>Khám phá nhà hàng</span><span class="arrow">→</span></a>
+          </div>
+        </article>
+
+        <!-- 8. Anan Saigon -->
+        <article class="restaurant-card reveal delay-2" data-category="vietnam" data-address="89 Tôn Thất Đạm, Bến Nghé, Quận 1, TP.HCM">
+          <div class="restaurant-thumb">
+            <img src="assets/images/step-2.png" alt="Anan Saigon">
+            <span class="discount-tag">Giảm 20%</span>
+          </div>
+          <div class="restaurant-body">
+            <span class="restaurant-location">TP.HCM • ẨM THỰC VIỆT HIỆN ĐẠI 1 SAO MICHELIN</span>
+            <h3 class="restaurant-name">Anan Saigon</h3>
+            <p class="restaurant-desc">Nơi bếp trưởng Peter Cường Franklin đưa ẩm thực đường phố Việt Nam lên đỉnh cao Fine Dining quốc tế.</p>
+            <a href="#" class="restaurant-link btn-open-modal"><span>Khám phá nhà hàng</span><span class="arrow">→</span></a>
+          </div>
+        </article>
+
+        <!-- 9. Akuna Restaurant -->
+        <article class="restaurant-card reveal delay-3" data-category="western" data-address="Tầng 9 Le Méridien Saigon, 3C Tôn Đức Thắng, Quận 1, TP.HCM">
+          <div class="restaurant-thumb">
+            <img src="assets/images/step-3-bento.png" alt="Akuna Restaurant">
+            <span class="discount-tag">Giảm 20%</span>
+          </div>
+          <div class="restaurant-body">
+            <span class="restaurant-location">TP.HCM • FINE DINING 1 SAO MICHELIN</span>
+            <h3 class="restaurant-name">Akuna Restaurant</h3>
+            <p class="restaurant-desc">Trải nghiệm phong vị ẩm thực duy mỹ độc đáo do bếp trưởng Sam Aisbett kiến tạo ven sông Sài Gòn.</p>
+            <a href="#" class="restaurant-link btn-open-modal"><span>Khám phá nhà hàng</span><span class="arrow">→</span></a>
+          </div>
+        </article>
+      </div>
+
+      <!-- Banner tổng đài hỗ trợ đặt bàn -->
+      <div style="background: rgba(255,255,255,0.06); border: 1px solid var(--dining-gold); border-radius: var(--radius-lg); padding: 36px; margin-top: 60px; text-align: center;" class="reveal">
+        <h3 style="font-family: var(--font-serif); font-size: 26px; color: var(--dining-white); margin-bottom: 12px;">
+          Không Tìm Thấy Nhà Hàng Bạn Yêu Thích?
+        </h3>
+        <p style="color: var(--dining-sand); font-size: 15px; margin-bottom: 24px; max-width: 600px; margin-left: auto; margin-right: auto;">
+          Hotline dịch vụ LinkCare của NCB Dining sẵn sàng tư vấn chọn nhà hàng phù hợp với sở thích, phong cách tiệc và ngân sách của quý khách.
+        </p>
+        <a href="tel:02871058696" class="btn-primary">
+          <span>Gọi Hotline Tư Vấn: 028 7105 8696</span>
+        </a>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo"><img src="assets/images/ncb-logo-white.png" alt="NCB Logo"></a>
+          <p class="footer-brand-desc">Hội tụ tinh hoa ẩm thực tuyển chọn, mang đến trải nghiệm trọn vị và đặc quyền xứng tầm cho bạn.</p>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-col-title">KHÁM PHÁ</h4>
+          <ul class="footer-nav-list">
+            <li><a href="gioi-thieu.html" class="footer-nav-link">Giới thiệu</a></li>
+            <li><a href="quyen-loi.html" class="footer-nav-link">Đặc quyền</a></li>
+            <li><a href="nha-hang.html" class="footer-nav-link">Nhà hàng</a></li>
+            <li><a href="dieu-khoan.html" class="footer-nav-link">Điều khoản</a></li>
+            <li><a href="huong-dan-booking.html" class="footer-nav-link">Hướng dẫn booking</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-col-title">LIÊN HỆ</h4>
+          <div class="footer-contact-list">
+            <p>Hotline: <a href="tel:02871058696" style="color: var(--dining-gold); font-weight: 700;">028 7105 8696</a></p>
+            <p class="small">(06:30–22:30, T2–CN kể cả Lễ Tết)</p>
+            <p>Email: <a href="mailto:NCBdining@linkcare.vn">NCBdining@linkcare.vn</a></p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="linkcare-bar">
+      <div class="container linkcare-inner">
+        <div class="linkcare-text">Chương trình được vận hành bởi <a href="https://linkcaregroup.com" target="_blank">LinkCare Group</a>.</div>
+        <div class="linkcare-logos"><img src="assets/images/partner-1.png" alt=""><img src="assets/images/partner-2.png" alt=""><img src="assets/images/partner-3.png" alt=""></div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal Popup -->
+  <div class="modal-overlay" aria-hidden="true">
+    <div class="modal-dialog">
+      <button class="modal-close" aria-label="Đóng">&times;</button>
+      <img src="assets/images/restaurant-capella.png" alt="" class="modal-image">
+      <div class="modal-content">
+        <span class="modal-tag">ẨM THỰC TUYỂN CHỌN</span>
+        <h3 class="modal-title">Tên Nhà Hàng</h3>
+        <p class="modal-address" style="color: var(--dining-gold); font-size: 14px; margin-bottom: 12px; font-weight: 600;">Địa chỉ nhà hàng</p>
+        <p class="modal-desc">Mô tả chi tiết và phong vị đặc sắc của nhà hàng.</p>
+        <div class="modal-cta-box">
+          <div>
+            <p style="font-size: 12px; color: var(--dining-slate);">Đặc quyền chủ thẻ:</p>
+            <p style="font-weight: 700; color: var(--dining-crimson); font-size: 18px;">Giảm 20% trực tiếp</p>
+          </div>
+          <a href="tel:02871058696" class="btn-primary" style="padding: 12px 24px;"><span>Gọi Đặt Bàn Ngay</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

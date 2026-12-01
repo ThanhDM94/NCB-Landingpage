@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NCB Dining - Tinh Hoa Ẩm Thực, Trọn Vị Đặc Quyền | Ngân hàng Quốc Dân</title>
+  <meta name="description" content="Chương trình ẩm thực thượng lưu NCB Dining hợp tác cùng LinkCare Group - Giảm ngay 20% tại 50+ nhà hàng cao cấp đối tác cho chủ thẻ NCB.">
+  
+  <!-- Google Fonts: Inter & Playfair Display -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ======================================================================
+       HEADER & NAVIGATION (Menu-Top theo Figma Wireframe 71:1087)
+       ====================================================================== -->
+  <header class="header-wrapper">
+    <!-- Top Utility Bar: Logo, Hotline & Ngôn ngữ -->
+    <div class="top-bar">
+      <a href="index.html" class="header-logo" title="NCB National Citizen Bank">
+        <img src="assets/images/ncb-logo-header.png" alt="NCB National Citizen Bank Logo">
+      </a>
+      
+      <div class="top-bar-right">
+        <a href="tel:02871058696" class="hotline-link" title="Gọi tổng đài đặt bàn NCB Dining">
+          <img src="assets/icons/phone.svg" alt="Phone Icon" width="16" height="16">
+          <span>HOTLINE ĐẶT BÀN: 028 7105 8696</span>
+        </a>
+        <div class="utility-divider"></div>
+        <button class="lang-switch" title="Chuyển đổi ngôn ngữ">VI</button>
+        
+        <!-- Nút mở menu trên thiết bị di động -->
+        <button class="mobile-menu-toggle" aria-label="Mở Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+    
+    <div class="header-divider"></div>
+
+    <!-- Main Navigation Bar với đầy đủ biểu tượng như Figma -->
+    <nav class="main-nav">
+      <ul class="nav-links">
+        <li>
+          <a href="gioi-thieu.html" class="nav-item">
+            <span class="nav-item-left">
+              <img src="assets/icons/info-circle.svg" alt="Icon Giới thiệu">
+              <span>Giới thiệu</span>
+            </span>
+            <img src="assets/icons/chevron-down.svg" alt="Chevron" class="dropdown-chevron">
+          </a>
+        </li>
+        <li>
+          <a href="quyen-loi.html" class="nav-item">
+            <span class="nav-item-left">
+              <img src="assets/icons/gift-box.svg" alt="Icon Quyền lợi">
+              <span>Quyền lợi</span>
+            </span>
+            <img src="assets/icons/chevron-down.svg" alt="Chevron" class="dropdown-chevron">
+          </a>
+        </li>
+        <li>
+          <a href="nha-hang.html" class="nav-item">
+            <span class="nav-item-left">
+              <img src="assets/icons/fork.svg" alt="Icon Nhà hàng">
+              <span>Nhà hàng</span>
+            </span>
+            <img src="assets/icons/chevron-down.svg" alt="Chevron" class="dropdown-chevron">
+          </a>
+        </li>
+        <li>
+          <a href="dieu-khoan.html" class="nav-item">
+            <span class="nav-item-left">
+              <img src="assets/icons/document.svg" alt="Icon Điều khoản">
+              <span>Điều khoản</span>
+            </span>
+            <img src="assets/icons/chevron-down.svg" alt="Chevron" class="dropdown-chevron">
+          </a>
+        </li>
+        <li>
+          <a href="lien-he.html" class="nav-item">
+            <span class="nav-item-left">
+              <img src="assets/icons/phone.svg" alt="Icon Liên hệ">
+              <span>Liên hệ</span>
+            </span>
+            <img src="assets/icons/chevron-down.svg" alt="Chevron" class="dropdown-chevron">
+          </a>
+        </li>
+        <li>
+          <a href="huong-dan-booking.html" class="nav-item">
+            <span class="nav-item-left">
+              <img src="assets/icons/guide-book.svg" alt="Icon Hướng dẫn booking">
+              <span>Hướng dẫn booking</span>
+            </span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-drawer-overlay"></div>
+  <aside class="mobile-drawer">
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+      <img src="assets/images/ncb-logo-header.png" alt="NCB Logo" style="height: 32px;">
+      <button class="mobile-drawer-close" style="color: white; font-size: 24px; cursor: pointer;">&times;</button>
+    </div>
+    <a href="index.html" class="mobile-nav-link active">Trang chủ</a>
+    <a href="gioi-thieu.html" class="mobile-nav-link">Giới thiệu</a>
+    <a href="quyen-loi.html" class="mobile-nav-link">Quyền lợi</a>
+    <a href="nha-hang.html" class="mobile-nav-link">Nhà hàng</a>
+    <a href="dieu-khoan.html" class="mobile-nav-link">Điều khoản</a>
+    <a href="lien-he.html" class="mobile-nav-link">Liên hệ</a>
+    <a href="huong-dan-booking.html" class="mobile-nav-link">Hướng dẫn booking</a>
+    <div style="margin-top: auto; padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.15);">
+      <a href="tel:02871058696" style="color: var(--dining-gold); font-weight: 700; display: block; margin-bottom: 8px;">
+        Hotline: 028 7105 8696
+      </a>
+      <span style="color: rgba(255,255,255,0.6); font-size: 13px;">06:30 - 22:30 (T2 - CN)</span>
+    </div>
+  </aside>
+
+  <!-- ======================================================================
+       HERO BANNER SECTION (Figma Node 71:957)
+       ====================================================================== -->
+  <section class="hero-section" id="hero">
+    <div class="hero-bg-container">
+      <img src="assets/images/hero-bg.png" alt="Không gian ẩm thực cao cấp NCB Dining" class="hero-bg-img">
+      <div class="hero-overlay"></div>
+    </div>
+    
+    <div class="hero-content">
+      <div class="hero-text-block reveal">
+        <span class="hero-badge">NCB DINING · ĐẶC QUYỀN CHỦ THẺ</span>
+        <h1 class="hero-title">
+          Tinh hoa ẩm thực<br>
+          <span class="text-shimmer">Trọn vị đặc quyền</span>
+        </h1>
+        <p class="hero-desc">
+          Khám phá hành trình ẩm thực đa sắc tại hệ thống nhà hàng được NCB tuyển chọn, nhận ưu đãi trực tiếp và tận hưởng từng cuộc hẹn thêm phần trọn vẹn.
+        </p>
+        <a href="#nha-hang" class="btn-primary hero-cta-btn">
+          <span>Khám phá nhà hàng</span>
+          <span class="arrow">→</span>
+        </a>
+      </div>
+
+      <!-- Carousel 3 Banners Navigation & Progress Lines -->
+      <div class="carousel-controls reveal delay-2">
+        <div class="slide-selectors">
+          <div class="slide-tab active" data-slide="0">
+            <span class="slide-tab-title">01 Tinh hoa ẩm thực</span>
+            <div class="slide-tab-line">
+              <div class="slide-tab-line-fill"></div>
+            </div>
+          </div>
+          <div class="slide-tab" data-slide="1">
+            <span class="slide-tab-title">02 Nhà hàng tuyển chọn</span>
+            <div class="slide-tab-line">
+              <div class="slide-tab-line-fill"></div>
+            </div>
+          </div>
+          <div class="slide-tab" data-slide="2">
+            <span class="slide-tab-title">03 Trọn vị đặc quyền</span>
+            <div class="slide-tab-line">
+              <div class="slide-tab-line-fill"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-nav-btns">
+          <button class="carousel-btn prev" aria-label="Banner trước">
+            <img src="assets/icons/banner-prev.svg" alt="Previous">
+          </button>
+          <button class="carousel-btn next" aria-label="Banner tiếp theo">
+            <img src="assets/icons/banner-next.svg" alt="Next">
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       SECTION: QUY TRÌNH ĐẶT BÀN & NHẬN ƯU ĐÃI (Figma Node 70:63)
+       ====================================================================== -->
+  <section class="booking-steps-section" id="huong-dan-booking">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">QUY TRÌNH ĐẶT BÀN & NHẬN ƯU ĐÃI</p>
+        <h2 class="section-title">3 Bước Đặt Bàn Qua Hotline Dịch Vụ LinkCare</h2>
+        <p class="section-desc">
+          Quy trình đặt bàn nhanh chóng, tận hưởng trọn vẹn đặc quyền giảm giá tới 20% tại 50+ nhà hàng cao cấp đối tác của NCB. Quý khách vui lòng đặt bàn trước tối thiểu 02 giờ.
+        </p>
+      </div>
+
+      <div class="steps-grid">
+        <!-- Bước 01 -->
+        <article class="step-card reveal delay-1">
+          <div class="step-img-box">
+            <img src="assets/images/step-1.png" alt="Bước 1: Chọn nhà hàng">
+            <span class="step-badge">BƯỚC 01</span>
+          </div>
+          <div class="step-body">
+            <span class="step-subtag">Bước 1: Chọn nhà hàng</span>
+            <h3 class="step-heading">50+ Đối tác nhà hàng của NCB</h3>
+            <p class="step-desc">
+              Check thông tin và lựa chọn nhà hàng yêu thích từ danh sách hơn 50+ đối tác ẩm thực cao cấp trong chương trình NCB Dining.
+            </p>
+          </div>
+        </article>
+
+        <!-- Bước 02 -->
+        <article class="step-card reveal delay-2">
+          <div class="step-img-box">
+            <img src="assets/images/step-2.png" alt="Bước 2: Liên hệ tổng đài">
+            <span class="step-badge">BƯỚC 02</span>
+          </div>
+          <div class="step-body">
+            <span class="step-subtag">Bước 2: LIÊN HỆ TỔNG ĐÀI</span>
+            <h3 class="step-heading">Gọi Hotline NCB Dining LinkCare</h3>
+            <p class="step-desc">
+              Gọi điện đến Tổng đài (Hotline) riêng biệt dành cho chương trình NCB Dining do LinkCare vận hành để đặt bàn và nhận mã Booking.
+            </p>
+          </div>
+        </article>
+
+        <!-- Bước 03 -->
+        <article class="step-card reveal delay-3">
+          <div class="step-img-box">
+            <img src="assets/images/step-3-bento.png" alt="Bước 3: Nhận bàn & ưu đãi">
+            <span class="step-badge">BƯỚC 03</span>
+          </div>
+          <div class="step-body">
+            <span class="step-subtag">Bước 3: NHẬN BÀN & ƯU ĐÃI</span>
+            <h3 class="step-heading">Đến Nhà Hàng & Thanh Toán Thẻ NCB</h3>
+            <p class="step-desc">
+              Di chuyển đến nhà hàng và tiến hành nhận bàn theo Booking, thanh toán bằng thẻ ngân hàng NCB để nhận ưu đãi giảm trực tiếp đến 20%.
+            </p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       SECTION: ĐẶC QUYỀN ĐẲNG CẤP - BENTO GRID (Figma Node 167:1484)
+       ====================================================================== -->
+  <section class="privileges-section" id="quyen-loi">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">GIÁ TRỊ VƯỢT TRỘI DÀNH CHO BẠN</p>
+        <h2 class="section-title">Đặc Quyền Đẳng Cấp, Trọn Vẹn Trải Nghiệm</h2>
+        <p class="section-desc">
+          Hệ sinh thái ẩm thực thượng lưu kết hợp ưu đãi tài chính thiết thực, khẳng định phong cách sống và gu thưởng thức tinh hoa của chủ thẻ NCB.
+        </p>
+      </div>
+
+      <div class="bento-grid">
+        <!-- Bento Hero Card (Trái): Ưu Đãi 20% Trực Tiếp -->
+        <div class="bento-hero-card reveal-left">
+          <div class="bento-hero-img-box">
+            <img src="assets/images/step-3-bento.png" alt="Đặc quyền tài chính">
+            <span class="bento-badge">ĐẶC QUYỀN TÀI CHÍNH</span>
+          </div>
+          <div class="bento-body">
+            <div class="bento-tag-row">
+              <img src="assets/icons/discount-tag.svg" alt="Tag Icon">
+              <span class="bento-tag-text">ƯU ĐÃI TRỰC TIẾP TRÊN HÓA ĐƠN</span>
+            </div>
+            <h3 class="bento-title">Giảm 20% Trực Tiếp Trên Hóa Đơn</h3>
+            <p class="bento-highlight">Tối đa 500.000 VNĐ / Hóa đơn • Áp dụng mọi ngày trong tuần</p>
+            <p class="bento-desc">
+              Đặc quyền chiết khấu trực tiếp vào hóa đơn ẩm thực khi thanh toán bằng thẻ NCB Visa hợp lệ, trừ thẳng tại quầy mà không cần chờ hoàn tiền.
+            </p>
+            <div class="bento-checklist">
+              <div class="bento-checklist-item">
+                <span>✓</span>
+                <p>Không giới hạn số lần nhận ưu đãi trong suốt thời gian diễn ra chương trình</p>
+              </div>
+              <div class="bento-checklist-item">
+                <span>✓</span>
+                <p>Áp dụng trọn vẹn cả các dịp lễ, cuối tuần và các sự kiện tiệc riêng tư</p>
+              </div>
+              <div class="bento-checklist-item">
+                <span>✓</span>
+                <p>Chiết khấu trừ thẳng trực tiếp tại quầy thanh toán, không cần chờ hoàn tiền</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bento Right Column (2 Mini Cards chồng nhau) -->
+        <div class="bento-stacked-col reveal-right">
+          <!-- Card 1: 50+ Nhà Hàng Tuyển Chọn -->
+          <div class="bento-mini-card">
+            <div class="bento-mini-thumb">
+              <img src="assets/images/restaurant-capella.png" alt="50+ đối tác tuyển chọn">
+              <span class="bento-badge" style="top: 12px; left: 12px; font-size: 10px; padding: 4px 10px;">50+ ĐỐI TÁC</span>
+            </div>
+            <div class="bento-mini-body">
+              <div class="bento-tag-row">
+                <img src="assets/icons/star-cuisine.svg" alt="Star Icon" style="width: 18px; height: 18px;">
+                <span class="bento-tag-text" style="font-size: 11px;">BỘ SƯU TẬP ẨM THỰC TINH HOA</span>
+              </div>
+              <h4 class="bento-mini-title">50+ Nhà Hàng Cao Cấp Tuyển Chọn</h4>
+              <p class="bento-mini-desc">
+                Danh sách tuyển chọn từ các nhà hàng đạt sao Michelin, khách sạn 5 sao và không gian ẩm thực riêng tư danh tiếng tại Hà Nội, TP.HCM và Đà Nẵng.
+              </p>
+              <p style="font-size: 12px; color: #2d3748; font-weight: 500; margin-top: 4px;">
+                ✓ Đa dạng phong vị: Việt Nam, Nhật Bản, Quảng Đông, Âu & Steakhouse
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 2: Thanh Toán Thẻ NCB Nhanh Chóng -->
+          <div class="bento-mini-card">
+            <div class="bento-mini-thumb">
+              <img src="assets/images/step-1.png" alt="Thanh toán NCB Visa">
+              <span class="bento-badge" style="top: 12px; left: 12px; font-size: 10px; padding: 4px 10px;">NCB VISA</span>
+            </div>
+            <div class="bento-mini-body">
+              <div class="bento-tag-row">
+                <img src="assets/icons/payment-card.svg" alt="Card Icon" style="width: 18px; height: 18px;">
+                <span class="bento-tag-text" style="font-size: 11px;">THANH TOÁN LIỀN MẠCH</span>
+              </div>
+              <h4 class="bento-mini-title">Thanh Toán Thẻ NCB Đơn Giản</h4>
+              <p class="bento-mini-desc">
+                Chạm thanh toán Contactless an toàn và liền mạch cho mọi dòng thẻ tín dụng và ghi nợ quốc tế NCB Visa, bảo mật dữ liệu tuyệt đối.
+              </p>
+              <p style="font-size: 12px; color: #2d3748; font-weight: 500; margin-top: 4px;">
+                ✓ Tự động nhận diện ưu đãi khi thanh toán bằng thẻ NCB Visa
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       SECTION: DANH SÁCH NHÀ HÀNG TINH TUYỂN (Figma Node 70:89)
+       ====================================================================== -->
+  <section class="restaurants-section" id="nha-hang">
+    <!-- Hiệu ứng Parallax Art Deco Floating Background -->
+    <div class="art-deco-bg">
+      <div class="art-deco-far" style="background-image: url('assets/images/art-deco-bg.png');"></div>
+      <div class="art-deco-near" style="background-image: url('assets/images/art-deco-bg.png');"></div>
+    </div>
+
+    <div class="container">
+      <div class="restaurants-header reveal">
+        <p class="section-tag">52 NHÀ HÀNG TINH TUYỂN TRỌN VẸN ẨM THỰC TINH HOA</p>
+        <h2 class="section-title">Tìm vị yêu thích, chọn nơi hẹn xứng tầm</h2>
+      </div>
+
+      <!-- Thanh bộ lọc ẩm thực & Tìm kiếm trực tiếp -->
+      <div class="filter-bar reveal delay-1">
+        <div class="cuisine-categories">
+          <button class="filter-btn active" data-filter="all">Tất cả</button>
+          <button class="filter-btn" data-filter="vietnam">Việt Nam</button>
+          <button class="filter-btn" data-filter="japan">Nhật Bản</button>
+          <button class="filter-btn" data-filter="canton">Quảng Đông</button>
+          <button class="filter-btn" data-filter="western">Âu / Steakhouse</button>
+          <button class="filter-btn" data-filter="seafood">Hải sản</button>
+        </div>
+
+        <div class="search-box">
+          <svg class="search-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+          </svg>
+          <input type="text" class="search-input" placeholder="Tìm nhà hàng, phong vị...">
+        </div>
+      </div>
+
+      <!-- Danh sách thẻ nhà hàng đối tác -->
+      <div class="restaurants-grid">
+        <!-- Nhà hàng 1 -->
+        <article class="restaurant-card reveal delay-1" data-category="vietnam" data-address="11 Lê Phụng Hiểu, Hoàn Kiếm, Hà Nội">
+          <div class="restaurant-thumb">
+            <img src="assets/images/restaurant-capella.png" alt="Backstage @ Capella Hanoi">
+            <span class="discount-tag">Giảm 20%</span>
+          </div>
+          <div class="restaurant-body">
+            <span class="restaurant-location">HÀ NỘI • ẨM THỰC BẮC BỘ</span>
+            <h3 class="restaurant-name">Backstage @ Capella Hanoi</h3>
+            <p class="restaurant-desc">
+              Hương vị Bắc Bộ tinh tế trong không gian đậm cảm hứng nghệ thuật sân khấu opera cổ điển.
+            </p>
+            <a href="#" class="restaurant-link btn-open-modal">
+              <span>Khám phá nhà hàng</span>
+              <span class="arrow">→</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Nhà hàng 2 -->
+        <article class="restaurant-card reveal delay-2" data-category="japan" data-address="Tầng hầm Capella Hanoi, 11 Lê Phụng Hiểu, Hoàn Kiếm, Hà Nội">
+          <div class="restaurant-thumb">
+            <img src="assets/images/step-1.png" alt="Hibana by Koki">
+            <span class="discount-tag">Giảm 20%</span>
+          </div>
+          <div class="restaurant-body">
+            <span class="restaurant-location">HÀ NỘI • TEPPANYAKI 1 SAO MICHELIN</span>
+            <h3 class="restaurant-name">Hibana by Koki</h3>
+            <p class="restaurant-desc">
+              Đỉnh cao nghệ thuật Teppanyaki Nhật Bản kết hợp nguyên liệu thượng hạng do bếp trưởng Nhật đảm trách.
+            </p>
+            <a href="#" class="restaurant-link btn-open-modal">
+              <span>Khám phá nhà hàng</span>
+              <span class="arrow">→</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Nhà hàng 3 -->
+        <article class="restaurant-card reveal delay-3" data-category="vietnam" data-address="61 Văn Miếu, Đống Đa, Hà Nội">
+          <div class="restaurant-thumb">
+            <img src="assets/images/step-2.png" alt="Gia Restaurant">
+            <span class="discount-tag">Giảm 20%</span>
+          </div>
+          <div class="restaurant-body">
+            <span class="restaurant-location">HÀ NỘI • ĐƯƠNG ĐẠI 1 SAO MICHELIN</span>
+            <h3 class="restaurant-name">Gia Restaurant</h3>
+            <p class="restaurant-desc">
+              Tôn vinh cội nguồn ẩm thực Việt Nam qua hành trình tasting menu theo mùa đầy cảm xúc.
+            </p>
+            <a href="#" class="restaurant-link btn-open-modal">
+              <span>Khám phá nhà hàng</span>
+              <span class="arrow">→</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Nhà hàng 4 -->
+        <article class="restaurant-card reveal delay-1" data-category="western" data-address="91 Mạc Thị Bưởi, Bến Nghé, Quận 1, TP.HCM">
+          <div class="restaurant-thumb">
+            <img src="assets/images/step-3-bento.png" alt="The Monkey Gallery Dining">
+            <span class="discount-tag">Giảm 20%</span>
+          </div>
+          <div class="restaurant-body">
+            <span class="restaurant-location">TP.HCM • ẨM THỰC ÂU ĐƯƠNG ĐẠI</span>
+            <h3 class="restaurant-name">The Monkey Gallery Dining</h3>
+            <p class="restaurant-desc">
+              Giao thoa nghệ thuật thị giác và ẩm thực Âu sáng tạo với những kỹ thuật chế biến tinh vi nhất.
+            </p>
+            <a href="#" class="restaurant-link btn-open-modal">
+              <span>Khám phá nhà hàng</span>
+              <span class="arrow">→</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Nhà hàng 5 -->
+        <article class="restaurant-card reveal delay-2" data-category="canton" data-address="Tầng 2 Khách sạn Lotte, 54 Liễu Giai, Ba Đình, Hà Nội">
+          <div class="restaurant-thumb">
+            <img src="assets/images/hero-bg.png" alt="Tim Ho Wan Lotte">
+            <span class="discount-tag">Giảm 20%</span>
+          </div>
+          <div class="restaurant-body">
+            <span class="restaurant-location">HÀ NỘI • DIM SUM QUẢNG ĐÔNG</span>
+            <h3 class="restaurant-name">Tim Ho Wan Lotte Hanoi</h3>
+            <p class="restaurant-desc">
+              Thiên đường dim sum trứ danh Hồng Kông với hương vị nguyên bản và không gian nhìn toàn cảnh thành phố.
+            </p>
+            <a href="#" class="restaurant-link btn-open-modal">
+              <span>Khám phá nhà hàng</span>
+              <span class="arrow">→</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Nhà hàng 6 -->
+        <article class="restaurant-card reveal delay-3" data-category="seafood" data-address="Lô 9-10 Hoàng Sa, Sơn Trà, Đà Nẵng">
+          <div class="restaurant-thumb">
+            <img src="assets/images/restaurant-capella.png" alt="Mỹ Hạnh Seafood">
+            <span class="discount-tag">Giảm 20%</span>
+          </div>
+          <div class="restaurant-body">
+            <span class="restaurant-location">ĐÀ NẴNG • HẢI SẢN CAO CẤP VEN BIỂN</span>
+            <h3 class="restaurant-name">Mỹ Hạnh Seafood Đà Nẵng</h3>
+            <p class="restaurant-desc">
+              Hải sản tươi sống cao cấp đánh bắt trong ngày, không gian ngắm trọn vẹn vịnh biển Mỹ Khê lãng mạn.
+            </p>
+            <a href="#" class="restaurant-link btn-open-modal">
+              <span>Khám phá nhà hàng</span>
+              <span class="arrow">→</span>
+            </a>
+          </div>
+        </article>
+      </div>
+      
+      <div style="text-align: center; margin-top: 48px;" class="reveal">
+        <a href="nha-hang.html" class="btn-primary" style="background: transparent; border: 1px solid var(--dining-gold); color: var(--dining-gold);">
+          <span>Xem tất cả 52 nhà hàng đối tác</span>
+          <span class="arrow">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       SECTION: DÀNH RIÊNG CHO BẠN & CAROUSEL HẠNG THẺ (Figma Node 70:172)
+       ====================================================================== -->
+  <section class="card-tiers-section" id="gioi-thieu">
+    <div class="card-tiers-bg">
+      <img src="assets/images/hero-bg.png" alt="Card Tiers Background">
+      <div class="card-tiers-overlay"></div>
+    </div>
+
+    <div class="container card-tiers-content">
+      <div class="card-tiers-header reveal">
+        <h2 class="section-title">
+          Đặc quyền ẩm thực tinh tuyển<br>
+          <span class="text-shimmer">dành riêng cho chủ thẻ NCB</span>
+        </h2>
+        <p class="section-desc">
+          Hơn cả một đặc quyền thanh toán, NCB Dining mở ra hành trình trải nghiệm tinh hoa ẩm thực tại những điểm đến danh tiếng bậc nhất.
+        </p>
+      </div>
+
+      <!-- Track cuộn các hạng thẻ NCB -->
+      <div class="tiers-track-wrapper reveal-scale">
+        <div class="tiers-track">
+          <!-- CLASSIC -->
+          <div class="tier-card" style="width: 260px;">
+            <div class="tier-images-row">
+              <img src="assets/images/card-classic.png" alt="Thẻ NCB Classic">
+            </div>
+            <h4 class="tier-name">CLASSIC</h4>
+          </div>
+
+          <!-- GOLD -->
+          <div class="tier-card" style="width: 480px;">
+            <div class="tier-images-row">
+              <img src="assets/images/card-gold-1.png" alt="Thẻ NCB Gold">
+              <img src="assets/images/card-women-gold.png" alt="Thẻ NCB Women Gold">
+            </div>
+            <h4 class="tier-name">GOLD</h4>
+          </div>
+
+          <!-- PLATINUM -->
+          <div class="tier-card" style="width: 820px;">
+            <div class="tier-images-row">
+              <img src="assets/images/card-plat-1.png" alt="Thẻ NCB Platinum 1">
+              <img src="assets/images/card-plat-2.png" alt="Thẻ NCB Platinum 2">
+              <img src="assets/images/card-plat-3.png" alt="Thẻ NCB Platinum 3">
+              <img src="assets/images/card-plat-4.png" alt="Thẻ NCB Platinum 4">
+              <img src="assets/images/card-thong-nhat.png" alt="Thẻ Thống Nhất">
+            </div>
+            <h4 class="tier-name">PLATINUM</h4>
+          </div>
+
+          <!-- SUN SIGNATURE -->
+          <div class="tier-card" style="width: 620px;">
+            <div class="tier-images-row">
+              <img src="assets/images/card-sun-1.png" alt="Thẻ NCB Sun Signature 1">
+              <img src="assets/images/card-sun-2.png" alt="Thẻ NCB Sun Signature 2">
+              <img src="assets/images/card-sun-3.png" alt="Thẻ NCB Sun Signature 3">
+              <img src="assets/images/card-sun-4.png" alt="Thẻ NCB Sun Signature 4">
+            </div>
+            <h4 class="tier-name">SUN SIGNATURE</h4>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       FOOTER & FINAL INVITATION BANNER (Figma Node 117:3116)
+       ====================================================================== -->
+  <footer class="footer">
+    <!-- Parallax Background Footer -->
+    <div class="art-deco-bg">
+      <div class="art-deco-far" style="background-image: url('assets/images/art-deco-bg.png');"></div>
+      <div class="art-deco-near" style="background-image: url('assets/images/art-deco-bg.png');"></div>
+    </div>
+
+    <div class="container">
+      <!-- Banner Lời Mời Đặt Bàn Cuối Trang -->
+      <div class="invitation-banner reveal">
+        <div class="invitation-left">
+          <div class="invitation-thumb">
+            <img src="assets/images/cta-dining-call.png" alt="NCB Dining Concierge">
+          </div>
+          <div class="invitation-text">
+            <span class="invitation-tag">TỔNG ĐÀI CHUYÊN BIỆT CHO NCB DINING</span>
+            <p class="invitation-heading">
+              Hân hạnh được đồng hành cùng khách hàng trong trải nghiệm tinh hoa dành riêng cho bạn.
+            </p>
+          </div>
+        </div>
+        <div class="invitation-action">
+          <a href="tel:02871058696" class="btn-book-now" title="Gọi tổng đài ngay">
+            <span>Gọi đặt bàn ngay</span>
+            <span>↗</span>
+          </a>
+          <span class="invitation-note">Khuyến nghị đặt trước tối thiểu 24 giờ</span>
+        </div>
+      </div>
+
+      <!-- Footer Columns: Thương hiệu, Khám phá & Liên hệ -->
+      <div class="footer-main">
+        <div class="footer-brand reveal delay-1">
+          <a href="index.html" class="footer-logo">
+            <img src="assets/images/ncb-logo-white.png" alt="NCB National Citizen Bank White Logo">
+          </a>
+          <p class="footer-brand-desc">
+            Hội tụ tinh hoa ẩm thực tuyển chọn, mang đến trải nghiệm trọn vị và đặc quyền xứng tầm cho bạn.
+          </p>
+        </div>
+
+        <div class="footer-col reveal delay-2">
+          <h4 class="footer-col-title">KHÁM PHÁ</h4>
+          <ul class="footer-nav-list">
+            <li><a href="gioi-thieu.html" class="footer-nav-link">Giới thiệu</a></li>
+            <li><a href="quyen-loi.html" class="footer-nav-link">Đặc quyền</a></li>
+            <li><a href="nha-hang.html" class="footer-nav-link">Nhà hàng</a></li>
+            <li><a href="dieu-khoan.html" class="footer-nav-link">Điều khoản</a></li>
+            <li><a href="huong-dan-booking.html" class="footer-nav-link">Hướng dẫn booking</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col reveal delay-3">
+          <h4 class="footer-col-title">LIÊN HỆ</h4>
+          <div class="footer-contact-list">
+            <p>
+              Hotline: <a href="tel:02871058696" style="color: var(--dining-gold); font-weight: 700;">028 7105 8696</a>
+            </p>
+            <p class="small">(06:30–22:30, T2–CN kể cả Lễ Tết)</p>
+            <p>
+              Email: <a href="mailto:NCBdining@linkcare.vn">NCBdining@linkcare.vn</a>
+            </p>
+            <p>OTT: Zalo / WhatsApp / Viber</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Thanh đối tác vận hành LinkCare Group -->
+    <div class="linkcare-bar">
+      <div class="container linkcare-inner">
+        <div class="linkcare-text">
+          Chương trình được vận hành bởi <a href="https://linkcaregroup.com" target="_blank" rel="noopener">LinkCare Group</a> - đơn vị chuyên tư vấn, cung cấp và quản lý các giải pháp Concierge, Healthcare, Education và Lifestyle Services cho hệ sinh thái khách hàng cao cấp của các ngân hàng, tổ chức tài chính và doanh nghiệp hàng đầu tại Việt Nam.
+        </div>
+        <div class="linkcare-logos">
+          <img src="assets/images/partner-1.png" alt="Partner 1">
+          <img src="assets/images/partner-2.png" alt="Partner 2">
+          <img src="assets/images/partner-3.png" alt="Partner 3">
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       MODAL DIALOG: CHI TIẾT NHÀ HÀNG & HƯỚNG DẪN ĐẶT CHỖ
+       ====================================================================== -->
+  <div class="modal-overlay" aria-hidden="true">
+    <div class="modal-dialog">
+      <button class="modal-close" aria-label="Đóng cửa sổ">&times;</button>
+      <img src="assets/images/restaurant-capella.png" alt="Ảnh nhà hàng" class="modal-image">
+      <div class="modal-content">
+        <span class="modal-tag">ẨM THỰC TUYỂN CHỌN</span>
+        <h3 class="modal-title">Tên Nhà Hàng</h3>
+        <p class="modal-address" style="color: var(--dining-gold); font-size: 14px; margin-bottom: 12px; font-weight: 600;">Địa chỉ nhà hàng</p>
+        <p class="modal-desc">Mô tả chi tiết và phong vị đặc sắc của nhà hàng.</p>
+        
+        <div class="modal-cta-box">
+          <div>
+            <p style="font-size: 12px; color: var(--dining-slate);">Đặc quyền chủ thẻ:</p>
+            <p style="font-weight: 700; color: var(--dining-crimson); font-size: 18px;">Giảm 20% trực tiếp</p>
+          </div>
+          <a href="tel:02871058696" class="btn-primary" style="padding: 12px 24px;">
+            <span>Gọi Hotline Đặt Bàn Ngay</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+</html>

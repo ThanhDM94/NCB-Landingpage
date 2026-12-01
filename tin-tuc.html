@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tin Tức & Sự Kiện — Ngân hàng TMCP Quốc Dân NCB</title>
+  <meta name="description" content="Cập nhật tin tức mới nhất, chương trình khuyến mại hấp dẫn, thông cáo báo chí và cẩm nang tài chính từ Ngân hàng TMCP Quốc Dân NCB.">
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22 font-weight=%22bold%22 fill=%22%23E31837%22>T</text></svg>">
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       1. HEADER SECTION
+       ========================================================================== -->
+  <header class="header-wrapper" role="banner">
+    <!-- Topbar -->
+    <div class="header-topbar">
+      <div class="container">
+        <nav class="segment-tabs" aria-label="Phân khúc khách hàng">
+          <a href="index.html" class="segment-tab">Cá nhân</a>
+          <a href="doanh-nghiep.html" class="segment-tab">Doanh nghiệp</a>
+          <a href="priority.html" class="segment-tab">Khách hàng Ưu tiên</a>
+        </nav>
+        <nav class="utility-links" aria-label="Tiện ích liên kết">
+          <a href="ve-ncb.html">Về NCB</a>
+          <a href="tin-tuc.html" class="active" style="font-weight: 700; color: #003B73;">Tin tức</a>
+          <a href="mang-luoi.html">Mạng lưới</a>
+          <a href="#ngon-ngu" style="font-weight: 600;">VN | EN</a>
+        </nav>
+      </div>
+    </div>
+
+    <!-- Main Navigation Bar -->
+    <div class="container">
+      <div class="main-nav">
+        <a href="index.html" class="nav-logo" aria-label="Trang chủ NCB">
+          <span>NCB</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Menu điều hướng chính">
+          <a href="tai-khoan.html" class="nav-link">Tài khoản</a>
+          <a href="the.html" class="nav-link">Thẻ</a>
+          <a href="tiet-kiem.html" class="nav-link">Tiết kiệm</a>
+          <a href="vay-von.html" class="nav-link">Vay vốn</a>
+          <a href="ngan-hang-so.html" class="nav-link">Ngân hàng số</a>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="dang-nhap.html" class="btn login-btn">
+            Đăng nhập
+          </a>
+          <a href="tai-khoan.html" class="btn nav-cta-btn">
+            Mở tài khoản
+          </a>
+        </div>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button class="menu-toggle-btn" aria-label="Mở menu điều hướng" aria-expanded="false" aria-controls="mobileDrawer">
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <aside id="mobileDrawer" class="mobile-drawer" aria-hidden="true" role="dialog" aria-label="Menu di động">
+    <div class="drawer-header">
+      <div class="nav-logo">
+        <span>NCB TIN TỨC</span>
+      </div>
+      <button class="close-drawer-btn" aria-label="Đóng menu">✕</button>
+    </div>
+    <div class="drawer-segments">
+      <a href="index.html" class="segment-tab">Cá nhân</a>
+      <a href="doanh-nghiep.html" class="segment-tab">Doanh nghiệp</a>
+      <a href="priority.html" class="segment-tab">Khách hàng Ưu tiên</a>
+    </div>
+    <ul class="drawer-nav-list">
+      <li><a href="tai-khoan.html" class="drawer-nav-link">Tài khoản</a></li>
+      <li><a href="the.html" class="drawer-nav-link">Thẻ</a></li>
+      <li><a href="tiet-kiem.html" class="drawer-nav-link">Tiết kiệm</a></li>
+      <li><a href="vay-von.html" class="drawer-nav-link">Vay vốn</a></li>
+      <li><a href="ngan-hang-so.html" class="drawer-nav-link">Ngân hàng số iziMobile</a></li>
+      <li><a href="ve-ncb.html" class="drawer-nav-link">Về NCB</a></li>
+      <li><a href="tin-tuc.html" class="drawer-nav-link active">Tin tức & Sự kiện</a></li>
+      <li><a href="mang-luoi.html" class="drawer-nav-link">Mạng lưới & ATM</a></li>
+    </ul>
+    <div class="drawer-actions">
+      <a href="dang-nhap.html" class="btn login-btn" style="width: 100%;">Đăng nhập</a>
+      <a href="tai-khoan.html" class="btn nav-cta-btn" style="width: 100%;">Mở tài khoản</a>
+    </div>
+  </aside>
+  <div id="drawerOverlay" class="drawer-overlay" aria-hidden="true"></div>
+
+  <main id="mainContent">
+
+    <!-- ==========================================================================
+         PAGE HERO
+         ========================================================================== -->
+    <section class="page-hero" style="background: linear-gradient(135deg, rgba(0, 59, 115, 0.92) 0%, rgba(0, 30, 61, 0.95) 100%), url('assets/images/news_card.jpg') center/cover no-repeat;">
+      <div class="container">
+        <nav class="breadcrumb-nav" aria-label="Đường dẫn trang">
+          <a href="index.html">Trang chủ</a>
+          <span class="breadcrumb-separator">/</span>
+          <span class="breadcrumb-current">Tin tức & Ưu đãi</span>
+        </nav>
+
+        <div style="max-width: 800px; margin-top: 1rem;">
+          <span style="display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 9999px; background: rgba(227, 24, 55, 0.2); border: 1px solid rgba(227, 24, 55, 0.4); color: #FF6B81; font-size: 0.875rem; font-weight: 700; margin-bottom: 1.25rem;">
+            📢 THÔNG TIN MỚI NHẤT
+          </span>
+          <h1 class="page-hero-title">Tin Tức, Sự Kiện & Chương Trình Khuyến Mại</h1>
+          <p class="page-hero-subtitle">
+            Khám phá các chương trình quà tặng đặc biệt, thông tin sản phẩm mới và kiến thức tài chính hữu ích từ Ngân hàng TMCP Quốc Dân.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Subpage Nav Filter Tabs -->
+    <nav class="subpage-nav-bar" aria-label="Bộ lọc tin tức">
+      <div class="container subpage-nav-inner">
+        <a href="#tat-ca" class="subpage-nav-item active">Tất Cả Tin Tức</a>
+        <a href="#khuyen-mai" class="subpage-nav-item">Ưu Đãi & Khuyến Mại</a>
+        <a href="#hoat-dong" class="subpage-nav-item">Tin NCB</a>
+        <a href="#cam-nang" class="subpage-nav-item">Cẩm Nang Tài Chính</a>
+      </div>
+    </nav>
+
+    <!-- ==========================================================================
+         SECTION: FEATURED NEWS BANNER
+         ========================================================================== -->
+    <section id="tat-ca" class="section-padding">
+      <div class="container">
+        <!-- Big Spotlight Feature -->
+        <div style="display: grid; grid-template-columns: 1.2fr 1fr; gap: 36px; align-items: center; background: #FFF; border-radius: 20px; overflow: hidden; box-shadow: 0 8px 30px rgba(0, 30, 61, 0.08); border: 1px solid #E2E8F0; margin-bottom: 3.5rem;">
+          <div>
+            <img src="assets/images/imgi_105_CTQT-BANNER-WEB-UPDATE.jpg" alt="Chương trình quà tặng tri ân khách hàng" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+          </div>
+          <div style="padding: 36px;">
+            <span style="display: inline-block; padding: 4px 12px; background: rgba(227, 24, 55, 0.1); color: #E31837; border-radius: 6px; font-size: 0.8125rem; font-weight: 700; text-transform: uppercase; margin-bottom: 0.75rem;">
+              Ưu đãi nổi bật
+            </span>
+            <h2 style="font-size: 1.625rem; font-weight: 800; color: #003B73; line-height: 1.35; margin-bottom: 1rem;">
+              Khai Xuân Đắc Lộc Cùng NCB iziMobile — Rinh Quà Vàng 999.9 & Hàng Triệu Lì Xì May Mắn
+            </h2>
+            <p style="color: #4A5568; font-size: 0.9375rem; line-height: 1.6; margin-bottom: 1.5rem;">
+              Mở tài khoản trực tuyến hoặc gửi tiết kiệm online trên ứng dụng NCB iziMobile để có cơ hội trúng thưởng vàng ròng SJC và hàng nghìn voucher trải nghiệm tại các khu vui chơi Sun World trên toàn quốc.
+            </p>
+            <div style="display: flex; gap: 16px; align-items: center;">
+              <span style="font-size: 0.8125rem; color: #718096;">📅 Áp dụng: 01/01/2026 - 31/03/2026</span>
+              <a href="tiet-kiem.html" class="btn" style="background: #E31837; color: #FFF; font-weight: 600; padding: 8px 20px; font-size: 0.875rem;">Xem chi tiết ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- News Grid -->
+        <div class="section-header text-center">
+          <div class="section-badge">BẢN TIN MỚI CẬP NHẬT</div>
+          <h2 class="section-title">Tin Tức Mới Nhất</h2>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px;">
+
+          <!-- Article 1 -->
+          <article class="news-card" style="background: #FFF; border-radius: 16px; overflow: hidden; box-shadow: 0 4px 16px rgba(0,0,0,0.05); border: 1px solid #E2E8F0; display: flex; flex-direction: column;">
+            <div style="height: 200px; overflow: hidden;">
+              <img src="assets/images/news_card.jpg" alt="Thẻ tín dụng NCB Visa" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.3s;">
+            </div>
+            <div style="padding: 24px; flex-grow: 1; display: flex; flex-direction: column;">
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+                <span style="font-size: 0.75rem; font-weight: 700; color: #E31837; text-transform: uppercase;">Khuyến mại thẻ</span>
+                <span style="font-size: 0.75rem; color: #A0AEC0;">20/02/2026</span>
+              </div>
+              <h3 style="font-size: 1.125rem; font-weight: 700; color: #003B73; line-height: 1.4; margin-bottom: 0.75rem;">
+                Mở Thẻ NCB Visa: Hoàn Tiền Tới 15% Khi Nghỉ Dưỡng Tại Phú Quốc & Đà Nẵng
+              </h3>
+              <p style="color: #4A5568; font-size: 0.875rem; line-height: 1.6; margin-bottom: 1.25rem; flex-grow: 1;">
+                Thỏa sức du lịch trải nghiệm với ưu đãi hoàn tiền ăn uống, vé máy bay và miễn lãi tối đa lên tới 55 ngày cho mọi chủ thẻ tín dụng NCB.
+              </p>
+              <a href="the.html" style="font-size: 0.875rem; font-weight: 700; color: #003B73; text-decoration: none;">Đọc bài viết →</a>
+            </div>
+          </article>
+
+          <!-- Article 2 -->
+          <article class="news-card" style="background: #FFF; border-radius: 16px; overflow: hidden; box-shadow: 0 4px 16px rgba(0,0,0,0.05); border: 1px solid #E2E8F0; display: flex; flex-direction: column;">
+            <div style="height: 200px; overflow: hidden;">
+              <img src="assets/images/news_mobile.jpg" alt="Nâng cấp NCB iziMobile" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+            <div style="padding: 24px; flex-grow: 1; display: flex; flex-direction: column;">
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+                <span style="font-size: 0.75rem; font-weight: 700; color: #003B73; text-transform: uppercase;">Ngân hàng số</span>
+                <span style="font-size: 0.75rem; color: #A0AEC0;">15/02/2026</span>
+              </div>
+              <h3 style="font-size: 1.125rem; font-weight: 700; color: #003B73; line-height: 1.4; margin-bottom: 0.75rem;">
+                Ra Mắt Bản Cập Nhật NCB iziMobile Thế Hệ Mới: Giao Diện Mượt Mà, Xác Thực Sinh Trắc Siêu Tốc
+              </h3>
+              <p style="color: #4A5568; font-size: 0.875rem; line-height: 1.6; margin-bottom: 1.25rem; flex-grow: 1;">
+                Ứng dụng bổ sung tính năng quản lý chi tiêu tài chính cá nhân bằng AI, tra cứu hạn mức tự động và chuyển tiền bằng giọng nói thông minh.
+              </p>
+              <a href="ngan-hang-so.html" style="font-size: 0.875rem; font-weight: 700; color: #003B73; text-decoration: none;">Đọc bài viết →</a>
+            </div>
+          </article>
+
+          <!-- Article 3 -->
+          <article class="news-card" style="background: #FFF; border-radius: 16px; overflow: hidden; box-shadow: 0 4px 16px rgba(0,0,0,0.05); border: 1px solid #E2E8F0; display: flex; flex-direction: column;">
+            <div style="height: 200px; overflow: hidden;">
+              <img src="assets/images/news_finance.jpg" alt="Cẩm nang tài chính" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+            <div style="padding: 24px; flex-grow: 1; display: flex; flex-direction: column;">
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+                <span style="font-size: 0.75rem; font-weight: 700; color: #D7B45F; text-transform: uppercase;">Cẩm nang đầu tư</span>
+                <span style="font-size: 0.75rem; color: #A0AEC0;">10/02/2026</span>
+              </div>
+              <h3 style="font-size: 1.125rem; font-weight: 700; color: #003B73; line-height: 1.4; margin-bottom: 0.75rem;">
+                Chiến Lược Tối Ưu Hóa Dòng Tiền & Tích Lũy Bền Vững Trong Năm 2026
+              </h3>
+              <p style="color: #4A5568; font-size: 0.875rem; line-height: 1.6; margin-bottom: 1.25rem; flex-grow: 1;">
+                Chuyên gia tài chính NCB chia sẻ các nguyên tắc phân bổ danh mục giữa tiền gửi kỳ hạn linh hoạt, chứng chỉ quỹ và tài sản phòng thủ.
+              </p>
+              <a href="tiet-kiem.html" style="font-size: 0.875rem; font-weight: 700; color: #003B73; text-decoration: none;">Đọc bài viết →</a>
+            </div>
+          </article>
+
+          <!-- Article 4 -->
+          <article class="news-card" style="background: #FFF; border-radius: 16px; overflow: hidden; box-shadow: 0 4px 16px rgba(0,0,0,0.05); border: 1px solid #E2E8F0; display: flex; flex-direction: column;">
+            <div style="height: 200px; overflow: hidden;">
+              <img src="assets/images/loan_home.jpg" alt="Gói vay mua nhà Sun Group" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+            <div style="padding: 24px; flex-grow: 1; display: flex; flex-direction: column;">
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+                <span style="font-size: 0.75rem; font-weight: 700; color: #E31837; text-transform: uppercase;">Gói vay ưu đãi</span>
+                <span style="font-size: 0.75rem; color: #A0AEC0;">05/02/2026</span>
+              </div>
+              <h3 style="font-size: 1.125rem; font-weight: 700; color: #003B73; line-height: 1.4; margin-bottom: 0.75rem;">
+                Sở Hữu Căn Hộ Sun Grand City Cùng Gói Vay Lãi Suất 0% Từ NCB
+              </h3>
+              <p style="color: #4A5568; font-size: 0.875rem; line-height: 1.6; margin-bottom: 1.25rem; flex-grow: 1;">
+                Chính sách hỗ trợ tài chính độc quyền: Vay tới 80% giá trị hợp đồng mua bán, ân hạn nợ gốc và miễn phí trả nợ trước hạn trong thời gian ưu đãi.
+              </p>
+              <a href="vay-von.html" style="font-size: 0.875rem; font-weight: 700; color: #003B73; text-decoration: none;">Đọc bài viết →</a>
+            </div>
+          </article>
+
+          <!-- Article 5 -->
+          <article class="news-card" style="background: #FFF; border-radius: 16px; overflow: hidden; box-shadow: 0 4px 16px rgba(0,0,0,0.05); border: 1px solid #E2E8F0; display: flex; flex-direction: column;">
+            <div style="height: 200px; overflow: hidden;">
+              <img src="assets/images/imgi_110_Vinhdanh-2027_Banner-web.jpg" alt="Giải thưởng quốc tế NCB" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+            <div style="padding: 24px; flex-grow: 1; display: flex; flex-direction: column;">
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+                <span style="font-size: 0.75rem; font-weight: 700; color: #003B73; text-transform: uppercase;">Tin hoạt động</span>
+                <span style="font-size: 0.75rem; color: #A0AEC0;">28/01/2026</span>
+              </div>
+              <h3 style="font-size: 1.125rem; font-weight: 700; color: #003B73; line-height: 1.4; margin-bottom: 0.75rem;">
+                NCB Vinh Dự Nhận Cú Đúp Giải Thưởng Quốc Tế Về Đổi Mới Sáng Tạo Ngân Hàng
+              </h3>
+              <p style="color: #4A5568; font-size: 0.875rem; line-height: 1.6; margin-bottom: 1.25rem; flex-grow: 1;">
+                Diễn đàn Tài chính Quốc tế vinh danh NCB tại 2 hạng mục danh giá nhất: "Ngân hàng số bán lẻ đột phá" và "Dịch vụ tài chính liên kết nghỉ dưỡng xuất sắc".
+              </p>
+              <a href="ve-ncb.html#giai-thuong" style="font-size: 0.875rem; font-weight: 700; color: #003B73; text-decoration: none;">Đọc bài viết →</a>
+            </div>
+          </article>
+
+          <!-- Article 6 -->
+          <article class="news-card" style="background: #FFF; border-radius: 16px; overflow: hidden; box-shadow: 0 4px 16px rgba(0,0,0,0.05); border: 1px solid #E2E8F0; display: flex; flex-direction: column;">
+            <div style="height: 200px; overflow: hidden;">
+              <img src="assets/images/business_corporate.jpg" alt="Doanh nghiệp SME" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+            <div style="padding: 24px; flex-grow: 1; display: flex; flex-direction: column;">
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+                <span style="font-size: 0.75rem; font-weight: 700; color: #003B73; text-transform: uppercase;">Khách hàng DN</span>
+                <span style="font-size: 0.75rem; color: #A0AEC0;">20/01/2026</span>
+              </div>
+              <h3 style="font-size: 1.125rem; font-weight: 700; color: #003B73; line-height: 1.4; margin-bottom: 0.75rem;">
+                NCB Đồng Hành Cùng 10.000 Doanh Nghiệp SME Tối Ưu Hóa Chi Phí Vận Hành
+              </h3>
+              <p style="color: #4A5568; font-size: 0.875rem; line-height: 1.6; margin-bottom: 1.25rem; flex-grow: 1;">
+                Triển khai chương trình miễn phí dịch vụ chi lương tự động Payroll và hoàn 100% phí chuyển khoản ngoại tệ cho doanh nghiệp xuất nhập khẩu.
+              </p>
+              <a href="doanh-nghiep.html" style="font-size: 0.875rem; font-weight: 700; color: #003B73; text-decoration: none;">Đọc bài viết →</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION: NEWSLETTER SUBSCRIPTION
+         ========================================================================== -->
+    <section class="section-padding" style="background: linear-gradient(135deg, #001E3D 0%, #003B73 100%); color: #FFF;">
+      <div class="container" style="max-width: 760px; text-align: center;">
+        <span style="display: inline-block; padding: 4px 12px; background: rgba(215, 180, 95, 0.2); color: #D7B45F; border-radius: 9999px; font-size: 0.8125rem; font-weight: 700; margin-bottom: 1rem;">
+          ĐĂNG KÝ BẢN TIN
+        </span>
+        <h2 style="font-size: 1.875rem; font-weight: 800; color: #FFF; margin-bottom: 1rem;">
+          Đừng Bỏ Lỡ Các Ưu Đãi Tài Chính Độc Quyền
+        </h2>
+        <p style="color: rgba(255,255,255,0.8); font-size: 0.9375rem; line-height: 1.6; margin-bottom: 2rem;">
+          Đăng ký nhận bản tin định kỳ của NCB để cập nhật kịp thời biểu lãi suất ưu đãi, voucher nghỉ dưỡng Sun Group và các thông tin thị trường trọng điểm.
+        </p>
+
+        <form class="consultation-form" style="display: flex; gap: 12px; max-width: 540px; margin: 0 auto; flex-wrap: wrap; justify-content: center;">
+          <input type="email" required placeholder="Nhập địa chỉ email của bạn..." style="flex: 1 1 280px; padding: 14px 20px; border-radius: 8px; border: none; font-size: 0.9375rem;">
+          <button type="submit" class="btn" style="background: #E31837; color: #FFF; font-weight: 700; padding: 14px 28px; border-radius: 8px;">
+            Đăng ký ngay
+          </button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==========================================================================
+       FOOTER SECTION
+       ========================================================================== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">NCB</div>
+          <p class="footer-desc">
+            Ngân hàng TMCP Quốc Dân — Khẳng định vị thế, đồng hành cùng sự phồn vinh của khách hàng qua từng thế hệ.
+          </p>
+          <div class="footer-contact">
+            <div>Hotline: <strong>1800 6166 / (024) 38 216 216</strong></div>
+            <div>Email: <strong>callcenter@ncb-bank.vn</strong></div>
+            <div>Hội sở chính: 28C - 28D Bà Triệu, Hàng Bài, Hoàn Kiếm, Hà Nội</div>
+          </div>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Về NCB</div>
+          <ul class="footer-links-list">
+            <li><a href="ve-ncb.html" class="footer-link">Giới thiệu ngân hàng</a></li>
+            <li><a href="ve-ncb.html#tam-nhin" class="footer-link">Tầm nhìn & Sứ mệnh</a></li>
+            <li><a href="ve-ncb.html#lanh-dao" class="footer-link">Ban lãnh đạo</a></li>
+            <li><a href="ve-ncb.html#giai-thuong" class="footer-link">Giải thưởng</a></li>
+            <li><a href="mang-luoi.html" class="footer-link">Mạng lưới & ATM</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Khách hàng Cá nhân</div>
+          <ul class="footer-links-list">
+            <li><a href="tai-khoan.html" class="footer-link">Tài khoản & tiền gửi</a></li>
+            <li><a href="the.html" class="footer-link">Thẻ tín dụng</a></li>
+            <li><a href="vay-von.html" class="footer-link">Vay cá nhân</a></li>
+            <li><a href="ngan-hang-so.html" class="footer-link">Ngân hàng số</a></li>
+            <li><a href="tai-khoan.html#bieu-phi" class="footer-link">Biểu phí & biểu mẫu</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Khách hàng Doanh nghiệp</div>
+          <ul class="footer-links-list">
+            <li><a href="doanh-nghiep.html#tai-khoan" class="footer-link">Giải pháp tài khoản</a></li>
+            <li><a href="doanh-nghiep.html#tin-dung" class="footer-link">Tín dụng doanh nghiệp</a></li>
+            <li><a href="doanh-nghiep.html#thuong-mai" class="footer-link">Thanh toán quốc tế & L/C</a></li>
+            <li><a href="doanh-nghiep.html#izibankbiz" class="footer-link">Dịch vụ iziBankbiz</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Tải ứng dụng & Kết nối</div>
+          <ul class="footer-links-list">
+            <li class="footer-link" style="font-weight: 600;">NCB iziMobile</li>
+            <li><a href="ngan-hang-so.html" class="footer-link">App Store ↗</a></li>
+            <li><a href="ngan-hang-so.html" class="footer-link">Google Play ↗</a></li>
+            <li><a href="tin-tuc.html" class="footer-link">Tin tức & Sự kiện</a></li>
+            <li><a href="ve-ncb.html#lien-he" class="footer-link">Hỗ trợ trực tuyến</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom-bar">
+        <div>© NCB — Ngân hàng TMCP Quốc Dân. Bảo lưu mọi quyền.</div>
+        <div class="footer-legal-links">
+          <a href="ve-ncb.html#dieu-khoan">Điều khoản sử dụng</a>
+          <span>·</span>
+          <a href="ve-ncb.html#bao-mat">Bảo mật</a>
+          <span>·</span>
+          <a href="mang-luoi.html">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Support Action -->
+  <button class="floating-support-btn" aria-label="Hỗ trợ trực tuyến 24/7" title="Hỗ trợ trực tuyến 24/7" onclick="window.location.href='ve-ncb.html#lien-he'">
+    💬
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
